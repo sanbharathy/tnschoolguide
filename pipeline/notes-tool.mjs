@@ -102,12 +102,14 @@ async function prices() {
 
 const spend = { total: 0, byModel: {}, limit: Infinity };
 
-async function ask(model, messages, { maxTokens = 8000, json = false } = {}) {
+async function ask(model, messages, { maxTokens = 8000, json = false, thinking = "", tries = 3 } = {}) {
   if (spend.total >= spend.limit) fail(`spending limit ${usd(spend.limit)} reached (spent ${usd(spend.total)}).`);
   const body = { model, messages, max_tokens: maxTokens, temperature: 0.1, usage: { include: true } };
   if (json) body.response_format = { type: "json_object" };
+  // Typing out a page needs little thinking; without this some models think the whole allowance away.
+  if (thinking) body.reasoning = { effort: thinking };
   let lastError = "";
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < tries; attempt++) {
     if (attempt) await new Promise((r) => setTimeout(r, 2000 * 2 ** attempt));
     let res;
     try {
@@ -132,6 +134,8 @@ async function ask(model, messages, { maxTokens = 8000, json = false } = {}) {
     const choice = data.choices?.[0];
     const text = choice?.message?.content;
     if (!text) {
+      // Ran out of room before answering: give it more room on the next try.
+      if (choice?.finish_reason === "length") body.max_tokens = Math.min(body.max_tokens * 2, 32000);
       lastError = `empty answer (finish: ${choice?.finish_reason}, error: ${JSON.stringify(data.error || choice?.error || null)})`;
       continue;
     }
@@ -170,26 +174,36 @@ Type out everything the page says, exactly, in reading order.
 - A word you cannot read: write [தெளிவில்லை]. Never guess a number, name or formula.
 Output only the page text.`;
 
+const fallbackPages = [];
+
 async function readPage(model, pdf, page, imageFolder) {
   const cacheFile = path.join(WORK, "text", safe(path.basename(pdf)), safe(model), `p${page}.txt`);
   if (fs.existsSync(cacheFile)) return fs.readFileSync(cacheFile, "utf8");
   const image = fs.readFileSync(path.join(imageFolder, `p${page}.jpg`)).toString("base64");
-  const answer = await ask(
-    model,
-    [
-      {
-        role: "user",
-        content: [
-          { type: "text", text: READ_PROMPT },
-          { type: "image_url", image_url: { url: "data:image/jpeg;base64," + image } },
-        ],
-      },
-    ],
-    { maxTokens: 6000 },
-  );
+  const messages = [
+    {
+      role: "user",
+      content: [
+        { type: "text", text: READ_PROMPT },
+        { type: "image_url", image_url: { url: "data:image/jpeg;base64," + image } },
+      ],
+    },
+  ];
+  let answer;
+  let used = model;
+  try {
+    answer = await ask(model, messages, { maxTokens: 8000, thinking: "low", tries: 2 });
+  } catch (e) {
+    // Some pages make a model think in circles and return nothing. Hand that page to the stand-in reader.
+    const standIn = models.readerFallback;
+    if (!standIn || standIn === model) throw e;
+    used = standIn;
+    answer = await ask(standIn, messages, { maxTokens: 8000, tries: 2 });
+    fallbackPages.push(page);
+  }
   fs.mkdirSync(path.dirname(cacheFile), { recursive: true });
   fs.writeFileSync(cacheFile, answer.text);
-  console.log(`  read page ${page} with ${model}  (spent so far ${usd(spend.total)})`);
+  console.log(`  read page ${page} with ${used}  (spent so far ${usd(spend.total)})`);
   return answer.text;
 }
 
@@ -400,6 +414,7 @@ async function cmdChapter(a) {
     `Pages ${from} to ${to} of ${path.basename(a.pdf)}\n` +
     `Cost: ${usd(spend.total)} (${Object.entries(spend.byModel).map(([m, c]) => `${m} ${usd(c)}`).join(", ")})\n\n` +
     `- Places the reader could not read: ${unclear}\n` +
+    `- Pages read by the stand-in reader (${models.readerFallback || "none"}): ${fallbackPages.length ? fallbackPages.sort((x, y) => x - y).join(", ") : "none"}\n` +
     `- [சரிபார்க்க] marks in the notes: ${notes.split("[சரிபார்க்க").length - 1}\n` +
     `- Parts cut short by the model's length limit: ${cutParts.length ? cutParts.join(", ") : "none"}\n` +
     `- Mismatches found by the checker: ${problems.length}\n\n` +

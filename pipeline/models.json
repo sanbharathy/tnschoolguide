@@ -1,6 +1,7 @@
 {
   "_note": "Which OpenRouter model does which job. Change a name here and the tool uses it. Reader chosen 2026-12-03 after a 3-page comparison on Physics Vol I (deepseek read Tamil most accurately and is the cheapest). Writer and checker are not yet proven on Tamil.",
   "reader": "deepseek/deepseek-v4.1-flash",
+  "readerFallback": "qwen/qwen4-max",
   "writer": "qwen/qwen4-max",
   "checker": "z-ai/glm-5.4",
   "readerCandidates": [

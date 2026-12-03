@@ -53,6 +53,7 @@
     <button data-tab="now" class="on">Now</button>
     <button data-tab="compare">Compare readers</button>
     <button data-tab="chapter">Make a chapter</button>
+    <button data-tab="batch">Many chapters</button>
     <button data-tab="drafts">Drafts</button>
     <button data-tab="models">Models</button>
   </nav>
@@ -115,6 +116,19 @@
       <div class="row" style="margin-top:.8rem">
         <button class="plain" id="hDry">Guess the cost first</button>
         <button class="go" id="hRun">Make the chapter</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="batch">
+    <div class="card">
+      <h2>Several chapters at once</h2>
+      <p class="muted">Each chapter gets its own worker. The list is the file <b>pipeline/batch.json</b>. Chapters that already have a draft are skipped.</p>
+      <table><thead><tr><th>Subject</th><th>Chapter</th><th>Name</th><th>PDF pages</th><th>Textbook</th></tr></thead><tbody id="bList"></tbody></table>
+      <div class="row" style="margin-top:.8rem">
+        <label>Chapters at the same time<input id="bTogether" value="3" size="3"></label>
+        <label>Stop each chapter at (US $)<input id="bMax" value="2" size="4"></label>
+        <button class="go" id="bRun">Run the batch</button>
       </div>
     </div>
   </section>
@@ -202,6 +216,13 @@ function draw() {
   }));
   if (!s.drafts.length) $("dList").innerHTML = '<tr><td colspan="5" class="muted">No drafts yet.</td></tr>';
 
+  $("bList").replaceChildren(...(s.batch || []).map((c) => {
+    const tr = document.createElement("tr");
+    for (const v of [c.subject, c.number, c.slug, c.from + " to " + c.to, String(c.pdf).split("/").pop()]) { const td = document.createElement("td"); td.textContent = v; tr.append(td); }
+    return tr;
+  }));
+  if (!(s.batch || []).length) $("bList").innerHTML = '<tr><td colspan="5" class="muted">The batch list is empty.</td></tr>';
+  $("bRun").disabled = j.running || !s.hasKey || !(s.batch || []).length;
   const rows = [["Reader", s.models.reader], ["Writer", s.models.writer], ["Checker", s.models.checker], ...s.models.readerCandidates.map((m) => ["Reader candidate", m])];
   $("mList").replaceChildren(...rows.map(([jobName, id]) => {
     const p = s.prices[id], tr = document.createElement("tr");
@@ -238,6 +259,7 @@ $("cRun").onclick = async () => { if (await post("/api/run", { type: "compare", 
 const chapter = (dryRun) => ({ type: "chapter", dryRun, pdf: $("hPdf").value, from: $("hFrom").value, to: $("hTo").value, cls: $("hCls").value, medium: $("hMedium").value, subject: $("hSubject").value, number: $("hNumber").value, slug: $("hSlug").value, maxUsd: $("hMax").value });
 $("hDry").onclick = async () => { if (await post("/api/run", chapter(true))) showNow(); };
 $("hRun").onclick = async () => { if (confirm("This spends money on OpenRouter, up to $" + $("hMax").value + ". Start?") && await post("/api/run", chapter(false))) showNow(); };
+$("bRun").onclick = async () => { const n = (state.batch || []).length; if (confirm("This spends money on OpenRouter: up to $" + $("bMax").value + " for each of " + n + " chapter(s). Start?") && await post("/api/run", { type: "batch", together: $("bTogether").value, maxUsd: $("bMax").value })) showNow(); };
 $("stop").onclick = () => post("/api/stop");
 $("folderSave").onclick = () => post("/api/folder", { folder: $("folder").value });
 

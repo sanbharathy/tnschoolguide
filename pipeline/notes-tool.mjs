@@ -19,6 +19,7 @@
 //        --medium ta --subject physics --number 2 --slug kinematics [--max-usd 2] [--dry-run]
 
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -102,12 +103,27 @@ async function prices() {
 
 const spend = { total: 0, byModel: {}, limit: Infinity };
 
-async function ask(model, messages, { maxTokens = 8000, json = false, thinking = "", tries = 3 } = {}) {
+// Text-only answers are kept on disk, so a run that stops half way does not pay twice for finished work.
+async function ask(model, messages, options = {}) {
+  const textOnly = messages.every((m) => typeof m.content === "string");
+  if (!textOnly) return askModel(model, messages, options);
+  const key = createHash("sha256").update(model + "\n" + JSON.stringify(messages)).digest("hex").slice(0, 32);
+  const file = path.join(WORK, "answers", key + ".json");
+  if (fs.existsSync(file)) return { ...JSON.parse(fs.readFileSync(file, "utf8")), cost: 0 };
+  const answer = await askModel(model, messages, options);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, JSON.stringify({ text: answer.text, cut: answer.cut }));
+  return answer;
+}
+
+async function askModel(model, messages, { maxTokens = 8000, json = false, thinking = "", tries = 3, timeout = 240000, fast = false } = {}) {
   if (spend.total >= spend.limit) fail(`spending limit ${usd(spend.limit)} reached (spent ${usd(spend.total)}).`);
   const body = { model, messages, max_tokens: maxTokens, temperature: 0.1, usage: { include: true } };
   if (json) body.response_format = { type: "json_object" };
   // Typing out a page needs little thinking; without this some models think the whole allowance away.
   if (thinking) body.reasoning = { effort: thinking };
+  // Ask OpenRouter for whichever provider of this model answers fastest.
+  if (fast) body.provider = { sort: "throughput" };
   let lastError = "";
   for (let attempt = 0; attempt < tries; attempt++) {
     if (attempt) await new Promise((r) => setTimeout(r, 2000 * 2 ** attempt));
@@ -117,7 +133,7 @@ async function ask(model, messages, { maxTokens = 8000, json = false, thinking =
         method: "POST",
         headers: { Authorization: "Bearer " + apiKey(), "Content-Type": "application/json" },
         body: JSON.stringify(body),
-        signal: AbortSignal.timeout(150000),
+        signal: AbortSignal.timeout(timeout),
       });
     } catch (e) {
       lastError = String(e);
@@ -192,7 +208,7 @@ async function readPage(model, pdf, page, imageFolder) {
   let answer;
   let used = model;
   try {
-    answer = await ask(model, messages, { maxTokens: 8000, thinking: "low", tries: 2 });
+    answer = await ask(model, messages, { maxTokens: 8000, thinking: "low", tries: 2, timeout: 90000 });
   } catch (e) {
     // Some pages make a model think in circles and return nothing. Hand that page to the stand-in reader.
     const standIn = models.readerFallback;
@@ -226,28 +242,36 @@ described in words; named scientists, dates, constants and values the book gives
 Leave out worked examples and the end-of-chapter exercise: those are handled separately.
 Do not write a chapter title and do not use ## headings.`;
 
-const REST_TASK = `Below are (A) the notes body already written for this chapter and (B) the full textbook text of the chapter.
-Write the remaining parts, in exactly this order and with exactly these headings:
+// The closing sections are written by four workers at the same time, each with only the text it needs.
+const CLOSING = {
+  top: `Below is the notes body of one textbook chapter. Write exactly this and nothing else:
 
 TITLE: <Tamil chapter title> | <English chapter title>
 
 ## கற்றல் நோக்கங்கள்
 4 to 8 bullets on what the chapter covers.
 
-## தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்
-3 to 8 representative worked examples from the textbook, worked in full. End each with a line **விடை: ...**
-
-## பயிற்சி வினாக்கள்
-Representative multiple-choice questions from the book's exercise, each followed by **விடை: ...** only if the book
-gives the answer; then the short-answer and long-answer questions listed.
-
 ## நினைவில் கொள்க
 Key points, formula sheet, common mistakes.
 
-## கலைச்சொற்கள்
-A Markdown table with exactly three columns: | தமிழ்ச் சொல் | English | பொருள் | for the chapter's important terms.
+The TITLE line comes first, on one line.`,
+  examples: `Below is the textbook text of one chapter. Write exactly one section:
 
-The TITLE line comes first, on one line, then the sections.`;
+## தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்
+3 to 8 representative worked examples from the textbook (எடுத்துக்காட்டு ...), each worked in full as the book
+works it. Cover each method the chapter teaches. End each with a line **விடை: ...**`,
+  exercise: `Below are the last pages of one textbook chapter, which hold its exercise. Write exactly one section:
+
+## பயிற்சி வினாக்கள்
+Representative multiple-choice questions from the book's exercise with their options, each followed by
+**விடை: ...** only if the book gives the answer; then the short-answer and long-answer questions listed;
+then numerical problems with the book's answers.`,
+  glossary: `Below is the notes body of one textbook chapter. Write exactly one section:
+
+## கலைச்சொற்கள்
+A Markdown table with exactly three columns: | தமிழ்ச் சொல் | English | பொருள் | for the chapter's important
+terms (20 to 40 rows), using only terms that appear in the notes.`,
+};
 
 const CHECK_TASK = `You are checking study notes against the textbook text they were made from.
 List every place where the notes disagree with the textbook: a wrong or changed number, unit, formula, name, date,
@@ -334,7 +358,8 @@ async function cmdChapter(a) {
   const imageFolder = path.join(WORK, "images", safe(path.basename(a.pdf)));
   console.log("Reading pages with " + models.reader + " ...");
   renderPages(a.pdf, from, to, imageFolder);
-  const texts = await pool(pages, 4, (p) => readPage(models.reader, a.pdf, p, imageFolder));
+  const workers = Math.min(Math.max(Number(a.workers) || 8, 1), 16);
+  const texts = await pool(pages, workers, (p) => readPage(models.reader, a.pdf, p, imageFolder));
   fs.rmSync(imageFolder, { recursive: true, force: true });
   const marked = pages.map((p, i) => `[[PDF page ${p}]]\n${texts[i]}`);
   const unclear = texts.join("\n").split("[தெளிவில்லை]").length - 1;
@@ -342,66 +367,96 @@ async function cmdChapter(a) {
   // 2. write the body, a few pages at a time
   console.log("Writing notes with " + models.writer + " ...");
   const groups = [];
-  for (let i = 0; i < marked.length; i += 10) groups.push(marked.slice(i, i + 10).join("\n\n"));
-  const bodies = [];
+  const perPart = Math.min(Math.max(Number(a["pages-per-part"]) || 6, 2), 12);
+  for (let i = 0; i < marked.length; i += perPart) groups.push(marked.slice(i, i + perPart).join("\n\n"));
   const cutParts = [];
-  for (let i = 0; i < groups.length; i++) {
-    const tail = bodies.length ? "\n\nThe previous part ended like this (continue from it, do not repeat it):\n" + bodies.at(-1).slice(-600) : "";
+  let written = 0;
+  // Every part is written at the same time by its own worker.
+  const bodies = await pool(groups, workers, async (group, i) => {
     const part = await ask(
       models.writer,
       [
         { role: "system", content: STYLE },
-        { role: "user", content: `${BODY_TASK}${tail}\n\nTEXTBOOK PAGES:\n${groups[i]}` },
+        {
+          role: "user",
+          content:
+            `${BODY_TASK}\nThis is part ${i + 1} of ${groups.length}; other parts are written separately. ` +
+            `Cover only these pages. If they begin in the middle of a section, carry on with that section's content ` +
+            `without repeating its heading.\n\nTEXTBOOK PAGES:\n${group}`,
+        },
       ],
-      { maxTokens: 16000 },
+      { maxTokens: 12000, fast: true },
     );
     if (part.cut) cutParts.push(i + 1);
-    bodies.push(part.text.trim());
-    console.log(`  wrote part ${i + 1} of ${groups.length}  (spent so far ${usd(spend.total)})`);
-  }
+    console.log(`  wrote part ${i + 1} of ${groups.length}  (${++written} done, spent so far ${usd(spend.total)})`);
+    return part.text.trim();
+  });
   const body = bodies.join("\n\n");
-  const rest = await ask(
-    models.writer,
-    [
-      { role: "system", content: STYLE },
-      { role: "user", content: `${REST_TASK}\n\n(A) NOTES BODY:\n${body}\n\n(B) TEXTBOOK TEXT:\n${marked.join("\n\n")}` },
-    ],
-    { maxTokens: 16000 },
+  const closingInput = {
+    top: "NOTES BODY:\n" + body,
+    examples: "TEXTBOOK TEXT:\n" + marked.join("\n\n"),
+    exercise: "TEXTBOOK PAGES:\n" + marked.slice(-14).join("\n\n"),
+    glossary: "NOTES BODY:\n" + body,
+  };
+  const closingJob = Promise.all(
+    Object.keys(CLOSING).map(async (key) => {
+      const part = await ask(
+        models.writer,
+        [
+          { role: "system", content: STYLE },
+          { role: "user", content: `${CLOSING[key]}\n\n${closingInput[key]}` },
+        ],
+        { maxTokens: 10000, fast: true },
+      );
+      if (part.cut) cutParts.push("closing: " + key);
+      console.log(`  wrote closing section "${key}"  (spent so far ${usd(spend.total)})`);
+      return [key, part.text.trim()];
+    }),
   );
-  if (rest.cut) cutParts.push("closing sections");
-  const titleLine = rest.text.match(/^TITLE:\s*(.+?)\s*\|\s*(.+)$/m);
-  const titleTa = titleLine ? titleLine[1].trim() : "[சரிபார்க்க: பாடத் தலைப்பு]";
-  const titleEn = titleLine ? titleLine[2].trim() : String(a.slug);
-  const sections = rest.text.replace(/^TITLE:.*$/m, "").trim();
-  const goalsEnd = sections.indexOf("## தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்");
-  const goals = goalsEnd > 0 ? sections.slice(0, goalsEnd).trim() : "";
-  const closing = goalsEnd > 0 ? sections.slice(goalsEnd).trim() : sections;
-  const source = a.book ? `${a.book}; ` : "";
-  const notes =
-    `# அலகு ${Number(a.number)}: ${titleTa} (${titleEn})\n\n` +
-    `${source}PDF பக்கங்கள் ${from} முதல் ${to} வரை.\n\n` +
-    `${goals}\n\n## பாடப்பொருள்\n\n${body}\n\n${closing}\n`;
 
-  // 3. check
+  // 3. check, every part at the same time, while the closing sections are being written
   console.log("Checking with " + models.checker + " ...");
   const problems = [];
-  for (let i = 0; i < groups.length; i++) {
-    const answer = await ask(
-      models.checker,
-      [
-        { role: "system", content: CHECK_TASK },
-        { role: "user", content: `TEXTBOOK TEXT:\n${groups[i]}\n\nNOTES:\n${bodies[i]}` },
-      ],
-      { maxTokens: 4000, json: true },
-    );
-    console.log(`  checked part ${i + 1} of ${groups.length}  (spent so far ${usd(spend.total)})`);
+  let checked = 0;
+  const checkJob = pool(groups, workers, async (group, i) => {
+    let answer;
+    try {
+      answer = await ask(
+        models.checker,
+        [
+          { role: "system", content: CHECK_TASK },
+          { role: "user", content: `TEXTBOOK TEXT:\n${group}\n\nNOTES:\n${bodies[i]}` },
+        ],
+        { maxTokens: 8000, json: true, fast: true, thinking: "low", tries: 2 },
+      );
+    } catch {
+      problems.push({ part: i + 1, notes: "", textbook: "", why: "the checker gave no answer for this part; check this part by hand" });
+      console.log(`  part ${i + 1} of ${groups.length} could NOT be checked  (${++checked} done)`);
+      return;
+    }
+    console.log(`  checked part ${i + 1} of ${groups.length}  (${++checked} done, spent so far ${usd(spend.total)})`);
     try {
       const found = JSON.parse(answer.text.replace(/^```(?:json)?|```$/gm, "")).problems || [];
       for (const f of found) problems.push({ part: i + 1, ...f });
     } catch {
       problems.push({ part: i + 1, notes: "", textbook: "", why: "checker answer could not be read; check this part by hand" });
     }
-  }
+  });
+  const [closingParts] = await Promise.all([closingJob, checkJob]);
+  const closing = Object.fromEntries(closingParts);
+  problems.sort((x, y) => x.part - y.part);
+  const titleLine = closing.top.match(/^TITLE:\s*(.+?)\s*\|\s*(.+)$/m);
+  const titleTa = titleLine ? titleLine[1].trim() : "[சரிபார்க்க: பாடத் தலைப்பு]";
+  const titleEn = titleLine ? titleLine[2].trim() : String(a.slug);
+  const top = closing.top.replace(/^TITLE:.*$/m, "").trim();
+  const cutAt = top.indexOf("## நினைவில் கொள்க");
+  const goals = cutAt > 0 ? top.slice(0, cutAt).trim() : top;
+  const remember = cutAt > 0 ? top.slice(cutAt).trim() : "";
+  const source = a.book ? `${a.book}; ` : "";
+  const notes =
+    `# அலகு ${Number(a.number)}: ${titleTa} (${titleEn})\n\n` +
+    `${source}PDF பக்கங்கள் ${from} முதல் ${to} வரை.\n\n` +
+    `${goals}\n\n## பாடப்பொருள்\n\n${body}\n\n${closing.examples}\n\n${closing.exercise}\n\n${remember}\n\n${closing.glossary}\n`;
 
   // 4. save
   const folder = path.join(DRAFTS, String(a.class), String(a.medium), String(a.subject));
@@ -426,12 +481,45 @@ async function cmdChapter(a) {
   console.log(`Spent ${usd(spend.total)}. Checker found ${problems.length} mismatch(es); ${unclear} unreadable spot(s).`);
 }
 
+// Several chapters at once: each chapter is its own worker process with its own spending limit.
+async function cmdBatch(a) {
+  const file = path.resolve(ROOT, a.file || "pipeline/batch.json");
+  if (!fs.existsSync(file)) fail("batch list not found: " + file);
+  const list = JSON.parse(fs.readFileSync(file, "utf8")).chapters || [];
+  if (!list.length) fail("the batch list has no chapters");
+  const together = Math.min(Math.max(Number(a.together) || 3, 1), 6);
+  const { spawn } = await import("node:child_process");
+  console.log(`${list.length} chapter(s), ${together} at a time, each stops at ${usd(Number(a["max-usd"] || 2))}.`);
+  const results = await pool(list, together, (c) =>
+    new Promise((resolve) => {
+      const tag = `[${c.subject} ${c.number}]`;
+      const done = path.join(DRAFTS, String(c.class), String(c.medium), String(c.subject), `${String(c.number).padStart(2, "0")}-${c.slug}.md`);
+      if (fs.existsSync(done) && !a.redo) {
+        console.log(`${tag} draft already exists, skipped`);
+        return resolve({ tag, code: 0 });
+      }
+      const child = spawn(process.execPath, [
+        fileURLToPath(import.meta.url), "chapter", "--pdf", path.resolve(ROOT, c.pdf), "--from", String(c.from), "--to", String(c.to),
+        "--class", String(c.class), "--medium", String(c.medium), "--subject", String(c.subject),
+        "--number", String(c.number), "--slug", String(c.slug), "--max-usd", String(a["max-usd"] || 2),
+      ]);
+      const show = (chunk) => String(chunk).split("\n").filter((l) => l.trim()).forEach((l) => console.log(`${tag} ${l}`));
+      child.stdout.on("data", show);
+      child.stderr.on("data", show);
+      child.on("close", (code) => resolve({ tag, code }));
+    }),
+  );
+  const failed = results.filter((r) => r.code !== 0);
+  console.log(`\nBatch finished: ${results.length - failed.length} done, ${failed.length} with a problem${failed.length ? " (" + failed.map((f) => f.tag).join(", ") + ")" : ""}.`);
+}
+
 const args = parseArgs(process.argv.slice(2));
 const command = args._[0];
 process.on("uncaughtException", (e) => fail(e.message));
 if (command === "models") await cmdModels();
 else if (command === "compare") await cmdCompare(args);
 else if (command === "chapter") await cmdChapter(args).catch((e) => fail(e.message));
+else if (command === "batch") await cmdBatch(args);
 else {
-  console.log("Commands: models | compare --pdf <file> --pages 23,24 | chapter --pdf <file> --from N --to N --class 11 --medium ta --subject physics --number 2 --slug kinematics [--book \"...\"] [--max-usd 2] [--dry-run]");
+  console.log("Commands: models | batch [--file pipeline/batch.json] [--together 3] | compare --pdf <file> --pages 23,24 | chapter --pdf <file> --from N --to N --class 11 --medium ta --subject physics --number 2 --slug kinematics [--book \"...\"] [--max-usd 2] [--dry-run]");
 }

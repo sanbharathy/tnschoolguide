@@ -168,6 +168,13 @@ const server = http.createServer(async (req, res) => {
       bookFolder: settings().bookFolder,
       readings: readings(),
       drafts: drafts(),
+      batch: (() => {
+        try {
+          return JSON.parse(fs.readFileSync(path.join(HERE, "batch.json"), "utf8")).chapters || [];
+        } catch {
+          return [];
+        }
+      })(),
       hasKey: !!process.env.OPENROUTER_API_KEY || (fs.existsSync(keyFile) && /^\s*OPENROUTER_API_KEY\s*=\s*\S+/m.test(fs.readFileSync(keyFile, "utf8"))),
     });
   }
@@ -211,7 +218,7 @@ const server = http.createServer(async (req, res) => {
 
   if (req.method === "POST" && url.pathname === "/api/run") {
     const b = await body(req);
-    const pdf = bookPath(b.pdf);
+    const pdf = b.type === "batch" ? "-" : bookPath(b.pdf);
     if (!pdf) return send(res, 400, { error: "choose a textbook" });
     const limit = String(Math.min(Math.max(Number(b.maxUsd) || 1, 0.05), 20));
     let args;
@@ -231,6 +238,9 @@ const server = http.createServer(async (req, res) => {
       ];
       if (b.dryRun) args.push("--dry-run");
       title = `${b.dryRun ? "Cost guess" : "Chapter"}: ${b.subject} ${b.number} (${b.slug}), pages ${b.from} to ${b.to}`;
+    } else if (b.type === "batch") {
+      args = ["batch", "--together", String(Math.min(Math.max(Number(b.together) || 3, 1), 6)), "--max-usd", limit];
+      title = "Batch: every chapter in pipeline/batch.json";
     } else return send(res, 400, { error: "unknown job" });
     return start(title, args) ? send(res, 200, { ok: true }) : send(res, 409, { error: "a job is already running" });
   }

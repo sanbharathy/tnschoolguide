@@ -95,7 +95,7 @@ export default function Donate() {
         <div className="give">
           {qr ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img className="give-qr" src={qr} alt="நன்கொடைக்கான UPI QR குறியீடு" width={240} height={240} />
+            <img className="give-qr" src={qr} alt="நன்கொடைக்கான UPI QR குறியீடு" width={500} height={694} />
           ) : (
             <div className="give-qr give-soon">QR குறியீடு விரைவில்<span lang="en">QR code coming soon</span></div>
           )}
@@ -104,8 +104,23 @@ export default function Donate() {
             <p>
               பணம் அனுப்பும் முன், செயலியில் பெறுநர் பெயர் <strong>{donate.payeeName}</strong> என்று காட்டுகிறதா என்று
               சரிபார்க்கவும்.
-              {donate.upiId && <> UPI ID: <strong>{donate.upiId}</strong></>}
             </p>
+            {donate.upiId && (
+              <>
+                <p>
+                  UPI ID: <strong className="upi-id">{donate.upiId}</strong>
+                </p>
+                <p className="upi-open">
+                  <a
+                    className="button"
+                    href={`upi://pay?pa=${donate.upiId}&pn=${encodeURIComponent(donate.payeeName)}&cu=INR`}
+                  >
+                    UPI செயலியில் திற
+                  </a>
+                  <span>இதே கைப்பேசியில் படிக்கிறீர்களா? இந்தப் பொத்தானைத் தட்டுங்கள்.</span>
+                </p>
+              </>
+            )}
           </div>
         </div>
 

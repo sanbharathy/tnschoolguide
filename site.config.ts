@@ -15,11 +15,10 @@ export const site = {
 
 // Donation page. The owner fills these in; nothing here is guessed.
 export const donate = {
-  // PLACEHOLDER: put the QR picture in public/ and write its file name here,
-  // for example "/donate-qr.png". While empty, the page says the QR is coming.
-  qrImage: "",
-  // PLACEHOLDER: the UPI ID shown under the QR so people can check the payee.
-  upiId: "",
-  // Name people should see in their UPI app before paying.
-  payeeName: "Aazhli Trust",
+  // QR picture supplied by the owner 2026-12-03; the file is in public/.
+  qrImage: "/donate-qr.jpg",
+  // UPI ID printed on that QR picture.
+  upiId: "eluzthupilzhai@okaxis",
+  // Name the donor's UPI app shows before paying. It must match the QR.
+  payeeName: "Eluzthu Pilzhai",
 };

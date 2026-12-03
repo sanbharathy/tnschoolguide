@@ -131,6 +131,7 @@ copied passages. Never change a number, unit, name or formula. Anything unsure i
   via OpenRouter rather than Claude).
 - Donation page must stay transparent, logical and story-led; place it where users see it often.
 - English medium later under `/en/...`, existing addresses must not change.
+- Later phases (owner, 3 Dec 2026): look at https://huggingface.co/datasets/Hemanth-thunder/ocr-data-tnpsc (9,217 short Tamil text rows, 4.4 MB, 30+ Tamil-medium school books and some TNPSC material, "presumed public domain"). Licence and accuracy unchecked; not used yet.
 
 ## Lessons learned and tools (added 3 Dec 2026 by Grok; for every assistant)
 - Kinematics test (Physics unit 2, cheap models): cost $0.11 for 64 pages; all numbers and formulas matched `content/`. The checker's one complaint was false (the reader misread a page), so a checker flag is a hint to verify, never a fact.

@@ -91,7 +91,7 @@
         <label>Page<select id="rPage"></select></label>
       </div>
       <div class="split">
-        <div><div class="muted" style="margin-bottom:.4rem">Textbook page</div><img id="rImg" alt="textbook page" hidden></div>
+        <div><div class="muted" style="margin-bottom:.4rem">Textbook page</div><div id="rImgBox" class="muted">Pick a page to see it here.</div></div>
         <div><div class="tabs" id="rModels"></div><div class="text" id="rText">No readings yet.</div></div>
       </div>
     </div>
@@ -220,7 +220,10 @@ async function drawReading() {
   if (key === shown || !picked.model) return;
   shown = key;
   const img = "/api/page.jpg?pdf=" + encodeURIComponent(pdf) + "&page=" + page;
-  if ($("rImg").dataset.src !== img) { $("rImg").dataset.src = img; $("rImg").src = img; $("rImg").hidden = false; }
+  if ($("rImgBox").dataset.src !== img) {
+    const picture = new Image(); picture.alt = "textbook page"; picture.src = img;
+    $("rImgBox").dataset.src = img; $("rImgBox").replaceChildren(picture);
+  }
   $("rText").textContent = await (await fetch("/api/text?pdf=" + encodeURIComponent(pdf) + "&model=" + encodeURIComponent(picked.model) + "&page=" + page)).text();
 }
 $("rPdf").onchange = $("rPage").onchange = () => { shown = ""; draw(); };

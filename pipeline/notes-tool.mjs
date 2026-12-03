@@ -261,7 +261,7 @@ The TITLE line comes first, on one line.`,
   examples: `Below is the textbook text of one chapter. Write exactly one section:
 
 ## தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்
-3 to 8 representative worked examples from the textbook (எடுத்துக்காட்டு ...), each worked in full as the book
+5 or 6 representative worked examples from the textbook (எடுத்துக்காட்டு ...), each worked in full as the book
 works it, in at most 12 lines each. Cover each method the chapter teaches. End each with a line **விடை: ...**`,
   exercise: `Below are the last pages of one textbook chapter, which hold its exercise. Write exactly one section:
 
@@ -409,7 +409,7 @@ async function cmdChapter(a) {
           { role: "system", content: STYLE },
           { role: "user", content: `${CLOSING[key]}\n\n${closingInput[key]}` },
         ],
-        { maxTokens: 10000, fast: true },
+        { maxTokens: 16000, fast: true },
       );
       if (part.cut) cutParts.push("closing: " + key);
       console.log(`  wrote closing section "${key}"  (spent so far ${usd(spend.total)})`);

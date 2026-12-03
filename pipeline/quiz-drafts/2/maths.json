@@ -1,0 +1,248 @@
+{
+  "id": "2/maths",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "2/maths/original-1",
+      "prompt": "அழிப்பானை மை ஒற்றியில் அழுத்தி, வெள்ளைத் தாளில் பதித்தால் கிடைக்கும் வடிவம் எது?",
+      "options": [
+        "வட்டம்",
+        "செவ்வகம்",
+        "முக்கோணம்",
+        "கோளம்"
+      ],
+      "answer": 1,
+      "hint": "அழிப்பானின் தட்டையான அடிப்பகுதியின் வடிவத்தை நினைவுபடுத்துக.",
+      "explanation": "அழிப்பானின் அடிப்பகுதி செவ்வக வடிவில் உள்ளது. மை ஒற்றியில் அழுத்தித் தாளில் பதிக்கும்போது, முப்பரிமாணப் பொருளின் அந்தப் பக்கம் இருபரிமாண செவ்வகப் பதிவாகக் கிடைக்கும்.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_1_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-2",
+      "prompt": "களிமண்ணால் கோள வடிவப் பந்து செய்து, அதை மேசையில் உருட்டினால் கிடைக்கும் முப்பரிமாண வடிவம் எது?",
+      "options": [
+        "கனச்சதுரம்",
+        "முக்கோணம்",
+        "உருளை",
+        "செவ்வகம்"
+      ],
+      "answer": 2,
+      "hint": "களிமண் செயல்பாட்டின் முதல் படியிலிருந்து அடுத்த வடிவம் எது என்று யோசி.",
+      "explanation": "பாடத்தில் கொடுக்கப்பட்ட வரிசைப்படி, கோள வடிவக் களிமண் பந்தை உருட்டினால் உருளை கிடைக்கும். உருளையிலிருந்து கனச்செவ்வகமும், அதிலிருந்து கனச்சதுரமும் செய்யப்படுகின்றன.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_1_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-3",
+      "prompt": "எண் 24 இல் பத்துகள் இடத்தில் உள்ள 2 இன் இடமதிப்பு என்ன?",
+      "options": [
+        "இரண்டு",
+        "இருபது",
+        "நான்கு",
+        "நாற்பது"
+      ],
+      "answer": 1,
+      "hint": "பத்துகள் இடத்தில் நிற்கும் இலக்கம் எத்தனை மணிகளைக் காட்டும் என எண்ணிப் பார்.",
+      "explanation": "24 இல் 2 பத்துகள் இடத்தில் உள்ளது. எனவே அதன் இடமதிப்பு இருபது (20 மணிகள்). 4 மட்டும் ஒன்றுகள் இடத்தில் இருப்பதால் அதன் இடமதிப்பு 4 ஒன்றுகள்.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_1_-_2025_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-4",
+      "prompt": "மஞ்சள் தொட்டியில் 9 பூக்களும், நீலத் தொட்டியில் 5 பூக்களும் உள்ளன. சரியான கூற்று எது?",
+      "options": [
+        "5 என்பது 9ஐ விடப் பெரியது",
+        "9 மற்றும் 5 சமமானவை",
+        "9 என்பது 5ஐ விடப் பெரியது",
+        "நீலத் தொட்டியில் அதிக பூக்கள் உள்ளன"
+      ],
+      "answer": 2,
+      "hint": "எந்தத் தொட்டியில் பூக்கள் அதிகம் என்று எண்ணிக்கையை ஒப்பிடு.",
+      "explanation": "9 பூக்கள் 5 பூக்களை விட அதிகம். எனவே 9 என்பது 5ஐ விடப் பெரியது; மஞ்சள் தொட்டியில் அதிக பூக்களும், நீலத் தொட்டியில் குறைவான பூக்களும் உள்ளன.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_1_-_2025_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-5",
+      "prompt": "நேர்கோட்டுக் குறிகளால் எண்ணும்போது, ஒரு முழுக் குழுவில் எத்தனை எண்ணிக்கை இருக்கும்?",
+      "options": [
+        "4",
+        "10",
+        "6",
+        "5"
+      ],
+      "answer": 3,
+      "hint": "நான்கு நேர்க்கோடுகளின் குறுக்கே ஒரு சாய்கோடு வரையும் முறையை நினைவுகூர்க.",
+      "explanation": "நேர்கோட்டுக் குறிகள் ஐந்தின் குழுக்களாக எண்ண உதவுகின்றன. நான்கு நேர்க்கோடுகள் மற்றும் அவற்றின் குறுக்கே ஒரு சாய்கோடு, ஆக மொத்தம் ஐந்து என்பதைக் குறிக்கும்.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_3_-_2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_III_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-6",
+      "prompt": "39, 70, 44, 86, 71 ஆகிய எண்களை ஏறுவரிசையில் அமைத்தால் கிடைக்கும் வரிசை எது?",
+      "options": [
+        "86, 71, 70, 44, 39",
+        "39, 44, 70, 71, 86",
+        "39, 44, 71, 70, 86",
+        "44, 39, 70, 86, 71"
+      ],
+      "answer": 1,
+      "hint": "ஏறுவரிசை என்றால் எந்த எண்ணிலிருந்து தொடங்க வேண்டும் என யோசி.",
+      "explanation": "ஏறுவரிசை என்பது மிகச்சிறிய எண்ணிலிருந்து மிகப்பெரிய எண் வரை அமைப்பது. முதலில் பத்துகளை ஒப்பிட்டால் 39 சிறியது, அடுத்து 44, பிறகு 70 மற்றும் 71, கடைசியில் 86.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_2_-_2025_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-7",
+      "prompt": "புடவை போன்ற அதிக நீளமுள்ள பொருள், படச் சட்டம் போன்ற குறைந்த நீளமுள்ள பொருள் ஆகியவற்றை அளக்கப் பயன்படும் திட்ட அலகுகள் முறையே எவை?",
+      "options": [
+        "சென்டிமீட்டர், மீட்டர்",
+        "இரண்டும் மீட்டர்",
+        "மீட்டர், சென்டிமீட்டர்",
+        "இரண்டும் சென்டிமீட்டர்"
+      ],
+      "answer": 2,
+      "hint": "நீளம் அதிகமானால் பெரிய அலகு, குறைவானால் சிறிய அலகு.",
+      "explanation": "அதிக நீளம் கொண்ட பொருள்கள் மீட்டரிலும், குறைந்த நீளம் கொண்ட பொருள்கள் சென்டிமீட்டரிலும் அளக்கப்படுகின்றன. எனவே புடவை மீட்டரிலும், படச் சட்டம் சென்டிமீட்டரிலும் அளக்கப்படும்.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_1_-_2025_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-8",
+      "prompt": "ஒரு கூட்டல் கூற்றிலிருந்து எத்தனை கழித்தல் கூற்றுகளை உருவாக்கலாம்?",
+      "options": [
+        "ஒன்று",
+        "இரண்டு",
+        "மூன்று",
+        "நான்கு"
+      ],
+      "answer": 1,
+      "hint": "கூட்டலில் உள்ள மூன்று எண்களை வைத்து மாற்றி எழுதிப் பார்.",
+      "explanation": "கூட்டல் கூற்றில் உள்ள மொத்த எண்ணிலிருந்து, கூட்டப்பட்ட இரு எண்களையும் தனித்தனியாகக் கழித்து எழுதலாம். எனவே ஒரு கூட்டல் கூற்றிலிருந்து இரண்டு கழித்தல் கூற்றுகள் கிடைக்கும்.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_1_-_2025_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-9",
+      "prompt": "48 இலிருந்து 0 ஐக் கழித்தால் கிடைக்கும் எண் எது?",
+      "options": [
+        "0",
+        "8",
+        "48",
+        "40"
+      ],
+      "answer": 2,
+      "hint": "பூஜ்ஜியம் கழிப்பது என்பது எத்தனை பொருள்களை எடுப்பதைக் குறிக்கும்?",
+      "explanation": "பூஜ்ஜியத்தைக் கழிப்பது என்பது எதையும் எடுக்கவில்லை என்று பொருள். எனவே எந்த எண்ணிலிருந்து 0 ஐக் கழித்தாலும் அதே எண் கிடைக்கும்; 48 கழித்தல் 0 சமம் 48.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_2_-_2025_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-10",
+      "prompt": "இரவி 20 நாவற்பழங்களைத் தன் 5 நண்பர்களுக்கு, ஒவ்வொரு சுற்றிலும் ஒரு பழம் வீதம் சமமாக வழங்கினார். ஒவ்வொரு நண்பருக்கும் எத்தனை பழங்கள் கிடைத்தன?",
+      "options": [
+        "5",
+        "4",
+        "15",
+        "20"
+      ],
+      "answer": 1,
+      "hint": "20 இலிருந்து 5 ஐ எத்தனை முறை கழித்தால் பூஜ்ஜியம் வரும் என எண்ணு.",
+      "explanation": "20 கழித்தல் 5 சமம் 15, 15 கழித்தல் 5 சமம் 10, 10 கழித்தல் 5 சமம் 5, 5 கழித்தல் 5 சமம் 0. நான்கு சுற்றுகள் நடந்ததால் ஒவ்வொரு நண்பரும் நான்கு பழங்கள் பெற்றனர்.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_3_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_III_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-11",
+      "prompt": "எளிய தராசில் கனமான பொருள் உள்ள எடைத் தட்டு எப்படி இருக்கும்?",
+      "options": [
+        "மேலே உயரும்",
+        "நேர்க்கோட்டில் நிற்கும்",
+        "பக்கவாட்டில் சாயும்",
+        "கீழே இறங்கும்"
+      ],
+      "answer": 3,
+      "hint": "இலேசான பொருள் உள்ள தட்டு எங்கே செல்லும் என்று முதலில் நினைவுகூர்க.",
+      "explanation": "எளிய தராசில் கனமான பொருள் உள்ள தட்டு கீழே இறங்கும்; இலேசான பொருள் உள்ள தட்டு மேலே போகும். இரு தட்டுகளிலும் எடை சமமாக இருந்தால் மட்டுமே அவை நேர்க்கோட்டில் நிற்கும்.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_3_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_III_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "2/maths/original-12",
+      "prompt": "50 ரூபாய் நோட்டுக்குச் சமமாக எத்தனை பத்து ரூபாய் நோட்டுகள் தேவை?",
+      "options": [
+        "10",
+        "5",
+        "50",
+        "2"
+      ],
+      "answer": 1,
+      "hint": "பத்து, இருபது, முப்பது எனப் பத்துகளாக எண்ணிப் பார்.",
+      "explanation": "10 ஐ ஐந்து முறை கூட்டினால் 50 கிடைக்கும். எனவே 50 ரூபாய் என்பது ஐந்து பத்து ரூபாய்க்குச் சமம்.",
+      "kind": "concept",
+      "chapter": "Class_2_Mathematics_Tamil_Mathematics_-_Term_3_-_2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_III_VOL-II_TM.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

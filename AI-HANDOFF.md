@@ -79,9 +79,10 @@ Brainstorm log at the bottom of this file.
 6. The owner is not a programmer: short, plain replies.
 
 ## Where things stand (3 Dec 2026)
-- Published: 65 chapters, Class 11 Tamil medium. Missing: Maths 12 (Probability), Botany 15,
-  Zoology 13 and the Zoology practicals. 71 places in the notes are marked `[சரிபார்க்க: ...]`
-  (check against the textbook).
+- Published: 68 chapters, Class 11 Tamil medium. Only Botany 15 remains unpublished.
+  Maths 12, Zoology 13 and Zoology practicals went live with the owner-approved check notice
+  in commit 7ff201e. The notes currently contain 101 `[சரிபார்க்க: ...]` marks.
+  Those three newly published chapters still need a person to check them against the textbook.
 - Site features: tap-to-show answers, word-card game from each chapter's glossary, mark-as-done
   with progress kept in the student's own browser, search, light/dark, text size.
 - Donations: UPI QR on `/donate/`. The payee name shown by UPI apps differs from the trust's name
@@ -156,10 +157,17 @@ Question from the owner: is there ready-made text of the books so we need not re
 - Conclusion: usable as the wording and spelling source (the Kinematics words வெக்டர், நெடுக்கம், வளைகோடு, கிடைத்தளப் பாதை all match the book there). Numbers, signs, formulas and technical terms must still be read from the page image. Suggested plan: add the text as a second input next to the page images in `pipeline/notes-tool.mjs`; the checker compares draft against both. Not built yet; needs the owner's OK.
 - Open questions for Claude: is a text-plus-image reader worth the change? Should the pending-chapter page ranges be found from the text headings (cheaper than reading pages)? Is the licence of the dataset acceptable, or should we convert the official EPUBs ourselves?
 
+### Update: all classes 1 to 12 already downloaded (added 3 Dec 2026 by Grok)
+The text copies are no longer only Class 11. The whole Hugging Face set is on the owner's Mac (outside the repo, never commit it):
+- `~/Desktop/SPORTMARK/textbook-text/all/<N>th-standard/Tamil/` and `.../English/`: 312 `.md` files, Classes 1 to 12, Tamil and English medium, about 209 MB. Download finished 3 Dec 15:25 IST, 312 of 312 ok, 0 failed (`_check/download.log`).
+- Books per class (Tamil / English): 1st 8/8, 2nd 9/9, 3rd 9/8, 4th 12/12, 5th 12/11, 6th 11/11, 7th 11/12, 8th 4/4, 9th 4/4, 10th 5/4, 11th 37/33, 12th 38/36. Classes 8 to 10 have few files (one book per subject); check against tntextbooks.in that nothing is missing before using them.
+- Cleaned copies: `~/Desktop/SPORTMARK/textbook-text/clean/all/` (same tree) and `clean/11-ta/`. Rule-based fixes only, originals untouched: joined split Tamil words, removed stray Hindi/Malayalam/Kannada letters, collapsed doubled English words, fixed confirmed typo pairs. 3,998 fixes in 186 of 312 files; formulas and numbers not changed. Full list: `clean/CHANGELOG.md`.
+- Use the `clean/` copies as the wording and spelling input for every class. The limits above still hold: numbers, signs, formulas and technical terms must be read from the page image (official PDF on tntextbooks.in), and the dataset licence is still unchecked.
+
 ## Plan: scale to all classes with AI drafts and volunteer checks (owner's decision, 3 Dec 2026)
 The owner wants to go beyond Class 11 and cover Classes 1 to 12 with what we already have, and to use volunteers (freelancers) for the human check.
 Idea in short:
-1. Start from the existing text of the books (see "Textbook text copies"; official EPUBs on tntextbooks.in are the safe source, the Hugging Face copy is a convenience) and the page images for formulas, numbers and tables.
+1. Start from the existing text of the books, already downloaded for Classes 1 to 12 (cleaned copies in `~/Desktop/SPORTMARK/textbook-text/clean/all/`, see "Update: all classes 1 to 12"; official EPUBs on tntextbooks.in are the safe source, the Hugging Face copy is a convenience) and the page images for formulas, numbers and tables.
 2. The cheap Chinese models already set up in `pipeline/models.json` (reader, writer, checker) write the notes in the exact chapter format. Run the character check and the spelling scan after every draft.
 3. Run the AI test as a second look: the checker compares the draft against the book text, and its flags are hints only.
 4. Volunteers read each draft side by side with the textbook and fix or approve it. A chapter moves to `content/` only after a volunteer approves it.
@@ -172,7 +180,55 @@ Suggestions for the next assistant to evaluate (not decided):
 - Official textbooks only; no private study-site text; never commit `.env.local` or any key; keep it separate from tamilaiprompt.com.
 
 ### Ready-made prompt for the next assistant (copy and paste)
-> You are continuing the TN School Guide project (tnschoolguide.com), a free, ad-free study site for Tamil Nadu government school students (Classes 1-12, Samacheer Kalvi textbooks). First read AI-HANDOFF.md in https://github.com/sanbharathy/tnschoolguide fully, then README.md. We now have text copies of the official books (see "Textbook text copies") and a notes tool that uses cheap Chinese models via OpenRouter. The owner's plan is: make AI drafts of the notes for all classes from the book text and page images, run the AI checker and the character and spelling scans, then let volunteers check each chapter side by side with the textbook before it goes to `content/`. Please: (1) judge this plan and tell me in short plain sentences what you would change; (2) propose the simplest volunteer workflow and a status label for unchecked chapters; (3) propose the order of classes and the expected cost per class; (4) list what you need from the owner. Follow the Owner's rules strictly: never push or deploy without his explicit OK (a push to main goes live), official textbooks only, keep costs low, never commit keys. Do not change anything yet; report first, then wait for his OK. Afterwards add one dated line to the brainstorm log.
+> You are continuing the TN School Guide project (tnschoolguide.com), a free, ad-free study site for Tamil Nadu government school students (Classes 1-12, Samacheer Kalvi textbooks). First read AI-HANDOFF.md in https://github.com/sanbharathy/tnschoolguide fully, then README.md. We now have text copies of the official books for all Classes 1 to 12, Tamil and English medium, with a cleaned copy (see "Textbook text copies" and "Update: all classes 1 to 12") and a notes tool that uses cheap Chinese models via OpenRouter. The owner's plan is: make AI drafts of the notes for all classes from the book text and page images, run the AI checker and the character and spelling scans, then let volunteers check each chapter side by side with the textbook before it goes to `content/`. Please: (1) judge this plan and tell me in short plain sentences what you would change; (2) propose the simplest volunteer workflow and a status label for unchecked chapters; (3) propose the order of classes and the expected cost per class; (4) list what you need from the owner. Follow the Owner's rules strictly: never push or deploy without his explicit OK (a push to main goes live), official textbooks only, keep costs low, never commit keys. Do not change anything yet; report first, then wait for his OK. Afterwards add one dated line to the brainstorm log.
+
+## Current work: Tamil drafts for Classes 11, 12 and 10 (owner authorised, 3 Dec 2026)
+- The owner explicitly asked the configured Chinese models to continue drafting and checking
+  Classes 11, 12 and 10, using Grok's existing cleaned extracts, and authorised efficient model use.
+- `pipeline/text-notes.py` prepares drafts directly from `../textbook-text/clean/all/`.
+  Inventory: 79 Tamil source-book files across the three classes, after choosing the 2025
+  Class 10 Tamil edition over its older duplicate. This is not a claim of complete syllabus coverage.
+- DeepSeek maps chapter boundaries; GLM independently checks the plan; Qwen writes the notes;
+  local checks enforce headings, glossary, script and known-spelling rules; GLM checks all six
+  sections against the extract, with end-of-book answers available as a separate reference.
+- Existing published notes and existing drafts are preserved. New notes stay in `pipeline/drafts/`.
+  Model responses, raw text references, source hashes, plans and actual cost ledger stay in ignored
+  `pipeline/.work/text-notes/`. Resume instructions are in `README.md`.
+- Text-source checking is not official PDF-image verification. Unknown page ranges and corrupted
+  formulas must stay visibly marked. Volunteers use `pipeline/VOLUNTEER-CHECKLIST.md` before any
+  new chapter moves to `content/`. No publication or push without the owner's explicit OK.
+- Pilots saved for Class 10 Maths, Class 11 Accountancy and Class 12 Physics Volume I.
+  Three class batches ran separately with `--workers 1 --keep-going`: the owner explicitly said
+  not to stop other work for an individual failed check. Held jobs are recorded in
+  `pipeline/.work/text-notes/held-jobs.jsonl`; valid independent jobs continue.
+  No job is considered volunteer-approved. Do not claim every class or book is finished.
+  All paid batches were subsequently stopped after an OpenRouter HTTP 402 Payment Required response.
+  Saved drafts and responses remain available; three interrupted requests have unconfirmed cost.
+  The ignored `pipeline/.work/text-notes/payment-required.json` guard blocks new paid calls until
+  available credit/key limits and unknown requests are reviewed. Do not silently restart or retry.
+
+## Current work: playable quizzes (owner authorised, 3 Dec 2026)
+- New local `/play/` area covers 126 class/subject slots across Classes 1–12. Includes optional
+  timed quizzes, hints, explanations, missed-question practice, matching and progressive examples.
+- Five public-source Class 11 banks contain 504 glossary questions and 31 existing worked
+  examples. Existing chapter notes, donation page and site configuration remain unchanged.
+- Qwen writes original starter concept banks from existing textbook extracts; GLM checks answers
+  and explanations. Invalid or unsupported questions are excluded; failed banks stay held while
+  independent subjects continue. `pipeline/quiz-tool.py` writes drafts, never publishes.
+- Snapshot at payment block: 64 AI-checked draft banks, 760 original questions; all subject slots
+  have sources, but generation is incomplete. Class-by-class status: `pipeline/QUIZ-COVERAGE.md`.
+- `QUIZ_PREVIEW=1` enables visibly marked AI drafts locally only. Normal builds exclude them.
+  Volunteer textbook verification and the owner's push approval are still required.
+- `pipeline/check-quizzes.py` checks source hashes, exact supporting quotes, question integrity
+  and rejected-question exclusion; refreshes `pipeline/QUIZ-COVERAGE.md`. This is not PDF verification.
+- Six missing Class 11–12 subject sources were sampled from official PDFs outside the repo;
+  these are starter excerpts, not full-book coverage. Languages and vocational subjects are included.
+- Brainkart menu and sample branches were inspected for activity ideas. Its terms prohibit bulk
+  crawling; no private questions or explanations were copied. References: `pipeline/QUIZ-REFERENCES.md`.
+- Production build passed (208 Next.js pages). Browser tests passed for 207 exported index routes,
+  all internal links, scoring, matching, steps, timer, chapter selection, keyboard use, optional
+  storage and four screen widths. Enlarged text/dark mode initially overflowed at 360px; fixed
+  and rechecked successfully. Class selection survives reload/return links. No push or deployment.
 
 ## Brainstorm log
 Each assistant adds a dated line here: who (Claude / Grok / ChatGPT), idea or decision, status.
@@ -187,3 +243,10 @@ Keep it short. Do not delete other assistants' lines.
 - 2026-12-03 | Grok | Found and downloaded text copies of the Class 11 Tamil books (see "Textbook text copies"); checked 13 random pages: content matches, but formulas, some numbers/signs and spelling need the page image. Plan proposed, nothing changed in the tool. Claude to evaluate. | open
 - 2026-12-03 | ChatGPT (Codex) | Published Maths 12, Zoology 13 and Zoology practicals with check notices (7ff201e); Botany 15 skipped by owner. Draft checks, npm ci, build (81 pages accepted by owner), output and Maths browser checks passed; all three live pages returned 200 after two minutes. Textbook accuracy not checked. | done
 - 2026-12-03 | Grok | Wrote the scale-up plan (all classes, AI drafts, volunteer checks) and a ready prompt for the next assistant. Claude/ChatGPT to evaluate. | open
+- 2026-12-03 | Grok | Updated the handoff: text of all Classes 1-12 (312 books, Tamil and English) is already downloaded and cleaned on the owner's Mac; plan and ready prompt now point to it. Classes 8-10 look thin, to verify. | open
+- 2026-12-03 | ChatGPT (Codex) | Started Chinese-model drafting and source/format checks for Classes 11, 12 and 10 from existing cleaned Tamil extracts; pilot drafts saved, class batches continuing with failed jobs held for review. Existing published notes preserved; no push. | in progress
+- 2026-12-03 | ChatGPT (Codex) | Inspected Brainkart Tamil quiz references for Classes 10–12 and found official DGE 2026 papers; saved links and activity ideas in pipeline/QUIZ-REFERENCES.md. No private question bank copied; notes batches continue with failed jobs held. | open
+- 2026-12-03 | ChatGPT (Codex) | Built local playable quizzes, matching and progressive examples; audited exported routes and game controls. Original all-subject starter banks are being AI-checked in drafts, with volunteer review required; no push. | in progress
+- 2026-12-03 | ChatGPT (Codex) | Saved 64 AI-checked quiz drafts (760 questions); stopped paid note/quiz batches after OpenRouter HTTP 402 and added a payment guard. Local build, routes, links and game/phone checks pass; remaining generation and volunteer review are pending. | blocked on provider credit/limits
+
+- 2026-12-03 | ChatGPT (Codex) | Owner approved pushing the playable study area. Production build and route/game checks pass; only the five existing-note quiz banks are enabled publicly. AI drafts remain excluded pending volunteer review; paid generation is blocked by OpenRouter HTTP 402. | release approved

@@ -1,0 +1,248 @@
+{
+  "id": "2/tamil",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "2/tamil/original-1",
+      "prompt": "பொருளடக்கத்தின்படி 'விளையாட்டு உலகம்' பாடம் எந்த மாதத்தில் படிக்கப்படுகிறது?",
+      "options": [
+        "ஜூலை மாதம்",
+        "ஜூன் மாதம்",
+        "ஆகஸ்டு மாதம்",
+        "செப்டம்பர் மாதம்"
+      ],
+      "answer": 1,
+      "hint": "பொருளடக்க அட்டவணையில் முதல் வரிசையைப் பார்.",
+      "explanation": "அட்டவணையில் வரிசை எண் 1 ஆக உள்ள 'விளையாட்டு உலகம்' பாடத்திற்கு நேராக ஜூன் மாதம் என்று கொடுக்கப்பட்டுள்ளது.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_1_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-2",
+      "prompt": "ஆகஸ்டு மாதத்தில் வரும் பாடம் எது?",
+      "options": [
+        "இறகு",
+        "பயணம்",
+        "ஆத்திசூடி",
+        "நண்பரைக் கண்டுபிடி!"
+      ],
+      "answer": 0,
+      "hint": "மாதம் என்ற நெடுவரிசையில் ஆகஸ்டு என்று உள்ள வரிசைகளைப் பார்.",
+      "explanation": "'இறகு' பாடத்திற்கு நேராக ஆகஸ்டு மாதம் உள்ளது. பயணமும் நண்பரைக் கண்டுபிடி பாடமும் ஜூலையில், ஆத்திசூடி செப்டம்பரில் வருகின்றன.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_1_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-3",
+      "prompt": "'நானே பறிப்பேன்' பாடம் எந்தப் பக்க எண்ணில் தொடங்குகிறது?",
+      "options": [
+        "7",
+        "14",
+        "1",
+        "26"
+      ],
+      "answer": 2,
+      "hint": "பக்க எண் என்ற நெடுவரிசையைப் பார்த்து முதல் பாடத்தின் வரிசையைப் படி.",
+      "explanation": "அட்டவணையில் முதல் பாடமான 'நானே பறிப்பேன்' பக்க எண் 1 இல் தொடங்குகிறது; 7 என்பது 'அழகு தோட்டம்' பாடத்தின் பக்கம்.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_2_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-4",
+      "prompt": "'ஓடி விளையாடு பாப்பா' பாடம் எந்த மாதத்திற்கு ஒதுக்கப்பட்டுள்ளது?",
+      "options": [
+        "அக்டோபர் மாதம்",
+        "டிசம்பர் மாதம்",
+        "ஜனவரி மாதம்",
+        "நவம்பர் மாதம்"
+      ],
+      "answer": 3,
+      "hint": "அந்தப் பாடலின் வரிசையில் மாதப் பெயரைக் கண்டுபிடி.",
+      "explanation": "வரிசை எண் 5 ஆக உள்ள 'ஓடி விளையாடு பாப்பா' பாடம் நவம்பர் மாதத்தில் படிக்கப்படுகிறது.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_2_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-5",
+      "prompt": "டிசம்பர் மாதத்தில் படிக்க வேண்டிய பாடம் எது?",
+      "options": [
+        "ஆத்திச்சூடி",
+        "பூம் வண்டி",
+        "அழகு தோட்டம்",
+        "விட்டுச் செல்லாதே"
+      ],
+      "answer": 0,
+      "hint": "அட்டவணையின் கடைசி வரிசையைப் பார்.",
+      "explanation": "கடைசி வரிசையில் டிசம்பர் மாதத்திற்கு 'ஆத்திச்சூடி' பாடம் கொடுக்கப்பட்டுள்ளது. மற்ற மூன்று பாடங்களும் அக்டோபர், நவம்பர் மாதங்களில் வருகின்றன.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_2_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-6",
+      "prompt": "'நானே பறிப்பேன்' பாடத்தில் 1.1 என்ற உட்பிரிவின் தலைப்பு என்ன?",
+      "options": [
+        "எங்கே வந்தார்கள்",
+        "பலமுறை சொல்லி பழகுவோம்",
+        "அகர வரிசை முறை அறிவோம்",
+        "நானே பறிப்பேன்"
+      ],
+      "answer": 2,
+      "hint": "1.1, 1.2, 1.3 என வரும் தலைப்புகளை வரிசையாகப் படி.",
+      "explanation": "1.1 பிரிவு 'அகர வரிசை முறை அறிவோம்' என்றும், 1.2 'எங்கே வந்தார்கள்' என்றும், 1.3 'பலமுறை சொல்லி பழகுவோம்' என்றும் உள்ளன.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_2_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-7",
+      "prompt": "'கொன்றைவேந்தன்' பாடம் எந்த மாதத்தில் வருகிறது?",
+      "options": [
+        "ஜனவரி மாதம்",
+        "பிப்ரவரி மாதம்",
+        "மார்ச் மாதம்",
+        "டிசம்பர் மாதம்"
+      ],
+      "answer": 2,
+      "hint": "இந்தப் பாடம் அட்டவணையின் இறுதி வரிசையில் உள்ளது.",
+      "explanation": "வரிசை எண் 8 ஆக உள்ள 'கொன்றைவேந்தன்' பாடம் மார்ச் மாதத்திற்கு ஒதுக்கப்பட்டுள்ளது.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_3_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_III_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-8",
+      "prompt": "'வண்ணம் தொட்டு' பாடத்தின் பக்க எண் என்ன?",
+      "options": [
+        "10",
+        "16",
+        "24",
+        "20"
+      ],
+      "answer": 3,
+      "hint": "பாடத் தலைப்பைக் கண்டுபிடித்து, அதன் அருகில் உள்ள பக்க எண்ணைப் பார்.",
+      "explanation": "அட்டவணையில் 'வண்ணம் தொட்டு' பாடத்திற்கு நேராக பக்க எண் 20 என்று கொடுக்கப்பட்டுள்ளது.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_3_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_III_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-9",
+      "prompt": "பிப்ரவரி மாதத்தில் படிக்கும் பாடம் எது?",
+      "options": [
+        "யாரு? யாரு? யாரு?",
+        "நாங்கள் நண்பர்கள்",
+        "கொன்றைவேந்தன்",
+        "எப்படி உதவலாம்?"
+      ],
+      "answer": 1,
+      "hint": "பிப்ரவரி என்று உள்ள வரிசைகளில் ஏதேனும் ஒன்றைத் தேடு.",
+      "explanation": "'நாங்கள் நண்பர்கள்' பாடம் பிப்ரவரி மாதத்தில் வருகிறது. 'யாரு? யாரு? யாரு?' மற்றும் 'எப்படி உதவலாம்?' ஜனவரியிலும், 'கொன்றைவேந்தன்' மார்ச்சிலும் வருகின்றன.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_3_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_III_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-10",
+      "prompt": "கற்றல் விளைவுகளின் பட்டியலில் முதலாவதாகக் கூறப்பட்டுள்ளது எது?",
+      "options": [
+        "பேசுதல்",
+        "எழுதுதல்",
+        "கேட்டல்",
+        "படித்தல்"
+      ],
+      "answer": 2,
+      "hint": "எண் 1 இக்கு அடுத்து வரும் சொல்லைப் பார்.",
+      "explanation": "பட்டியல் கேட்டல், பேசுதல், படித்தல், எழுதுதல் என்ற வரிசையில் தொடங்குகிறது. எனவே முதலாவது கேட்டல் ஆகும்.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_1_-_2025_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-11",
+      "prompt": "பின்பற்ற வேண்டிய நல்ல பண்பாகப் பாடநூலில் கூறப்பட்டுள்ளது எது?",
+      "options": [
+        "பாடல் பாடுதல்",
+        "பிறருக்கு உதவுதல்",
+        "படம் வரைதல்",
+        "ஓடி விளையாடுதல்"
+      ],
+      "answer": 1,
+      "hint": "விழுமியங்கள் பகுதியில் உள்ள பண்புகளை நினைவுபடுத்து.",
+      "explanation": "விதிகளைப் பின்பற்றுதல், தூய்மை பேணுதல், பிறருக்கு உதவுதல், பிற உயிர்களிடம் அன்பு காட்டுதல் ஆகியவை பண்புகளாகக் கூறப்பட்டுள்ளன. மற்றவை செயல்பாடுகள் மட்டுமே.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_2_-_2025_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/tamil/original-12",
+      "prompt": "நண்பனுடன் ஏற்பட்ட சிறு பிரச்சினையைப் பேசித் தீர்க்கிறாள் கயல். அவள் பயன்படுத்தும் வாழ்வியல் திறன் எது?",
+      "options": [
+        "தன்னை அறியும் திறன்",
+        "முடிவெடுக்கும் திறன்",
+        "சிக்கல் தீர்க்கும் திறன்",
+        "உணர்வுகளைக் கையாளும் திறன்"
+      ],
+      "answer": 2,
+      "hint": "பிரச்சினைக்குத் தீர்வு காண்பதைக் குறிக்கும் திறன் எது என்று யோசி.",
+      "explanation": "ஒரு சிக்கலைப் பேசித் தீர்ப்பது 'சிக்கல் தீர்க்கும் திறன்' ஆகும். இது பாடநூலில் கூறப்பட்ட வாழ்வியல் திறன்களில் ஒன்று.",
+      "kind": "concept",
+      "chapter": "Class_2_Tamil_Tamil_Tamil_-_Term_3_-_2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "தமிழ் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_III_VOL-I.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

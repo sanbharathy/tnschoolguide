@@ -3,6 +3,7 @@ import { Baloo_Thambi_2, Noto_Sans_Tamil } from "next/font/google";
 import { Footer, Header } from "@/components/Chrome";
 import { site } from "@/site.config";
 import "./globals.css";
+import "./play/play.css";
 
 const tamil = Noto_Sans_Tamil({
   subsets: ["tamil", "latin"],

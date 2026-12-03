@@ -1,0 +1,248 @@
+{
+  "id": "11/ethics-and-indian-culture",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "11/ethics-and-indian-culture/original-1",
+      "prompt": "பண்டைய தமிழர் வழக்கில் ஆடல்வல்ல நடனமகள் எந்தப் பெயரால் அழைக்கப்பட்டாள்?",
+      "options": [
+        "கூத்தன்",
+        "விறலி",
+        "அம்பலக் கூத்தன்",
+        "நடராசன்"
+      ],
+      "answer": 1,
+      "hint": "ஆண் நடனக் கலைஞருக்கும் பெண் நடனக் கலைஞருக்கும் தனித்தனிப் பெயர்கள் இருந்தன.",
+      "explanation": "பாடப்பகுதி நடனம் ஆடும் பெண்ணை 'விறலி' என்றும், ஆடும் ஆணை 'கூத்தன்' என்றும் குறிப்பிடுகிறது. மற்ற பெயர்கள் ஆண் கலைஞரையோ ஆடும் கடவுளையோ குறிக்கும் சொற்கள்.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-2",
+      "prompt": "முருகனை வழிபட்டு ஆடப்படும் கூத்து எது?",
+      "options": [
+        "ஆய்ச்சியர் குரவை",
+        "துணங்கைக் கூத்து",
+        "குன்றக்குரவை",
+        "தாண்டவம்"
+      ],
+      "answer": 2,
+      "hint": "கூத்தின் பெயரிலேயே அத்தெய்வத்தின் உறைவிடம் தொடர்பான சொல் உள்ளது.",
+      "explanation": "முருகன் குன்றில் உறையும் தெய்வம் என்பதால், அவனை வழிபட்டு ஆடும் கூத்து 'குன்றக்குரவை' எனப்படுகிறது. ஆய்ச்சியர் குரவை திருமாலை வழிபட்டு ஆடுவது; தாண்டவம் சிவனின் கூத்து.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-3",
+      "prompt": "தமிழர் கொண்டாடும் பொங்கல் விழா வட இந்தியாவில் எந்தப் பெயரில் கொண்டாடப்படுகிறது?",
+      "options": [
+        "மகரசங்கராந்தி",
+        "ஆடிப்பெருக்கு",
+        "இந்திர விழா",
+        "காணும் பொங்கல்"
+      ],
+      "answer": 0,
+      "hint": "வேறு பெயர் என்றாலும் விழாவின் அடிப்படை நோக்கம் ஒன்றே.",
+      "explanation": "பயிர் வளர்ச்சிக்கும் மழைக்கும் காரணமான சூரியனை வணங்கும் தமிழர் பொங்கல் விழா, வட இந்தியாவில் மகரசங்கராந்தி என்ற பெயரில் கொண்டாடப்படுகிறது எனப் பாடம் கூறுகிறது.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-4",
+      "prompt": "வேளாண்மைக்கு உதவிய காவிரி ஆற்றுக்கு நன்றி செலுத்தும் வகையில் ஆடி மாதம் 18-ஆம் நாள் தமிழர்கள் கொண்டாடும் விழா எது?",
+      "options": [
+        "இந்திர விழா",
+        "காணும் பொங்கல்",
+        "மகரசங்கராந்தி",
+        "ஆடிப்பெருக்கு"
+      ],
+      "answer": 3,
+      "hint": "விழாவின் பெயர், அது கொண்டாடப்படும் மாதத்தையே சுட்டிக் காட்டுகிறது.",
+      "explanation": "ஆடி மாதம் 18-ஆம் நாள் காவிரி ஆற்றை வழிபட்டு, நாடும் வீடும் சிறக்க வேண்டி ஆடிப்பெருக்கு விழா கொண்டாடப்படுகிறது. இது வேளாண்மைக்கும் நீர்வளத்துக்கும் உள்ள தொடர்பைக் காட்டுகிறது.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-5",
+      "prompt": "ஜல்லிக்கட்டு வீரவிளையாட்டு சங்க காலத்தில் எந்தப் பெயரால் வழங்கப்பட்டது?",
+      "options": [
+        "ஏறுதழுவல்",
+        "மற்போர்",
+        "விற்போர்",
+        "துணங்கை"
+      ],
+      "answer": 0,
+      "hint": "காளையை அடக்குவதைக் குறிக்கும் சொல்லே அன்றைய பெயர்.",
+      "explanation": "காளைகளை அடக்கும் வீரவிளையாட்டைச் சங்க காலத்தில் 'ஏறுதழுவல்' என்றனர். மற்போர், விற்போர் ஆகியவை வேறு வீரவிளையாட்டுகள்; துணங்கை ஒரு கூத்து வகை.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-6",
+      "prompt": "மருத நிலக் கடவுளான இந்திரனை வழிபட்ட மக்கள் இந்திர விழாவை எந்த நாளில் கொண்டாடினர்?",
+      "options": [
+        "ஆடி மாதத்தின் முதல் நாள்",
+        "வசந்த காலத்தின் முழு நிலா நாள்",
+        "காணும் பொங்கல் நாள்",
+        "மார்கழி மாதத்தின் கடைசி நாள்"
+      ],
+      "answer": 1,
+      "hint": "பருவகாலமும் நிலவின் நிலையும் இணைந்த ஒரு நாள்.",
+      "explanation": "இந்திரன் கேளிக்கையில் மகிழ்வது போலத் தாங்களும் மகிழ விரும்பிய மக்கள், வசந்த காலத்தின் முழு நிலா நாளையே இந்திர விழாவாகக் கொண்டாடினர்.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-7",
+      "prompt": "பண்டையத் தமிழர்களிடையே பெண் குழந்தைகளின் விளையாட்டுகளாக இருந்தவை எவை?",
+      "options": [
+        "சிற்றில், சிறுதேர்",
+        "மற்போர், விற்போர்",
+        "அம்மானை, ஊசல்",
+        "சிறுபறை, சிறுதேர்"
+      ],
+      "answer": 2,
+      "hint": "பாடம் ஆண் குழந்தைகளின் விளையாட்டுகளைத் தனியாகப் பட்டியலிடுகிறது.",
+      "explanation": "சிற்றில், சிறுபறை, சிறுதேர் ஆகியவை ஆண் குழந்தைகளின் விளையாட்டுகள்; மற்போரும் விற்போரும் வீரவிளையாட்டுகள். பெண் குழந்தைகளுக்கு அம்மானை, ஊசல் போன்றவை விளையாட்டாக இருந்தன.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-8",
+      "prompt": "தமிழர்கள் உலகிற்கு வழங்கிய சித்த மருத்துவம் எதை அடிப்படையாகக் கொண்ட மருத்துவ முறை?",
+      "options": [
+        "செயற்கை வேதிப்பொருள்கள்",
+        "உலோகச் சேர்மங்கள்",
+        "விலங்கு உறுப்புகள்",
+        "மூலிகைகள்"
+      ],
+      "answer": 3,
+      "hint": "தாவரங்களிலிருந்து பெறப்படும் மருந்துப் பொருள்களை நினைவுகூர்க.",
+      "explanation": "பாடப்பகுதி சித்த மருத்துவத்தை 'மூலிகை மருத்துவம்' என்றே விளக்குகிறது. எனவே அது தாவர அடிப்படையிலான மருத்துவ முறையாகும்.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-9",
+      "prompt": "மானத்தை உயிரினும் மேலானதாகப் போற்றிய தமிழர்கள், எந்த உயிரின் இயல்பை எடுத்துக்காட்டாகக் கூறினர்?",
+      "options": [
+        "கவரிமான்",
+        "மயில்",
+        "யானை",
+        "புலி"
+      ],
+      "answer": 0,
+      "hint": "உடலின் ஒரு சிறு பகுதி இழந்தாலும் உயிர் வாழாத விலங்கு ஒன்று பாடலில் வருகிறது.",
+      "explanation": "'மயிர் நீப்பின் உயிர் வாழாக் கவரிமான்' என்ற தொடர் மேற்கோள் காட்டப்பட்டு, தமிழர்கள் மானத்தை உயிரினும் மேலாக மதித்தனர் எனக் கூறப்படுகிறது.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-10",
+      "prompt": "பரத நாட்டியத்தில் கை அசைவுகளைக் குறிக்கும் 'ஹஸ்தம்' என்ற சமஸ்கிருதச் சொல்லுக்கு இணையான தமிழ்ச் சொல் எது?",
+      "options": [
+        "அபிநயம்",
+        "முத்திரை",
+        "நவரசம்",
+        "தாண்டவம்"
+      ],
+      "answer": 1,
+      "hint": "கைவிரல்களின் நிலைகளால் பொருள் உணர்த்தும் அமைப்புக்குத் தமிழில் ஒரு பெயர் உண்டு.",
+      "explanation": "கை என்பதன் சமஸ்கிருதச் சொல் ஹஸ்தம்; அதைத் தமிழில் 'முத்திரை' என்பர். அபிநயம் என்பது வெளிப்படுத்தும் நடிப்பு முறை, நவரசம் என்பது உணர்வுகள்.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-11",
+      "prompt": "பரத நாட்டிய அபிநயத்தில் 'இரட்டைக்கை' என்பது எதைக் குறிக்கிறது?",
+      "options": [
+        "இணையாக் கை",
+        "கால் அசைவு",
+        "இணைந்த கை",
+        "முக அசைவு"
+      ],
+      "answer": 2,
+      "hint": "ஒற்றைக்கை என்பதற்கு எதிரான அமைப்பை எண்ணிப் பார்க்க.",
+      "explanation": "பாடம் ஒற்றைக்கையை 'இணையாக்கை' என்றும், இரட்டைக்கையை 'இணைந்தகை' என்றும் விளக்குகிறது. எனவே இரட்டைக்கை என்பது இரு கைகளையும் இணைத்துப் பயன்படுத்தும் முறையாகும்.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "11/ethics-and-indian-culture/original-12",
+      "prompt": "சிலப்பதிகாரம் ஒரு வரலாற்று ஆவணமாகக் கருதப்படுவதற்குக் காரணம் என்ன?",
+      "options": [
+        "ஆட்சிமுறை, வணிகச் சிறப்பு, சமய நம்பிக்கை, தனிமனித ஒழுக்கம் ஆகியவற்றை விரிவாகக் கூறுவது",
+        "கடவுளர்களின் புராணக் கதைகளை மட்டும் தொகுத்துக் கூறுவது",
+        "வெளிநாட்டவரின் பயணக் குறிப்புகளை மொழிபெயர்த்துத் தருவது",
+        "கல்வெட்டு எழுத்துகளை அப்படியே படியெடுத்துத் தருவது"
+      ],
+      "answer": 0,
+      "hint": "அக்காப்பியம் தமிழர் வாழ்வின் எத்தனை பக்கங்களைப் பதிவு செய்கிறது என்று சிந்திக்க.",
+      "explanation": "சிலப்பதிகாரம் தமிழர் வாழ்வியலின் ஆட்சி, வணிகம், சமய நம்பிக்கை, தனிமனித ஒழுக்கம் ஆகிய பல பக்கங்களையும் விரிவாகப் பதிவு செய்வதால், அன்றைய வரலாற்றை அறிய உதவும் ஆவணமாகத் திகழ்கிறது.",
+      "kind": "concept",
+      "chapter": "official-textbook-sample-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "அறவியலும் இந்தியப் பண்பாடும் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

@@ -1,0 +1,248 @@
+{
+  "id": "10/english",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "10/english/original-1",
+      "prompt": "In Prospero's story to Miranda, who secretly placed water, provisions, apparel and books in the small boat?",
+      "options": [
+        "Antonio, his younger brother",
+        "Gonzalo, a kind lord of his court",
+        "The King of Naples",
+        "Ariel, the spirit"
+      ],
+      "answer": 1,
+      "hint": "Think of someone in Prospero's own court who loved him, not his enemies.",
+      "explanation": "Prospero says a loyal lord of his court, Gonzalo, quietly stocked the boat with supplies and books, which is why father and daughter survived being set adrift.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-2",
+      "prompt": "According to Prospero, why did Antonio and the King of Naples not kill him and Miranda at once?",
+      "options": [
+        "They were afraid of Prospero's magic wand",
+        "They feared the powerful King of Naples' enemies",
+        "They dared not, because his people loved him dearly",
+        "They wanted Miranda to marry the king's son"
+      ],
+      "answer": 2,
+      "hint": "Prospero gives a reason connected with the feelings of his subjects.",
+      "explanation": "Prospero explains that his people's deep love for him made his enemies afraid to murder him openly, so they chose to abandon him at sea instead.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-3",
+      "prompt": "Why did Miranda imagine that the young man she saw was a spirit?",
+      "options": [
+        "She had never seen any man except her own father",
+        "Ariel had told her that spirits would visit the island",
+        "Her father had forbidden her to look at strangers",
+        "The young man was invisible to everyone else"
+      ],
+      "answer": 0,
+      "hint": "Consider how limited her experience of human beings had been on the island.",
+      "explanation": "Miranda had grown up on the desert island seeing only Prospero, so a young man was completely new to her and she assumed he must be a spirit. Prospero corrects her, saying he eats, sleeps and has senses like them.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-4",
+      "prompt": "In the Warm Up matching activity, which issue matches this statement: a transfer of durable goods or property that the bride's family gives to the bridegroom as a condition of the marriage?",
+      "options": [
+        "Women Empowerment",
+        "Dowry system",
+        "Female infanticide",
+        "Remarriage"
+      ],
+      "answer": 1,
+      "hint": "Focus on property being demanded as a condition for the marriage to take place.",
+      "explanation": "The statement describes goods or property handed over by the bride's family to the bridegroom as a marriage condition, which is exactly what the dowry system means.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-5",
+      "prompt": "In the table about Zigzag at the clinic, how did the bird look after his bored and grumpy expression was gone?",
+      "options": [
+        "Frightened and silent",
+        "Sleepy and dull",
+        "Happy and alert",
+        "Angry and noisy"
+      ],
+      "answer": 2,
+      "hint": "The change at the clinic was a positive one in the bird's mood.",
+      "explanation": "The tabular column notes that Zigzag's bored, grumpy look disappeared at the clinic and that he appeared cheerful and watchful, showing he needed to be kept busy.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-6",
+      "prompt": "Why did Sasanka Sanyal refuse the one hundred and fifty rupees that Aditya offered him?",
+      "options": [
+        "He felt the amount was far too small for a silver medal",
+        "He believed money would soon be spent and wanted the medal itself",
+        "He did not know that silver had become costlier",
+        "He wanted Aditya to be punished instead"
+      ],
+      "answer": 1,
+      "hint": "Think about what he said would truly help him forget the childhood incident.",
+      "explanation": "Sanyal explained that money gets spent and forgotten, but getting his lost medal back would let him forget the painful childhood incident, so he preferred the medal to cash.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-7",
+      "prompt": "How had Sasanka Sanyal recognised Aditya at Nagen uncle's tea shop?",
+      "options": [
+        "By the mole on his right cheek",
+        "By the poem he recited aloud",
+        "By the packet of money in his pocket",
+        "By his voice while ordering tea"
+      ],
+      "answer": 0,
+      "hint": "He mentions a small physical mark on the face.",
+      "explanation": "Sanyal reveals that the mole on Aditya's right cheek gave him away, and since Aditya had not recognised him, he deliberately recited the same prize-day poem to jog his memory.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-8",
+      "prompt": "According to the engraving on the restored medal, for what had Sasanka Sanyal won it in 1948?",
+      "options": [
+        "Best student of the school",
+        "Special Prize for Recitation",
+        "First prize in Bengali essay writing",
+        "Special Prize for Sports"
+      ],
+      "answer": 1,
+      "hint": "The award was connected with the poem he loved to recite.",
+      "explanation": "The medal still clearly carried the words naming Sanyal and a Special Prize for Recitation of 1948, showing it was awarded for reciting poetry.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-9",
+      "prompt": "Based on the comic strip about Internet Ethics, what is the right way to use copyrighted content found online?",
+      "options": [
+        "Copy it freely, since anything online belongs to everyone",
+        "Use it after getting permission from the author or owner",
+        "Change a few words and claim it as your own work",
+        "Use it only if the website does not charge money"
+      ],
+      "answer": 1,
+      "hint": "The strip compares using others' work without asking to stealing.",
+      "explanation": "The strip explains that content on the internet still belongs to its creator, so it must be used only with the owner's permission, sometimes with credit given as the owner asks.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-10",
+      "prompt": "As described in the Writing section, which of these best explains what an e-mail is?",
+      "options": [
+        "A printed letter delivered by post to a group of people",
+        "A message with text, files or images sent through a network to a person or group",
+        "A software program used to browse websites",
+        "A handwritten note stored inside a computer folder"
+      ],
+      "answer": 1,
+      "hint": "Recall that the term is short for electronic mail and involves sending over a network.",
+      "explanation": "The lesson defines e-mail as a message that may carry text, files, images or other attachments, sent through a network to a specified individual or group, which matches this option.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-11",
+      "prompt": "In the line about being fed by peaceful harvests and by war's long winter starv'd, the word 'starv'd' actually describes",
+      "options": [
+        "the winter season",
+        "the harvests",
+        "the soldiers referred to as 'they'",
+        "the peaceful land"
+      ],
+      "answer": 2,
+      "hint": "In a transferred epithet, the describing word is shifted away from the noun it truly belongs to.",
+      "explanation": "This is a transferred epithet: 'starv'd' sits next to 'winter' but really describes the soldiers, who went hungry during long winter wars while the harvest seasons stayed peaceful.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "10/english/original-12",
+      "prompt": "In 'The Little Hero of Holland', what keeps the North Sea from rushing in and flooding the land?",
+      "options": [
+        "Great walls called dikes",
+        "Rows of tall trees along the coast",
+        "Deep canals dug by the villagers",
+        "Strong winds blowing from the land"
+      ],
+      "answer": 0,
+      "hint": "Much of Holland lies below sea level, so a man-made barrier is needed.",
+      "explanation": "The story explains that Holland's land is largely below sea level and only the great walls known as dikes hold back the North Sea, which is why even a finger-sized hole in them is dangerous.",
+      "kind": "concept",
+      "chapter": "Class_10_English_English_Medium-2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

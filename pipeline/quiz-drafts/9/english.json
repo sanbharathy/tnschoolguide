@@ -1,0 +1,248 @@
+{
+  "id": "9/english",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "9/english/original-1",
+      "prompt": "In 'Stopping by Woods on a Snowy Evening', why does the little horse shake its harness bells?",
+      "options": [
+        "To ask whether stopping there is some mistake",
+        "To call the owner of the woods for help",
+        "To frighten the snow away from the path",
+        "To show that it is hungry and wants food"
+      ],
+      "answer": 0,
+      "hint": "The poet imagines the horse silently questioning the unusual halt.",
+      "explanation": "The poet says the horse shakes its bells as if asking whether there is a mistake in stopping beside the woods with no farmhouse nearby. The bells are the horse's only way of 'speaking', so the poet reads a question into the sound.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-2",
+      "prompt": "According to the note about the author, how many Pulitzer prizes for poetry did Robert Frost receive?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": 2,
+      "hint": "Look at the sentence in the 'About the author' section that mentions his awards.",
+      "explanation": "The biographical note states plainly that Frost received four Pulitzer prizes for poetry, which is one reason he became such a respected poetic force in America.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-3",
+      "prompt": "Why did Jawaharlal Nehru keep the last two lines of Frost's poem on his desk in block letters?",
+      "options": [
+        "Because they reminded him of his responsibilities",
+        "Because he wanted to learn the poem by heart",
+        "Because he admired American rural scenery",
+        "Because Robert Frost had gifted them to him"
+      ],
+      "answer": 0,
+      "hint": "Think about what 'miles to go before I sleep' suggests to a busy leader.",
+      "explanation": "The 'Do you know?' box explains that Nehru displayed those lines because they reminded him of the duties he still had to fulfil. The repeated line about miles to go stands for work waiting to be done before rest.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-4",
+      "prompt": "In the play extract, who has to stay behind on the roof after the boat carries the others away?",
+      "options": [
+        "Rose and Betty",
+        "Jim and Amy",
+        "Sara and Miss Marsh",
+        "Mr. Peters and Sara"
+      ],
+      "answer": 1,
+      "hint": "Mr. Peters names the people who must wait for a second trip.",
+      "explanation": "Mr. Peters says Rose and Betty can come in the boat, but Jim and Amy must wait until the boat returns or another one is sent. At the end Jim and Amy are the two left on the roof, sharing coffee by lantern light.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-5",
+      "prompt": "How does Miss Marsh keep Sara's injured leg stiff while she is being moved?",
+      "options": [
+        "By tying it with the straps of a lantern",
+        "By wrapping it only in a rolled blanket",
+        "By placing pillows around it with an umbrella and cane outside",
+        "By asking Sara to hold it still with her hands"
+      ],
+      "answer": 2,
+      "hint": "Ordinary household objects are used as a makeshift support.",
+      "explanation": "The stage direction shows Miss Marsh surrounding Sara's right leg with pillows and using an umbrella and a cane on the outside, so the leg stays stiff like a splint during the rescue.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-6",
+      "prompt": "According to the 'Do you know?' box, the Kallanai Dam (Grand Anaicut) was built across which river?",
+      "options": [
+        "The Vaigai",
+        "The Kaveri",
+        "The Palar",
+        "The Thamirabarani"
+      ],
+      "answer": 1,
+      "hint": "The box names both the Chola king and the river he dammed.",
+      "explanation": "The box states that King Karikala Chola built the dam across the Kaveri in the 2nd Century CE, and that it is the fourth oldest dam in the world.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-7",
+      "prompt": "Choose the correct modal: 'You ______ drive fast. It's not safe.'",
+      "options": [
+        "can",
+        "may",
+        "couldn't",
+        "shouldn't"
+      ],
+      "answer": 3,
+      "hint": "The second sentence warns against the action, so the modal must advise against it.",
+      "explanation": "Because fast driving is unsafe, the speaker is advising against it. 'Shouldn't' expresses negative advice or prohibition, while the other modals express ability, permission or past inability.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-8",
+      "prompt": "Choose the correct modal: 'I ______ go to the school yesterday because I was ill.'",
+      "options": [
+        "couldn't",
+        "shouldn't",
+        "may",
+        "can"
+      ],
+      "answer": 0,
+      "hint": "The sentence is about ability at a time in the past.",
+      "explanation": "The word 'yesterday' shows past time, and illness made attendance impossible. 'Couldn't' is the past form used for inability, so it fits both the time and the meaning.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-9",
+      "prompt": "Complete with the irregular past-tense form: 'The lake ______ overnight.' (freeze)",
+      "options": [
+        "freezed",
+        "froze",
+        "frozen",
+        "freezing"
+      ],
+      "answer": 1,
+      "hint": "This verb changes its vowel instead of adding -ed.",
+      "explanation": "'Freeze' is an irregular verb: its simple past is 'froze'. 'Frozen' is the past participle and needs a helping verb, while 'freezed' is not a correct form.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-10",
+      "prompt": "Which verb form correctly shows an action continuing up to a point in the past: 'We ______ in the city for ten years before we moved to the village.'?",
+      "options": [
+        "worked",
+        "have been working",
+        "had been working",
+        "will be working"
+      ],
+      "answer": 2,
+      "hint": "The ten-year stretch ended before another past event happened.",
+      "explanation": "The past perfect continuous ('had been working') is used for an action that went on for a period before another past action. Here the working lasted ten years and ended before the move to the village.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-11",
+      "prompt": "In his letter, what simple test does Nehru ask his daughter to apply whenever she is in doubt about right and wrong?",
+      "options": [
+        "Never do anything in secret or anything she would wish to hide",
+        "Always ask an elder before taking any decision",
+        "Choose whatever most people around her are doing",
+        "Keep her plans private until they succeed"
+      ],
+      "answer": 0,
+      "hint": "He connects the wish to conceal something with a feeling he calls unworthy.",
+      "explanation": "Nehru's test is openness: if an act has to be hidden, it shows fear, and fear is unworthy of a soldier of freedom. Working 'in the sun and in the light' is his rule for both public and private life.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    },
+    {
+      "id": "9/english/original-12",
+      "prompt": "According to Nehru's letter, what helps even simple, ordinary men and women to become heroes?",
+      "options": [
+        "Household worries and daily needs",
+        "History, when a whole people become interested in a great cause",
+        "Secrecy and careful hiding of plans",
+        "Reading about mysterious worlds beyond our own"
+      ],
+      "answer": 1,
+      "hint": "He says ordinary people think of bread and butter until a special time arrives.",
+      "explanation": "Nehru writes that ordinary people usually think of their daily needs, but when a whole people take up a great cause, history lifts even simple men and women into heroism, as India's freedom movement was doing then.",
+      "kind": "concept",
+      "chapter": "Class_9_English_English_Medium-2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

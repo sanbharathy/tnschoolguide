@@ -1,0 +1,248 @@
+{
+  "id": "1/maths",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "1/maths/original-1",
+      "prompt": "நமது முகத்தில், மூக்கிற்கு மேலே உள்ளது எது?",
+      "options": [
+        "வாய்",
+        "நெற்றி",
+        "தாடை",
+        "கழுத்து"
+      ],
+      "answer": 1,
+      "hint": "மூக்கிற்கு மேல்நோக்கிச் சென்றால் கண்ண்களுக்கு மேல் இருக்கும் பகுதி எது?",
+      "explanation": "பாடப்பகுதியில் நெற்றி மூக்கிற்கு மேலே இருப்பதாகவும், வாய் மூக்கிற்குக் கீழே இருப்பதாகவும் கூறப்பட்டுள்ளது. எனவே மூக்கிற்கு மேலே உள்ளது நெற்றி.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_1_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-2",
+      "prompt": "கீழ்க்காணும் பொருள்களில் வளைவான பொருள் எது?",
+      "options": [
+        "புத்தகம்",
+        "எழுது பலகை",
+        "சாத்துக்குடி",
+        "மேசை"
+      ],
+      "answer": 2,
+      "hint": "உருளும் பொருளை நினைத்துப் பார்; தட்டையாக இருப்பவை எவை?",
+      "explanation": "புத்தகம், எழுது பலகை, மேசை ஆகியவை தட்டையானவை. சாத்துக்குடி பந்து போல் வளைவானது என்று பாடப்பகுதி கூறுகிறது.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_1_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-3",
+      "prompt": "நமது உடலில் உள்ள புலன் உறுப்புகளின் எண்ணிக்கை எத்தனை?",
+      "options": [
+        "மூன்று",
+        "நான்கு",
+        "ஐந்து",
+        "ஆறு"
+      ],
+      "answer": 2,
+      "hint": "கண், காது, மூக்கு, நாக்கு, தோல் — இவற்றை விரல் விட்டு எண்ணு.",
+      "explanation": "கண், காது, மூக்கு, நாக்கு, தோல் ஆகிய ஐந்து புலன் உறுப்புகள் நமது உடலில் உள்ளன. எனவே எண்ணிக்கை ஐந்து.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_1_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-4",
+      "prompt": "கீழ்க்காணும் சொற்களில் எது அடிப்படைத் திசை அல்ல?",
+      "options": [
+        "வடக்கு",
+        "தெற்கு",
+        "மேலே",
+        "கிழக்கு"
+      ],
+      "answer": 2,
+      "hint": "அடிப்படைத் திசைகள் நான்கு மட்டுமே; அவற்றின் பெயர்களை நினைவுகூர்.",
+      "explanation": "அடிப்படைத் திசைகள் வடக்கு, தெற்கு, மேற்கு, கிழக்கு ஆகிய நான்கு. 'மேலே' என்பது இடம் குறிக்கும் சொல், திசை அல்ல.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_1_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-5",
+      "prompt": "கணிதத்தில் '+' என்ற குறியீடு எதைக் குறிக்கும்?",
+      "options": [
+        "கழித்தல்",
+        "சமம்",
+        "எண்ணுதல்",
+        "கூட்டல்"
+      ],
+      "answer": 3,
+      "hint": "இரு தொகுப்புகளை ஒன்றாகச் சேர்க்கும்போது பயன்படுத்தும் குறியீடு எது?",
+      "explanation": "கூட்டல் என்பது இணைத்தல் அல்லது ஒன்றாகச் சேர்த்தல். அதைக் காட்டப் பயன்படும் குறியீடு '+' ஆகும்.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_1_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-6",
+      "prompt": "3 + 4 எதற்குச் சமம்?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "hint": "மூன்று விரல்களுடன் நான்கு விரல்களைச் சேர்த்து எண்ணு.",
+      "explanation": "3 உடன் 4 ஐ ஒன்றாகச் சேர்த்தால் மொத்தம் 7 கிடைக்கும். பாடப்பகுதியிலும் 3 + 4 = 7 என உள்ளது.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_1_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-7",
+      "prompt": "பாரி 7 வாழைப்பழங்களை வாங்கினான். அவற்றில் 2 பழங்களை அவனது தம்பி தின்றான் எனில், பாரியிடம் மீதம் எத்தனை வாழைப்பழங்கள் இருக்கும்?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "9"
+      ],
+      "answer": 1,
+      "hint": "மொத்தத்திலிருந்து தின்ற பழங்களைக் கழிக்க வேண்டும்.",
+      "explanation": "7 வாழைப்பழங்களில் 2 ஐக் கழித்தால் 5 மீதம் இருக்கும். எனவே பாரியிடம் 5 பழங்கள் உள்ளன.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_1_-_2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-8",
+      "prompt": "4 பக்கங்களும் சமமாக உள்ள வடிவம் எது?",
+      "options": [
+        "செவ்வகம்",
+        "முக்கோணம்",
+        "சதுரம்",
+        "வட்டம்"
+      ],
+      "answer": 2,
+      "hint": "எதிரெதிர் பக்கங்கள் மட்டும் சமமான வடிவம் வேறு; எல்லா பக்கங்களும் சமமானது எது?",
+      "explanation": "சதுரத்திற்கு 4 மூலைகளும் 4 பக்கங்களும் உண்டு; அதன் எல்லா பக்கங்களும் சமம். செவ்வகத்தில் எதிரெதிர் பக்கங்கள் மட்டும் சமம்.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_3_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_III_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-9",
+      "prompt": "10 ஒன்றுகள் என்பது எதற்குச் சமம்?",
+      "options": [
+        "1 பத்து",
+        "1 ஒன்று",
+        "10 பத்து",
+        "2 பத்து"
+      ],
+      "answer": 0,
+      "hint": "பத்துப் பொருட்களை ஒரு தொகுப்பாக மாற்றினால் அது எவ்வளவு?",
+      "explanation": "பத்து ஒன்றுகளைத் தொகுத்தால் ஒரு பத்து கிடைக்கும். எனவே 10 ஒன்றுகள் = 1 பத்து.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_2_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-10",
+      "prompt": "9 + 0 எதற்குச் சமம்?",
+      "options": [
+        "0",
+        "9",
+        "10",
+        "90"
+      ],
+      "answer": 1,
+      "hint": "ஒன்றுமே சேர்க்கவில்லை எனில் எண்ணிக்கை மாறுமா?",
+      "explanation": "பூச்சியத்தை எந்த எண்ணுடன் கூட்டினாலும் அதே எண் கிடைக்கும். எனவே 9 உடன் 0 கூட்டினால் 9 தான்.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_2_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-11",
+      "prompt": "இரண்டிரண்டாகத் தாவி எண்ணும்போது 2, 4, 6 க்கு அடுத்து வரும் எண் எது?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 1,
+      "hint": "ஒவ்வொரு தாவுதலிலும் இரண்டு சேர்க்கப்படுகிறது.",
+      "explanation": "இரண்டிரண்டாக எண்ணும்போது ஒவ்வொரு முறையும் 2 கூட்ட வேண்டும். 6 உடன் 2 சேர்த்தால் 8 கிடைக்கும்.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_3_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_III_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/maths/original-12",
+      "prompt": "ஒரே அளவு நீர் வரும் குழாயில் நீர் நிரப்பும்போது, பெரிய வாளியில் நீர் நிரம்ப எவ்வளவு நேரம் ஆகும்?",
+      "options": [
+        "சிறிய வாளியைவிடக் குறைந்த நேரம்",
+        "சிறிய வாளியைவிட அதிக நேரம்",
+        "இரண்டிலும் ஒரே நேரம்",
+        "நேரமே ஆகாது"
+      ],
+      "answer": 1,
+      "hint": "பெரிய வாளியில் அதிக நீர் தேவைப்படும்; அதனால் நேரம் கூடுமா, குறையுமா?",
+      "explanation": "சிறிய வாளியில் குறைந்த நீர் தேவை, எனவே குறைந்த நேரம். பெரிய வாளியில் அதிக நீர் தேவை என்பதால் நீர் நிரம்ப அதிக நேரம் ஆகும்.",
+      "kind": "concept",
+      "chapter": "Class_1_Mathematics_Tamil_Mathematics_-_Term_3_-_2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "கணிதவியல் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_III_VOL-II_TM.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

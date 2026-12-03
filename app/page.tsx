@@ -28,6 +28,11 @@ export default function Home() {
 
       <ContinueCard />
 
+      <section className="home-play-banner" aria-labelledby="home-play-title">
+        <div><h2 id="home-play-title">படித்து விளையாடு ✦</h2><p>வினாக்கள், சொல் பொருத்தம், படிப்படியான தீர்வுகள். ஒரு சின்ன முயற்சியில் தொடங்கு.</p></div>
+        <Link className="button" href="/play/">விளையாடலாம் →</Link>
+      </section>
+
       <Search items={searchIndex()} />
 
       {classes.map((c) => (

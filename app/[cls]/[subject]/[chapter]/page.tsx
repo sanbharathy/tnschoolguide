@@ -77,6 +77,7 @@ export default async function ChapterPage({ params }: Props) {
                 </span>
               </p>
             )}
+            <Link href={`/play/${c.id}/${s.id}/?chapter=${encodeURIComponent(ch.slug)}`} className="chip">✦ இப்பாடத்தில் விளையாடு</Link>
             {ch.source && (
               <p className="muted small">
                 மூலம்: <span dangerouslySetInnerHTML={{ __html: renderInline(ch.source) }} />

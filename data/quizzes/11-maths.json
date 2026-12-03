@@ -1,0 +1,1963 @@
+{
+  "id": "11/maths",
+  "reviewStatus": "published-source",
+  "questions": [
+    {
+      "id": "11/maths/sets-relations-functions/term-0",
+      "kind": "vocabulary",
+      "term": "கணம்",
+      "prompt": "“கணம்” என்பதன் பொருள் எது?",
+      "options": [
+        "தெளிவாக வரையறுக்கப்பட்ட பொருட்களின் தொகுப்பு",
+        "ஒரு கணத்தின் உறுப்புகள் அனைத்தும் மற்றொன்றில் அமைதல்",
+        "உட்கணத்தை உள்ளடக்கிய கணம்",
+        "சமமல்லாத உட்கணம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கணம் (Set): தெளிவாக வரையறுக்கப்பட்ட பொருட்களின் தொகுப்பு",
+      "chapter": "sets-relations-functions",
+      "chapterTitle": "அத்தியாயம் 1: கணங்கள், தொடர்புகள் மற்றும் சார்புகள் (Sets, Relations and Functions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/sets-relations-functions/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/sets-relations-functions/term-1",
+      "kind": "vocabulary",
+      "term": "உட்கணம்",
+      "prompt": "“உட்கணம்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரு கணத்தின் உறுப்புகள் அனைத்தும் மற்றொன்றில் அமைதல்",
+        "தெளிவாக வரையறுக்கப்பட்ட பொருட்களின் தொகுப்பு",
+        "உட்கணத்தை உள்ளடக்கிய கணம்",
+        "சமமல்லாத உட்கணம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "உட்கணம் (Subset): ஒரு கணத்தின் உறுப்புகள் அனைத்தும் மற்றொன்றில் அமைதல்",
+      "chapter": "sets-relations-functions",
+      "chapterTitle": "அத்தியாயம் 1: கணங்கள், தொடர்புகள் மற்றும் சார்புகள் (Sets, Relations and Functions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/sets-relations-functions/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/sets-relations-functions/term-2",
+      "kind": "vocabulary",
+      "term": "மிகைக் கணம் / மேற்கணம்",
+      "prompt": "“மிகைக் கணம் / மேற்கணம்” என்பதன் பொருள் எது?",
+      "options": [
+        "உட்கணத்தை உள்ளடக்கிய கணம்",
+        "தெளிவாக வரையறுக்கப்பட்ட பொருட்களின் தொகுப்பு",
+        "ஒரு கணத்தின் உறுப்புகள் அனைத்தும் மற்றொன்றில் அமைதல்",
+        "சமமல்லாத உட்கணம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மிகைக் கணம் / மேற்கணம் (Super set): உட்கணத்தை உள்ளடக்கிய கணம்",
+      "chapter": "sets-relations-functions",
+      "chapterTitle": "அத்தியாயம் 1: கணங்கள், தொடர்புகள் மற்றும் சார்புகள் (Sets, Relations and Functions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/sets-relations-functions/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/sets-relations-functions/term-3",
+      "kind": "vocabulary",
+      "term": "தகு உட்கணம்",
+      "prompt": "“தகு உட்கணம்” என்பதன் பொருள் எது?",
+      "options": [
+        "சமமல்லாத உட்கணம்",
+        "தெளிவாக வரையறுக்கப்பட்ட பொருட்களின் தொகுப்பு",
+        "ஒரு கணத்தின் உறுப்புகள் அனைத்தும் மற்றொன்றில் அமைதல்",
+        "உட்கணத்தை உள்ளடக்கிய கணம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தகு உட்கணம் (Proper subset): சமமல்லாத உட்கணம்",
+      "chapter": "sets-relations-functions",
+      "chapterTitle": "அத்தியாயம் 1: கணங்கள், தொடர்புகள் மற்றும் சார்புகள் (Sets, Relations and Functions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/sets-relations-functions/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/sets-relations-functions/term-4",
+      "kind": "vocabulary",
+      "term": "அடுக்குக் கணம்",
+      "prompt": "“அடுக்குக் கணம்” என்பதன் பொருள் எது?",
+      "options": [
+        "அனைத்து உட்கணங்களின் கணம்",
+        "தெளிவாக வரையறுக்கப்பட்ட பொருட்களின் தொகுப்பு",
+        "ஒரு கணத்தின் உறுப்புகள் அனைத்தும் மற்றொன்றில் அமைதல்",
+        "உட்கணத்தை உள்ளடக்கிய கணம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அடுக்குக் கணம் (Power set): அனைத்து உட்கணங்களின் கணம்",
+      "chapter": "sets-relations-functions",
+      "chapterTitle": "அத்தியாயம் 1: கணங்கள், தொடர்புகள் மற்றும் சார்புகள் (Sets, Relations and Functions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/sets-relations-functions/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/sets-relations-functions/term-5",
+      "kind": "vocabulary",
+      "term": "அனைத்துக் கணம்",
+      "prompt": "“அனைத்துக் கணம்” என்பதன் பொருள் எது?",
+      "options": [
+        "கருதப்படும் எல்லாக் கணங்களையும் உள்ளடக்கிய கணம்",
+        "தெளிவாக வரையறுக்கப்பட்ட பொருட்களின் தொகுப்பு",
+        "ஒரு கணத்தின் உறுப்புகள் அனைத்தும் மற்றொன்றில் அமைதல்",
+        "உட்கணத்தை உள்ளடக்கிய கணம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அனைத்துக் கணம் (Universal set): கருதப்படும் எல்லாக் கணங்களையும் உள்ளடக்கிய கணம்",
+      "chapter": "sets-relations-functions",
+      "chapterTitle": "அத்தியாயம் 1: கணங்கள், தொடர்புகள் மற்றும் சார்புகள் (Sets, Relations and Functions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/sets-relations-functions/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/sets-relations-functions/term-6",
+      "kind": "vocabulary",
+      "term": "நிரப்பிக் கணம்",
+      "prompt": "“நிரப்பிக் கணம்” என்பதன் பொருள் எது?",
+      "options": [
+        "U-ல் இருந்து A-ல் இல்லாத உறுப்புகள்",
+        "தெளிவாக வரையறுக்கப்பட்ட பொருட்களின் தொகுப்பு",
+        "ஒரு கணத்தின் உறுப்புகள் அனைத்தும் மற்றொன்றில் அமைதல்",
+        "உட்கணத்தை உள்ளடக்கிய கணம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிரப்பிக் கணம் (Complement): U-ல் இருந்து A-ல் இல்லாத உறுப்புகள்",
+      "chapter": "sets-relations-functions",
+      "chapterTitle": "அத்தியாயம் 1: கணங்கள், தொடர்புகள் மற்றும் சார்புகள் (Sets, Relations and Functions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/sets-relations-functions/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/sets-relations-functions/term-7",
+      "kind": "vocabulary",
+      "term": "கண வேறுபாடு",
+      "prompt": "“கண வேறுபாடு” என்பதன் பொருள் எது?",
+      "options": [
+        "A-ல் இருந்து B-ல் இல்லாத உறுப்புகள்",
+        "தெளிவாக வரையறுக்கப்பட்ட பொருட்களின் தொகுப்பு",
+        "ஒரு கணத்தின் உறுப்புகள் அனைத்தும் மற்றொன்றில் அமைதல்",
+        "உட்கணத்தை உள்ளடக்கிய கணம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கண வேறுபாடு (Set difference): A-ல் இருந்து B-ல் இல்லாத உறுப்புகள்",
+      "chapter": "sets-relations-functions",
+      "chapterTitle": "அத்தியாயம் 1: கணங்கள், தொடர்புகள் மற்றும் சார்புகள் (Sets, Relations and Functions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/sets-relations-functions/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/basic-algebra/term-0",
+      "kind": "vocabulary",
+      "term": "மெய்யெண்",
+      "prompt": "“மெய்யெண்” என்பதன் பொருள் எது?",
+      "options": [
+        "விகிதமுறு அல்லது விகிதமுறா எண்",
+        "m/n (n ≠ 0) வடிவில் எழுதக்கூடிய எண்",
+        "m/n வடிவில் எழுத இயலாத மெய்யெண்",
+        "மெய்யெண்களைப் புள்ளிகளாகக் குறிக்கும் கோடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மெய்யெண் (Real number): விகிதமுறு அல்லது விகிதமுறா எண்",
+      "chapter": "basic-algebra",
+      "chapterTitle": "அத்தியாயம் 2: அடிப்படை இயற்கணிதம் (Basic Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/basic-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/basic-algebra/term-1",
+      "kind": "vocabulary",
+      "term": "விகிதமுறு எண்",
+      "prompt": "“விகிதமுறு எண்” என்பதன் பொருள் எது?",
+      "options": [
+        "m/n (n ≠ 0) வடிவில் எழுதக்கூடிய எண்",
+        "விகிதமுறு அல்லது விகிதமுறா எண்",
+        "m/n வடிவில் எழுத இயலாத மெய்யெண்",
+        "மெய்யெண்களைப் புள்ளிகளாகக் குறிக்கும் கோடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "விகிதமுறு எண் (Rational number): m/n (n ≠ 0) வடிவில் எழுதக்கூடிய எண்",
+      "chapter": "basic-algebra",
+      "chapterTitle": "அத்தியாயம் 2: அடிப்படை இயற்கணிதம் (Basic Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/basic-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/basic-algebra/term-2",
+      "kind": "vocabulary",
+      "term": "விகிதமுறா எண்",
+      "prompt": "“விகிதமுறா எண்” என்பதன் பொருள் எது?",
+      "options": [
+        "m/n வடிவில் எழுத இயலாத மெய்யெண்",
+        "விகிதமுறு அல்லது விகிதமுறா எண்",
+        "m/n (n ≠ 0) வடிவில் எழுதக்கூடிய எண்",
+        "மெய்யெண்களைப் புள்ளிகளாகக் குறிக்கும் கோடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "விகிதமுறா எண் (Irrational number): m/n வடிவில் எழுத இயலாத மெய்யெண்",
+      "chapter": "basic-algebra",
+      "chapterTitle": "அத்தியாயம் 2: அடிப்படை இயற்கணிதம் (Basic Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/basic-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/basic-algebra/term-3",
+      "kind": "vocabulary",
+      "term": "எண் கோடு",
+      "prompt": "“எண் கோடு” என்பதன் பொருள் எது?",
+      "options": [
+        "மெய்யெண்களைப் புள்ளிகளாகக் குறிக்கும் கோடு",
+        "விகிதமுறு அல்லது விகிதமுறா எண்",
+        "m/n (n ≠ 0) வடிவில் எழுதக்கூடிய எண்",
+        "m/n வடிவில் எழுத இயலாத மெய்யெண்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எண் கோடு (Number line): மெய்யெண்களைப் புள்ளிகளாகக் குறிக்கும் கோடு",
+      "chapter": "basic-algebra",
+      "chapterTitle": "அத்தியாயம் 2: அடிப்படை இயற்கணிதம் (Basic Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/basic-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/basic-algebra/term-4",
+      "kind": "vocabulary",
+      "term": "மட்டு மதிப்பு",
+      "prompt": "“மட்டு மதிப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "எண் கோட்டில் 0-விலிருந்து தொலைவு",
+        "விகிதமுறு அல்லது விகிதமுறா எண்",
+        "m/n (n ≠ 0) வடிவில் எழுதக்கூடிய எண்",
+        "m/n வடிவில் எழுத இயலாத மெய்யெண்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மட்டு மதிப்பு (Absolute value): எண் கோட்டில் 0-விலிருந்து தொலைவு",
+      "chapter": "basic-algebra",
+      "chapterTitle": "அத்தியாயம் 2: அடிப்படை இயற்கணிதம் (Basic Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/basic-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/basic-algebra/term-5",
+      "kind": "vocabulary",
+      "term": "அசமன்பாடு",
+      "prompt": "“அசமன்பாடு” என்பதன் பொருள் எது?",
+      "options": [
+        "<, >, ≤, ≥ கொண்ட கூற்று",
+        "விகிதமுறு அல்லது விகிதமுறா எண்",
+        "m/n (n ≠ 0) வடிவில் எழுதக்கூடிய எண்",
+        "m/n வடிவில் எழுத இயலாத மெய்யெண்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அசமன்பாடு (Inequality): <, >, ≤, ≥ கொண்ட கூற்று",
+      "chapter": "basic-algebra",
+      "chapterTitle": "அத்தியாயம் 2: அடிப்படை இயற்கணிதம் (Basic Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/basic-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/basic-algebra/term-6",
+      "kind": "vocabulary",
+      "term": "நேரிய அசமன்பாடு",
+      "prompt": "“நேரிய அசமன்பாடு” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒருபடிக் கோவை அசமன்பாடு",
+        "விகிதமுறு அல்லது விகிதமுறா எண்",
+        "m/n (n ≠ 0) வடிவில் எழுதக்கூடிய எண்",
+        "m/n வடிவில் எழுத இயலாத மெய்யெண்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நேரிய அசமன்பாடு (Linear inequality): ஒருபடிக் கோவை அசமன்பாடு",
+      "chapter": "basic-algebra",
+      "chapterTitle": "அத்தியாயம் 2: அடிப்படை இயற்கணிதம் (Basic Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/basic-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/basic-algebra/term-7",
+      "kind": "vocabulary",
+      "term": "இருபடிச் சார்பு",
+      "prompt": "“இருபடிச் சார்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "ax² + bx + c, a ≠ 0",
+        "விகிதமுறு அல்லது விகிதமுறா எண்",
+        "m/n (n ≠ 0) வடிவில் எழுதக்கூடிய எண்",
+        "m/n வடிவில் எழுத இயலாத மெய்யெண்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இருபடிச் சார்பு (Quadratic function): ax² + bx + c, a ≠ 0",
+      "chapter": "basic-algebra",
+      "chapterTitle": "அத்தியாயம் 2: அடிப்படை இயற்கணிதம் (Basic Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/basic-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/trigonometry/term-0",
+      "kind": "vocabulary",
+      "term": "முக்கோணவியல்",
+      "prompt": "“முக்கோணவியல்” என்பதன் பொருள் எது?",
+      "options": [
+        "முக்கோணத்தின் பக்கம்–கோணத் தொடர்புகளின் கணிதம்",
+        "கோணத்தின் தொடக்க, முடிவுக் கதிர்கள்",
+        "அறுபான் அமைப்புக் கோண அலகுகள்",
+        "வில் நீளம்/ஆரம் என்ற கோண அளவு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "முக்கோணவியல் (Trigonometry): முக்கோணத்தின் பக்கம்–கோணத் தொடர்புகளின் கணிதம்",
+      "chapter": "trigonometry",
+      "chapterTitle": "அத்தியாயம் 3: முக்கோணவியல் (Trigonometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/trigonometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/trigonometry/term-1",
+      "kind": "vocabulary",
+      "term": "ஆரம்பப் பக்கம் / முனையப் பக்கம்",
+      "prompt": "“ஆரம்பப் பக்கம் / முனையப் பக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "கோணத்தின் தொடக்க, முடிவுக் கதிர்கள்",
+        "முக்கோணத்தின் பக்கம்–கோணத் தொடர்புகளின் கணிதம்",
+        "அறுபான் அமைப்புக் கோண அலகுகள்",
+        "வில் நீளம்/ஆரம் என்ற கோண அளவு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஆரம்பப் பக்கம் / முனையப் பக்கம் (Initial side / Terminal side): கோணத்தின் தொடக்க, முடிவுக் கதிர்கள்",
+      "chapter": "trigonometry",
+      "chapterTitle": "அத்தியாயம் 3: முக்கோணவியல் (Trigonometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/trigonometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/trigonometry/term-2",
+      "kind": "vocabulary",
+      "term": "பாகை, கலை, விகலை",
+      "prompt": "“பாகை, கலை, விகலை” என்பதன் பொருள் எது?",
+      "options": [
+        "அறுபான் அமைப்புக் கோண அலகுகள்",
+        "முக்கோணத்தின் பக்கம்–கோணத் தொடர்புகளின் கணிதம்",
+        "கோணத்தின் தொடக்க, முடிவுக் கதிர்கள்",
+        "வில் நீளம்/ஆரம் என்ற கோண அளவு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பாகை, கலை, விகலை (Degree, minute, second): அறுபான் அமைப்புக் கோண அலகுகள்",
+      "chapter": "trigonometry",
+      "chapterTitle": "அத்தியாயம் 3: முக்கோணவியல் (Trigonometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/trigonometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/trigonometry/term-3",
+      "kind": "vocabulary",
+      "term": "ஆரையன்",
+      "prompt": "“ஆரையன்” என்பதன் பொருள் எது?",
+      "options": [
+        "வில் நீளம்/ஆரம் என்ற கோண அளவு",
+        "முக்கோணத்தின் பக்கம்–கோணத் தொடர்புகளின் கணிதம்",
+        "கோணத்தின் தொடக்க, முடிவுக் கதிர்கள்",
+        "அறுபான் அமைப்புக் கோண அலகுகள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஆரையன் (Radian): வில் நீளம்/ஆரம் என்ற கோண அளவு",
+      "chapter": "trigonometry",
+      "chapterTitle": "அத்தியாயம் 3: முக்கோணவியல் (Trigonometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/trigonometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/trigonometry/term-4",
+      "kind": "vocabulary",
+      "term": "அறுபான் அமைப்பு",
+      "prompt": "“அறுபான் அமைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "பாகை முறை",
+        "முக்கோணத்தின் பக்கம்–கோணத் தொடர்புகளின் கணிதம்",
+        "கோணத்தின் தொடக்க, முடிவுக் கதிர்கள்",
+        "அறுபான் அமைப்புக் கோண அலகுகள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அறுபான் அமைப்பு (Sexagesimal system): பாகை முறை",
+      "chapter": "trigonometry",
+      "chapterTitle": "அத்தியாயம் 3: முக்கோணவியல் (Trigonometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/trigonometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/trigonometry/term-5",
+      "kind": "vocabulary",
+      "term": "நூற்றின் கூறு அமைப்பு",
+      "prompt": "“நூற்றின் கூறு அமைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "தரம் (grade) முறை",
+        "முக்கோணத்தின் பக்கம்–கோணத் தொடர்புகளின் கணிதம்",
+        "கோணத்தின் தொடக்க, முடிவுக் கதிர்கள்",
+        "அறுபான் அமைப்புக் கோண அலகுகள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நூற்றின் கூறு அமைப்பு (Centesimal system): தரம் (grade) முறை",
+      "chapter": "trigonometry",
+      "chapterTitle": "அத்தியாயம் 3: முக்கோணவியல் (Trigonometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/trigonometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/trigonometry/term-6",
+      "kind": "vocabulary",
+      "term": "வட்டமுறை அமைப்பு",
+      "prompt": "“வட்டமுறை அமைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "ஆரையன் முறை",
+        "முக்கோணத்தின் பக்கம்–கோணத் தொடர்புகளின் கணிதம்",
+        "கோணத்தின் தொடக்க, முடிவுக் கதிர்கள்",
+        "அறுபான் அமைப்புக் கோண அலகுகள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வட்டமுறை அமைப்பு (Circular system): ஆரையன் முறை",
+      "chapter": "trigonometry",
+      "chapterTitle": "அத்தியாயம் 3: முக்கோணவியல் (Trigonometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/trigonometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/trigonometry/term-7",
+      "kind": "vocabulary",
+      "term": "திட்ட நிலை",
+      "prompt": "“திட்ட நிலை” என்பதன் பொருள் எது?",
+      "options": [
+        "உச்சி ஆதியில், ஆரம்பப் பக்கம் மிகை x-அச்சில்",
+        "முக்கோணத்தின் பக்கம்–கோணத் தொடர்புகளின் கணிதம்",
+        "கோணத்தின் தொடக்க, முடிவுக் கதிர்கள்",
+        "அறுபான் அமைப்புக் கோண அலகுகள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "திட்ட நிலை (Standard position): உச்சி ஆதியில், ஆரம்பப் பக்கம் மிகை x-அச்சில்",
+      "chapter": "trigonometry",
+      "chapterTitle": "அத்தியாயம் 3: முக்கோணவியல் (Trigonometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/trigonometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/combinatorics-and-mathematical-induction/term-0",
+      "kind": "vocabulary",
+      "term": "சேர்ப்பியல்",
+      "prompt": "“சேர்ப்பியல்” என்பதன் பொருள் எது?",
+      "options": [
+        "எண்ணுதல் முறைகளைப் பற்றிய கணிதப் பிரிவு",
+        "கூட்டல், பெருக்கல் விதிகள்",
+        "ஒரே நேரத்தில் செய்ய இயலாத பணிகளுக்கு M + N",
+        "அடுத்தடுத்த படிநிலைகளுக்கு M × N"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சேர்ப்பியல் (Combinatorics): எண்ணுதல் முறைகளைப் பற்றிய கணிதப் பிரிவு",
+      "chapter": "combinatorics-and-mathematical-induction",
+      "chapterTitle": "பாடம் 4: சேர்ப்பியல் மற்றும் கணிதத் தொகுத்தறிதல் (Combinatorics and Mathematical Induction)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/combinatorics-and-mathematical-induction/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/combinatorics-and-mathematical-induction/term-1",
+      "kind": "vocabulary",
+      "term": "எண்ணுதலின் அடிப்படைக் கொள்கைகள்",
+      "prompt": "“எண்ணுதலின் அடிப்படைக் கொள்கைகள்” என்பதன் பொருள் எது?",
+      "options": [
+        "கூட்டல், பெருக்கல் விதிகள்",
+        "எண்ணுதல் முறைகளைப் பற்றிய கணிதப் பிரிவு",
+        "ஒரே நேரத்தில் செய்ய இயலாத பணிகளுக்கு M + N",
+        "அடுத்தடுத்த படிநிலைகளுக்கு M × N"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எண்ணுதலின் அடிப்படைக் கொள்கைகள் (Fundamental principles of counting): கூட்டல், பெருக்கல் விதிகள்",
+      "chapter": "combinatorics-and-mathematical-induction",
+      "chapterTitle": "பாடம் 4: சேர்ப்பியல் மற்றும் கணிதத் தொகுத்தறிதல் (Combinatorics and Mathematical Induction)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/combinatorics-and-mathematical-induction/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/combinatorics-and-mathematical-induction/term-2",
+      "kind": "vocabulary",
+      "term": "கூட்டல் விதி",
+      "prompt": "“கூட்டல் விதி” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரே நேரத்தில் செய்ய இயலாத பணிகளுக்கு M + N",
+        "எண்ணுதல் முறைகளைப் பற்றிய கணிதப் பிரிவு",
+        "கூட்டல், பெருக்கல் விதிகள்",
+        "அடுத்தடுத்த படிநிலைகளுக்கு M × N"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கூட்டல் விதி (Sum rule): ஒரே நேரத்தில் செய்ய இயலாத பணிகளுக்கு M + N",
+      "chapter": "combinatorics-and-mathematical-induction",
+      "chapterTitle": "பாடம் 4: சேர்ப்பியல் மற்றும் கணிதத் தொகுத்தறிதல் (Combinatorics and Mathematical Induction)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/combinatorics-and-mathematical-induction/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/combinatorics-and-mathematical-induction/term-3",
+      "kind": "vocabulary",
+      "term": "பெருக்கல் விதி",
+      "prompt": "“பெருக்கல் விதி” என்பதன் பொருள் எது?",
+      "options": [
+        "அடுத்தடுத்த படிநிலைகளுக்கு M × N",
+        "எண்ணுதல் முறைகளைப் பற்றிய கணிதப் பிரிவு",
+        "கூட்டல், பெருக்கல் விதிகள்",
+        "ஒரே நேரத்தில் செய்ய இயலாத பணிகளுக்கு M + N"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பெருக்கல் விதி (Product rule): அடுத்தடுத்த படிநிலைகளுக்கு M × N",
+      "chapter": "combinatorics-and-mathematical-induction",
+      "chapterTitle": "பாடம் 4: சேர்ப்பியல் மற்றும் கணிதத் தொகுத்தறிதல் (Combinatorics and Mathematical Induction)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/combinatorics-and-mathematical-induction/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/combinatorics-and-mathematical-induction/term-4",
+      "kind": "vocabulary",
+      "term": "சேர்த்தல்–நீக்கல் கொள்கை",
+      "prompt": "“சேர்த்தல்–நீக்கல் கொள்கை” என்பதன் பொருள் எது?",
+      "options": [
+        "n(A∪B) = n(A) + n(B) − n(A∩B)",
+        "எண்ணுதல் முறைகளைப் பற்றிய கணிதப் பிரிவு",
+        "கூட்டல், பெருக்கல் விதிகள்",
+        "ஒரே நேரத்தில் செய்ய இயலாத பணிகளுக்கு M + N"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சேர்த்தல்–நீக்கல் கொள்கை (Inclusion–Exclusion principle): n(A∪B) = n(A) + n(B) − n(A∩B)",
+      "chapter": "combinatorics-and-mathematical-induction",
+      "chapterTitle": "பாடம் 4: சேர்ப்பியல் மற்றும் கணிதத் தொகுத்தறிதல் (Combinatorics and Mathematical Induction)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/combinatorics-and-mathematical-induction/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/combinatorics-and-mathematical-induction/term-5",
+      "kind": "vocabulary",
+      "term": "மர வரைபடம்",
+      "prompt": "“மர வரைபடம்” என்பதன் பொருள் எது?",
+      "options": [
+        "வாய்ப்புகளைக் கிளைகளாகக் காட்டும் படம்",
+        "எண்ணுதல் முறைகளைப் பற்றிய கணிதப் பிரிவு",
+        "கூட்டல், பெருக்கல் விதிகள்",
+        "ஒரே நேரத்தில் செய்ய இயலாத பணிகளுக்கு M + N"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மர வரைபடம் (Tree diagram): வாய்ப்புகளைக் கிளைகளாகக் காட்டும் படம்",
+      "chapter": "combinatorics-and-mathematical-induction",
+      "chapterTitle": "பாடம் 4: சேர்ப்பியல் மற்றும் கணிதத் தொகுத்தறிதல் (Combinatorics and Mathematical Induction)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/combinatorics-and-mathematical-induction/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/combinatorics-and-mathematical-induction/term-6",
+      "kind": "vocabulary",
+      "term": "புறாக்கூடு கொள்கை",
+      "prompt": "“புறாக்கூடு கொள்கை” என்பதன் பொருள் எது?",
+      "options": [
+        "k பெட்டி, k+1 பொருள் ⇒ ஒரு பெட்டியில் குறைந்தது 2",
+        "எண்ணுதல் முறைகளைப் பற்றிய கணிதப் பிரிவு",
+        "கூட்டல், பெருக்கல் விதிகள்",
+        "ஒரே நேரத்தில் செய்ய இயலாத பணிகளுக்கு M + N"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "புறாக்கூடு கொள்கை (Pigeonhole principle): k பெட்டி, k+1 பொருள் ⇒ ஒரு பெட்டியில் குறைந்தது 2",
+      "chapter": "combinatorics-and-mathematical-induction",
+      "chapterTitle": "பாடம் 4: சேர்ப்பியல் மற்றும் கணிதத் தொகுத்தறிதல் (Combinatorics and Mathematical Induction)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/combinatorics-and-mathematical-induction/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/combinatorics-and-mathematical-induction/term-7",
+      "kind": "vocabulary",
+      "term": "எழுத்துச்சரம்",
+      "prompt": "“எழுத்துச்சரம்” என்பதன் பொருள் எது?",
+      "options": [
+        "எழுத்துகளின் வரிசை அமைப்பு",
+        "எண்ணுதல் முறைகளைப் பற்றிய கணிதப் பிரிவு",
+        "கூட்டல், பெருக்கல் விதிகள்",
+        "ஒரே நேரத்தில் செய்ய இயலாத பணிகளுக்கு M + N"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எழுத்துச்சரம் (String): எழுத்துகளின் வரிசை அமைப்பு",
+      "chapter": "combinatorics-and-mathematical-induction",
+      "chapterTitle": "பாடம் 4: சேர்ப்பியல் மற்றும் கணிதத் தொகுத்தறிதல் (Combinatorics and Mathematical Induction)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/combinatorics-and-mathematical-induction/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/binomial-theorem-sequences-and-series/term-0",
+      "kind": "vocabulary",
+      "term": "ஈருறுப்புக் கோவை",
+      "prompt": "“ஈருறுப்புக் கோவை” என்பதன் பொருள் எது?",
+      "options": [
+        "இரண்டு உறுப்புகளைக் கொண்ட கோவை",
+        "(a+b)^n-ன் விரிவு",
+        "nC0, nC1, ..., nCn",
+        "nCr மதிப்புகளின் முக்கோண அமைப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஈருறுப்புக் கோவை (Binomial expression): இரண்டு உறுப்புகளைக் கொண்ட கோவை",
+      "chapter": "binomial-theorem-sequences-and-series",
+      "chapterTitle": "பாடம் 5: ஈருறுப்புத் தேற்றம், தொடர்முறைகள் மற்றும் தொடர்கள் (Binomial Theorem, Sequences and Series)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/binomial-theorem-sequences-and-series/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/binomial-theorem-sequences-and-series/term-1",
+      "kind": "vocabulary",
+      "term": "ஈருறுப்புத் தேற்றம்",
+      "prompt": "“ஈருறுப்புத் தேற்றம்” என்பதன் பொருள் எது?",
+      "options": [
+        "(a+b)^n-ன் விரிவு",
+        "இரண்டு உறுப்புகளைக் கொண்ட கோவை",
+        "nC0, nC1, ..., nCn",
+        "nCr மதிப்புகளின் முக்கோண அமைப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஈருறுப்புத் தேற்றம் (Binomial theorem): (a+b)^n-ன் விரிவு",
+      "chapter": "binomial-theorem-sequences-and-series",
+      "chapterTitle": "பாடம் 5: ஈருறுப்புத் தேற்றம், தொடர்முறைகள் மற்றும் தொடர்கள் (Binomial Theorem, Sequences and Series)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/binomial-theorem-sequences-and-series/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/binomial-theorem-sequences-and-series/term-2",
+      "kind": "vocabulary",
+      "term": "ஈருறுப்புக் கெழுக்கள்",
+      "prompt": "“ஈருறுப்புக் கெழுக்கள்” என்பதன் பொருள் எது?",
+      "options": [
+        "nC0, nC1, ..., nCn",
+        "இரண்டு உறுப்புகளைக் கொண்ட கோவை",
+        "(a+b)^n-ன் விரிவு",
+        "nCr மதிப்புகளின் முக்கோண அமைப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஈருறுப்புக் கெழுக்கள் (Binomial coefficients): nC0, nC1, ..., nCn",
+      "chapter": "binomial-theorem-sequences-and-series",
+      "chapterTitle": "பாடம் 5: ஈருறுப்புத் தேற்றம், தொடர்முறைகள் மற்றும் தொடர்கள் (Binomial Theorem, Sequences and Series)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/binomial-theorem-sequences-and-series/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/binomial-theorem-sequences-and-series/term-3",
+      "kind": "vocabulary",
+      "term": "பாஸ்கல் முக்கோணம்",
+      "prompt": "“பாஸ்கல் முக்கோணம்” என்பதன் பொருள் எது?",
+      "options": [
+        "nCr மதிப்புகளின் முக்கோண அமைப்பு",
+        "இரண்டு உறுப்புகளைக் கொண்ட கோவை",
+        "(a+b)^n-ன் விரிவு",
+        "nC0, nC1, ..., nCn"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பாஸ்கல் முக்கோணம் (Pascal's triangle): nCr மதிப்புகளின் முக்கோண அமைப்பு",
+      "chapter": "binomial-theorem-sequences-and-series",
+      "chapterTitle": "பாடம் 5: ஈருறுப்புத் தேற்றம், தொடர்முறைகள் மற்றும் தொடர்கள் (Binomial Theorem, Sequences and Series)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/binomial-theorem-sequences-and-series/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/binomial-theorem-sequences-and-series/term-4",
+      "kind": "vocabulary",
+      "term": "பொது உறுப்பு",
+      "prompt": "“பொது உறுப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "T(r+1) = nCr a^(n−r) b^r",
+        "இரண்டு உறுப்புகளைக் கொண்ட கோவை",
+        "(a+b)^n-ன் விரிவு",
+        "nC0, nC1, ..., nCn"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பொது உறுப்பு (General term): T(r+1) = nCr a^(n−r) b^r",
+      "chapter": "binomial-theorem-sequences-and-series",
+      "chapterTitle": "பாடம் 5: ஈருறுப்புத் தேற்றம், தொடர்முறைகள் மற்றும் தொடர்கள் (Binomial Theorem, Sequences and Series)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/binomial-theorem-sequences-and-series/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/binomial-theorem-sequences-and-series/term-5",
+      "kind": "vocabulary",
+      "term": "மைய உறுப்பு",
+      "prompt": "“மைய உறுப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "விரிவின் நடு உறுப்பு(கள்)",
+        "இரண்டு உறுப்புகளைக் கொண்ட கோவை",
+        "(a+b)^n-ன் விரிவு",
+        "nC0, nC1, ..., nCn"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மைய உறுப்பு (Middle term): விரிவின் நடு உறுப்பு(கள்)",
+      "chapter": "binomial-theorem-sequences-and-series",
+      "chapterTitle": "பாடம் 5: ஈருறுப்புத் தேற்றம், தொடர்முறைகள் மற்றும் தொடர்கள் (Binomial Theorem, Sequences and Series)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/binomial-theorem-sequences-and-series/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/binomial-theorem-sequences-and-series/term-6",
+      "kind": "vocabulary",
+      "term": "மாறிலி உறுப்பு",
+      "prompt": "“மாறிலி உறுப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "x இல்லாத உறுப்பு",
+        "இரண்டு உறுப்புகளைக் கொண்ட கோவை",
+        "(a+b)^n-ன் விரிவு",
+        "nC0, nC1, ..., nCn"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மாறிலி உறுப்பு (Constant term): x இல்லாத உறுப்பு",
+      "chapter": "binomial-theorem-sequences-and-series",
+      "chapterTitle": "பாடம் 5: ஈருறுப்புத் தேற்றம், தொடர்முறைகள் மற்றும் தொடர்கள் (Binomial Theorem, Sequences and Series)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/binomial-theorem-sequences-and-series/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/binomial-theorem-sequences-and-series/term-7",
+      "kind": "vocabulary",
+      "term": "தொடர்முறை",
+      "prompt": "“தொடர்முறை” என்பதன் பொருள் எது?",
+      "options": [
+        "குறிப்பிட்ட முறையில் வரிசைப்படுத்திய உறுப்புகள்",
+        "இரண்டு உறுப்புகளைக் கொண்ட கோவை",
+        "(a+b)^n-ன் விரிவு",
+        "nC0, nC1, ..., nCn"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தொடர்முறை (Sequence): குறிப்பிட்ட முறையில் வரிசைப்படுத்திய உறுப்புகள்",
+      "chapter": "binomial-theorem-sequences-and-series",
+      "chapterTitle": "பாடம் 5: ஈருறுப்புத் தேற்றம், தொடர்முறைகள் மற்றும் தொடர்கள் (Binomial Theorem, Sequences and Series)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/binomial-theorem-sequences-and-series/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/two-dimensional-analytical-geometry/term-0",
+      "kind": "vocabulary",
+      "term": "பகுமுறை வடிவியல்",
+      "prompt": "“பகுமுறை வடிவியல்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஆயத்தொலைகள், சமன்பாடுகள் மூலம் வடிவியலைப் படிக்கும் முறை",
+        "குறிப்பிட்ட நிபந்தனைப்படி நகரும் புள்ளியின் பாதை",
+        "x, y-ஐ இணைக்கும் துணை மாறி / தொகுப்பிலுள்ள மாறத்தக்க மாறிலி",
+        "உருளும் வட்டத்தின் விளிம்புப் புள்ளியின் பாதை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பகுமுறை வடிவியல் (Analytical geometry): ஆயத்தொலைகள், சமன்பாடுகள் மூலம் வடிவியலைப் படிக்கும் முறை",
+      "chapter": "two-dimensional-analytical-geometry",
+      "chapterTitle": "பாடம் 6: இருபரிமாண பகுமுறை வடிவியல் (Two Dimensional Analytical Geometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/two-dimensional-analytical-geometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/two-dimensional-analytical-geometry/term-1",
+      "kind": "vocabulary",
+      "term": "நியமப்பாதை",
+      "prompt": "“நியமப்பாதை” என்பதன் பொருள் எது?",
+      "options": [
+        "குறிப்பிட்ட நிபந்தனைப்படி நகரும் புள்ளியின் பாதை",
+        "ஆயத்தொலைகள், சமன்பாடுகள் மூலம் வடிவியலைப் படிக்கும் முறை",
+        "x, y-ஐ இணைக்கும் துணை மாறி / தொகுப்பிலுள்ள மாறத்தக்க மாறிலி",
+        "உருளும் வட்டத்தின் விளிம்புப் புள்ளியின் பாதை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நியமப்பாதை (Locus): குறிப்பிட்ட நிபந்தனைப்படி நகரும் புள்ளியின் பாதை",
+      "chapter": "two-dimensional-analytical-geometry",
+      "chapterTitle": "பாடம் 6: இருபரிமாண பகுமுறை வடிவியல் (Two Dimensional Analytical Geometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/two-dimensional-analytical-geometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/two-dimensional-analytical-geometry/term-2",
+      "kind": "vocabulary",
+      "term": "துணையலகு",
+      "prompt": "“துணையலகு” என்பதன் பொருள் எது?",
+      "options": [
+        "x, y-ஐ இணைக்கும் துணை மாறி / தொகுப்பிலுள்ள மாறத்தக்க மாறிலி",
+        "ஆயத்தொலைகள், சமன்பாடுகள் மூலம் வடிவியலைப் படிக்கும் முறை",
+        "குறிப்பிட்ட நிபந்தனைப்படி நகரும் புள்ளியின் பாதை",
+        "உருளும் வட்டத்தின் விளிம்புப் புள்ளியின் பாதை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "துணையலகு (Parameter): x, y-ஐ இணைக்கும் துணை மாறி / தொகுப்பிலுள்ள மாறத்தக்க மாறிலி",
+      "chapter": "two-dimensional-analytical-geometry",
+      "chapterTitle": "பாடம் 6: இருபரிமாண பகுமுறை வடிவியல் (Two Dimensional Analytical Geometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/two-dimensional-analytical-geometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/two-dimensional-analytical-geometry/term-3",
+      "kind": "vocabulary",
+      "term": "உருள்வளை",
+      "prompt": "“உருள்வளை” என்பதன் பொருள் எது?",
+      "options": [
+        "உருளும் வட்டத்தின் விளிம்புப் புள்ளியின் பாதை",
+        "ஆயத்தொலைகள், சமன்பாடுகள் மூலம் வடிவியலைப் படிக்கும் முறை",
+        "குறிப்பிட்ட நிபந்தனைப்படி நகரும் புள்ளியின் பாதை",
+        "x, y-ஐ இணைக்கும் துணை மாறி / தொகுப்பிலுள்ள மாறத்தக்க மாறிலி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "உருள்வளை (Cycloid): உருளும் வட்டத்தின் விளிம்புப் புள்ளியின் பாதை",
+      "chapter": "two-dimensional-analytical-geometry",
+      "chapterTitle": "பாடம் 6: இருபரிமாண பகுமுறை வடிவியல் (Two Dimensional Analytical Geometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/two-dimensional-analytical-geometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/two-dimensional-analytical-geometry/term-4",
+      "kind": "vocabulary",
+      "term": "சாய்வுக் கோணம்",
+      "prompt": "“சாய்வுக் கோணம்” என்பதன் பொருள் எது?",
+      "options": [
+        "கோடு x-அச்சின் மிகைத் திசையுடன் ஏற்படுத்தும் கோணம்",
+        "ஆயத்தொலைகள், சமன்பாடுகள் மூலம் வடிவியலைப் படிக்கும் முறை",
+        "குறிப்பிட்ட நிபந்தனைப்படி நகரும் புள்ளியின் பாதை",
+        "x, y-ஐ இணைக்கும் துணை மாறி / தொகுப்பிலுள்ள மாறத்தக்க மாறிலி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சாய்வுக் கோணம் (Angle of inclination): கோடு x-அச்சின் மிகைத் திசையுடன் ஏற்படுத்தும் கோணம்",
+      "chapter": "two-dimensional-analytical-geometry",
+      "chapterTitle": "பாடம் 6: இருபரிமாண பகுமுறை வடிவியல் (Two Dimensional Analytical Geometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/two-dimensional-analytical-geometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/two-dimensional-analytical-geometry/term-5",
+      "kind": "vocabulary",
+      "term": "சாய்வு",
+      "prompt": "“சாய்வு” என்பதன் பொருள் எது?",
+      "options": [
+        "tan θ; y மாற்றம் / x மாற்றம்",
+        "ஆயத்தொலைகள், சமன்பாடுகள் மூலம் வடிவியலைப் படிக்கும் முறை",
+        "குறிப்பிட்ட நிபந்தனைப்படி நகரும் புள்ளியின் பாதை",
+        "x, y-ஐ இணைக்கும் துணை மாறி / தொகுப்பிலுள்ள மாறத்தக்க மாறிலி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சாய்வு (Slope): tan θ; y மாற்றம் / x மாற்றம்",
+      "chapter": "two-dimensional-analytical-geometry",
+      "chapterTitle": "பாடம் 6: இருபரிமாண பகுமுறை வடிவியல் (Two Dimensional Analytical Geometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/two-dimensional-analytical-geometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/two-dimensional-analytical-geometry/term-6",
+      "kind": "vocabulary",
+      "term": "வெட்டுத்துண்டு",
+      "prompt": "“வெட்டுத்துண்டு” என்பதன் பொருள் எது?",
+      "options": [
+        "கோடு அச்சை வெட்டும் புள்ளியின் ஆதியிலிருந்தான குறியிட்ட தொலைவு",
+        "ஆயத்தொலைகள், சமன்பாடுகள் மூலம் வடிவியலைப் படிக்கும் முறை",
+        "குறிப்பிட்ட நிபந்தனைப்படி நகரும் புள்ளியின் பாதை",
+        "x, y-ஐ இணைக்கும் துணை மாறி / தொகுப்பிலுள்ள மாறத்தக்க மாறிலி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வெட்டுத்துண்டு (Intercept): கோடு அச்சை வெட்டும் புள்ளியின் ஆதியிலிருந்தான குறியிட்ட தொலைவு",
+      "chapter": "two-dimensional-analytical-geometry",
+      "chapterTitle": "பாடம் 6: இருபரிமாண பகுமுறை வடிவியல் (Two Dimensional Analytical Geometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/two-dimensional-analytical-geometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/two-dimensional-analytical-geometry/term-7",
+      "kind": "vocabulary",
+      "term": "ஒரு கோடமைப் புள்ளிகள்",
+      "prompt": "“ஒரு கோடமைப் புள்ளிகள்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரே நேர்க்கோட்டில் அமையும் புள்ளிகள்",
+        "ஆயத்தொலைகள், சமன்பாடுகள் மூலம் வடிவியலைப் படிக்கும் முறை",
+        "குறிப்பிட்ட நிபந்தனைப்படி நகரும் புள்ளியின் பாதை",
+        "x, y-ஐ இணைக்கும் துணை மாறி / தொகுப்பிலுள்ள மாறத்தக்க மாறிலி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஒரு கோடமைப் புள்ளிகள் (Collinear points): ஒரே நேர்க்கோட்டில் அமையும் புள்ளிகள்",
+      "chapter": "two-dimensional-analytical-geometry",
+      "chapterTitle": "பாடம் 6: இருபரிமாண பகுமுறை வடிவியல் (Two Dimensional Analytical Geometry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/two-dimensional-analytical-geometry/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/matrices-and-determinants/term-0",
+      "kind": "vocabulary",
+      "term": "அணி",
+      "prompt": "“அணி” என்பதன் பொருள் எது?",
+      "options": [
+        "உறுப்புகளின் செவ்வக வரிசையமைப்பு",
+        "சதுர அணியுடன் தொடர்புடைய எண் மதிப்பு",
+        "கிடைமட்ட / செங்குத்து வரிசை",
+        "அணியிலுள்ள ஒவ்வொரு எண்/சார்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அணி (Matrix): உறுப்புகளின் செவ்வக வரிசையமைப்பு",
+      "chapter": "matrices-and-determinants",
+      "chapterTitle": "அத்தியாயம் 7: அணிகளும் அணிக்கோவைகளும் (Matrices and Determinants)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/matrices-and-determinants/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/matrices-and-determinants/term-1",
+      "kind": "vocabulary",
+      "term": "அணிக்கோவை",
+      "prompt": "“அணிக்கோவை” என்பதன் பொருள் எது?",
+      "options": [
+        "சதுர அணியுடன் தொடர்புடைய எண் மதிப்பு",
+        "உறுப்புகளின் செவ்வக வரிசையமைப்பு",
+        "கிடைமட்ட / செங்குத்து வரிசை",
+        "அணியிலுள்ள ஒவ்வொரு எண்/சார்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அணிக்கோவை (Determinant): சதுர அணியுடன் தொடர்புடைய எண் மதிப்பு",
+      "chapter": "matrices-and-determinants",
+      "chapterTitle": "அத்தியாயம் 7: அணிகளும் அணிக்கோவைகளும் (Matrices and Determinants)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/matrices-and-determinants/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/matrices-and-determinants/term-2",
+      "kind": "vocabulary",
+      "term": "நிரை / நிரல்",
+      "prompt": "“நிரை / நிரல்” என்பதன் பொருள் எது?",
+      "options": [
+        "கிடைமட்ட / செங்குத்து வரிசை",
+        "உறுப்புகளின் செவ்வக வரிசையமைப்பு",
+        "சதுர அணியுடன் தொடர்புடைய எண் மதிப்பு",
+        "அணியிலுள்ள ஒவ்வொரு எண்/சார்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிரை / நிரல் (Row / Column): கிடைமட்ட / செங்குத்து வரிசை",
+      "chapter": "matrices-and-determinants",
+      "chapterTitle": "அத்தியாயம் 7: அணிகளும் அணிக்கோவைகளும் (Matrices and Determinants)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/matrices-and-determinants/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/matrices-and-determinants/term-3",
+      "kind": "vocabulary",
+      "term": "உறுப்பு (மூலகம்)",
+      "prompt": "“உறுப்பு (மூலகம்)” என்பதன் பொருள் எது?",
+      "options": [
+        "அணியிலுள்ள ஒவ்வொரு எண்/சார்பு",
+        "உறுப்புகளின் செவ்வக வரிசையமைப்பு",
+        "சதுர அணியுடன் தொடர்புடைய எண் மதிப்பு",
+        "கிடைமட்ட / செங்குத்து வரிசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "உறுப்பு (மூலகம்) (Element / Entry): அணியிலுள்ள ஒவ்வொரு எண்/சார்பு",
+      "chapter": "matrices-and-determinants",
+      "chapterTitle": "அத்தியாயம் 7: அணிகளும் அணிக்கோவைகளும் (Matrices and Determinants)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/matrices-and-determinants/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/matrices-and-determinants/term-4",
+      "kind": "vocabulary",
+      "term": "வரிசை (பரிமாணம்)",
+      "prompt": "“வரிசை (பரிமாணம்)” என்பதன் பொருள் எது?",
+      "options": [
+        "m × n",
+        "உறுப்புகளின் செவ்வக வரிசையமைப்பு",
+        "சதுர அணியுடன் தொடர்புடைய எண் மதிப்பு",
+        "கிடைமட்ட / செங்குத்து வரிசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வரிசை (பரிமாணம்) (Order / Dimension): m × n",
+      "chapter": "matrices-and-determinants",
+      "chapterTitle": "அத்தியாயம் 7: அணிகளும் அணிக்கோவைகளும் (Matrices and Determinants)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/matrices-and-determinants/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/matrices-and-determinants/term-5",
+      "kind": "vocabulary",
+      "term": "நிரை அணி / நிரல் அணி",
+      "prompt": "“நிரை அணி / நிரல் அணி” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரே நிரை / ஒரே நிரல் கொண்ட அணி",
+        "உறுப்புகளின் செவ்வக வரிசையமைப்பு",
+        "சதுர அணியுடன் தொடர்புடைய எண் மதிப்பு",
+        "கிடைமட்ட / செங்குத்து வரிசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிரை அணி / நிரல் அணி (Row matrix / Column matrix): ஒரே நிரை / ஒரே நிரல் கொண்ட அணி",
+      "chapter": "matrices-and-determinants",
+      "chapterTitle": "அத்தியாயம் 7: அணிகளும் அணிக்கோவைகளும் (Matrices and Determinants)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/matrices-and-determinants/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/matrices-and-determinants/term-6",
+      "kind": "vocabulary",
+      "term": "பூஜ்ஜிய அணி",
+      "prompt": "“பூஜ்ஜிய அணி” என்பதன் பொருள் எது?",
+      "options": [
+        "எல்லா உறுப்புகளும் 0",
+        "உறுப்புகளின் செவ்வக வரிசையமைப்பு",
+        "சதுர அணியுடன் தொடர்புடைய எண் மதிப்பு",
+        "கிடைமட்ட / செங்குத்து வரிசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பூஜ்ஜிய அணி (Zero (null) matrix): எல்லா உறுப்புகளும் 0",
+      "chapter": "matrices-and-determinants",
+      "chapterTitle": "அத்தியாயம் 7: அணிகளும் அணிக்கோவைகளும் (Matrices and Determinants)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/matrices-and-determinants/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/matrices-and-determinants/term-7",
+      "kind": "vocabulary",
+      "term": "சதுர அணி",
+      "prompt": "“சதுர அணி” என்பதன் பொருள் எது?",
+      "options": [
+        "நிரைகள் = நிரல்கள்",
+        "உறுப்புகளின் செவ்வக வரிசையமைப்பு",
+        "சதுர அணியுடன் தொடர்புடைய எண் மதிப்பு",
+        "கிடைமட்ட / செங்குத்து வரிசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சதுர அணி (Square matrix): நிரைகள் = நிரல்கள்",
+      "chapter": "matrices-and-determinants",
+      "chapterTitle": "அத்தியாயம் 7: அணிகளும் அணிக்கோவைகளும் (Matrices and Determinants)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/matrices-and-determinants/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/vector-algebra/term-0",
+      "kind": "vocabulary",
+      "term": "திசையிலி",
+      "prompt": "“திசையிலி” என்பதன் பொருள் எது?",
+      "options": [
+        "எண்ணளவு மட்டும் கொண்ட கணியம்",
+        "எண்ணளவும் திசையும் கொண்ட கணியம்",
+        "வெக்டரின் நீளம், |a|",
+        "வெக்டர் தொடங்கும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "திசையிலி (Scalar): எண்ணளவு மட்டும் கொண்ட கணியம்",
+      "chapter": "vector-algebra",
+      "chapterTitle": "அத்தியாயம் 8: வெக்டர் இயற்கணிதம் (Vector Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/vector-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/vector-algebra/term-1",
+      "kind": "vocabulary",
+      "term": "வெக்டர்",
+      "prompt": "“வெக்டர்” என்பதன் பொருள் எது?",
+      "options": [
+        "எண்ணளவும் திசையும் கொண்ட கணியம்",
+        "எண்ணளவு மட்டும் கொண்ட கணியம்",
+        "வெக்டரின் நீளம், |a|",
+        "வெக்டர் தொடங்கும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வெக்டர் (Vector): எண்ணளவும் திசையும் கொண்ட கணியம்",
+      "chapter": "vector-algebra",
+      "chapterTitle": "அத்தியாயம் 8: வெக்டர் இயற்கணிதம் (Vector Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/vector-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/vector-algebra/term-2",
+      "kind": "vocabulary",
+      "term": "எண்ணளவு / எண்மதிப்பு",
+      "prompt": "“எண்ணளவு / எண்மதிப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "வெக்டரின் நீளம், |a|",
+        "எண்ணளவு மட்டும் கொண்ட கணியம்",
+        "எண்ணளவும் திசையும் கொண்ட கணியம்",
+        "வெக்டர் தொடங்கும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எண்ணளவு / எண்மதிப்பு (Magnitude): வெக்டரின் நீளம், |a|",
+      "chapter": "vector-algebra",
+      "chapterTitle": "அத்தியாயம் 8: வெக்டர் இயற்கணிதம் (Vector Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/vector-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/vector-algebra/term-3",
+      "kind": "vocabulary",
+      "term": "தொடக்கப்புள்ளி / ஆதிப்புள்ளி",
+      "prompt": "“தொடக்கப்புள்ளி / ஆதிப்புள்ளி” என்பதன் பொருள் எது?",
+      "options": [
+        "வெக்டர் தொடங்கும் புள்ளி",
+        "எண்ணளவு மட்டும் கொண்ட கணியம்",
+        "எண்ணளவும் திசையும் கொண்ட கணியம்",
+        "வெக்டரின் நீளம், |a|"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தொடக்கப்புள்ளி / ஆதிப்புள்ளி (Initial point): வெக்டர் தொடங்கும் புள்ளி",
+      "chapter": "vector-algebra",
+      "chapterTitle": "அத்தியாயம் 8: வெக்டர் இயற்கணிதம் (Vector Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/vector-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/vector-algebra/term-4",
+      "kind": "vocabulary",
+      "term": "இறுதிப்புள்ளி / முடிவுப்புள்ளி",
+      "prompt": "“இறுதிப்புள்ளி / முடிவுப்புள்ளி” என்பதன் பொருள் எது?",
+      "options": [
+        "வெக்டர் முடியும் புள்ளி",
+        "எண்ணளவு மட்டும் கொண்ட கணியம்",
+        "எண்ணளவும் திசையும் கொண்ட கணியம்",
+        "வெக்டரின் நீளம், |a|"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இறுதிப்புள்ளி / முடிவுப்புள்ளி (Terminal point): வெக்டர் முடியும் புள்ளி",
+      "chapter": "vector-algebra",
+      "chapterTitle": "அத்தியாயம் 8: வெக்டர் இயற்கணிதம் (Vector Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/vector-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/vector-algebra/term-5",
+      "kind": "vocabulary",
+      "term": "தாங்கி",
+      "prompt": "“தாங்கி” என்பதன் பொருள் எது?",
+      "options": [
+        "வெக்டர் அமையும் திசையிடப்படாத கோடு",
+        "எண்ணளவு மட்டும் கொண்ட கணியம்",
+        "எண்ணளவும் திசையும் கொண்ட கணியம்",
+        "வெக்டரின் நீளம், |a|"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தாங்கி (Support): வெக்டர் அமையும் திசையிடப்படாத கோடு",
+      "chapter": "vector-algebra",
+      "chapterTitle": "அத்தியாயம் 8: வெக்டர் இயற்கணிதம் (Vector Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/vector-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/vector-algebra/term-6",
+      "kind": "vocabulary",
+      "term": "கட்டிலா வெக்டர்",
+      "prompt": "“கட்டிலா வெக்டர்” என்பதன் பொருள் எது?",
+      "options": [
+        "எந்தப் புள்ளியையும் ஆதிப்புள்ளியாகக் கொள்ளத்தக்க வெக்டர்",
+        "எண்ணளவு மட்டும் கொண்ட கணியம்",
+        "எண்ணளவும் திசையும் கொண்ட கணியம்",
+        "வெக்டரின் நீளம், |a|"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கட்டிலா வெக்டர் (Free vector): எந்தப் புள்ளியையும் ஆதிப்புள்ளியாகக் கொள்ளத்தக்க வெக்டர்",
+      "chapter": "vector-algebra",
+      "chapterTitle": "அத்தியாயம் 8: வெக்டர் இயற்கணிதம் (Vector Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/vector-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/vector-algebra/term-7",
+      "kind": "vocabulary",
+      "term": "அறுதியிட்ட வெக்டர்",
+      "prompt": "“அறுதியிட்ட வெக்டர்” என்பதன் பொருள் எது?",
+      "options": [
+        "குறிப்பிட்ட ஆதிப்புள்ளி கொண்ட வெக்டர்",
+        "எண்ணளவு மட்டும் கொண்ட கணியம்",
+        "எண்ணளவும் திசையும் கொண்ட கணியம்",
+        "வெக்டரின் நீளம், |a|"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அறுதியிட்ட வெக்டர் (Localised vector): குறிப்பிட்ட ஆதிப்புள்ளி கொண்ட வெக்டர்",
+      "chapter": "vector-algebra",
+      "chapterTitle": "அத்தியாயம் 8: வெக்டர் இயற்கணிதம் (Vector Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/vector-algebra/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-limits-and-continuity/term-0",
+      "kind": "vocabulary",
+      "term": "நுண்கணிதம்",
+      "prompt": "“நுண்கணிதம்” என்பதன் பொருள் எது?",
+      "options": [
+        "மாறுவீதங்களின் கணிதம்",
+        "வகைக்கெழு சார்ந்த நுண்கணிதப் பிரிவு",
+        "x → x0 எனில் f(x) நெருங்கும் தனித்த மெய்யெண்",
+        "x0-ஐ விடக் குறைவான / அதிகமான மதிப்புகளிலிருந்து நெருங்கும்போது எல்லை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நுண்கணிதம் (Calculus): மாறுவீதங்களின் கணிதம்",
+      "chapter": "differential-calculus-limits-and-continuity",
+      "chapterTitle": "அத்தியாயம் 9: வகை நுண்கணிதம் – எல்லைகள் மற்றும் தொடர்ச்சித் தன்மை (Differential Calculus – Limits and Continuity)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-limits-and-continuity/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-limits-and-continuity/term-1",
+      "kind": "vocabulary",
+      "term": "வகை நுண்கணிதம்",
+      "prompt": "“வகை நுண்கணிதம்” என்பதன் பொருள் எது?",
+      "options": [
+        "வகைக்கெழு சார்ந்த நுண்கணிதப் பிரிவு",
+        "மாறுவீதங்களின் கணிதம்",
+        "x → x0 எனில் f(x) நெருங்கும் தனித்த மெய்யெண்",
+        "x0-ஐ விடக் குறைவான / அதிகமான மதிப்புகளிலிருந்து நெருங்கும்போது எல்லை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வகை நுண்கணிதம் (Differential calculus): வகைக்கெழு சார்ந்த நுண்கணிதப் பிரிவு",
+      "chapter": "differential-calculus-limits-and-continuity",
+      "chapterTitle": "அத்தியாயம் 9: வகை நுண்கணிதம் – எல்லைகள் மற்றும் தொடர்ச்சித் தன்மை (Differential Calculus – Limits and Continuity)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-limits-and-continuity/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-limits-and-continuity/term-2",
+      "kind": "vocabulary",
+      "term": "எல்லை",
+      "prompt": "“எல்லை” என்பதன் பொருள் எது?",
+      "options": [
+        "x → x0 எனில் f(x) நெருங்கும் தனித்த மெய்யெண்",
+        "மாறுவீதங்களின் கணிதம்",
+        "வகைக்கெழு சார்ந்த நுண்கணிதப் பிரிவு",
+        "x0-ஐ விடக் குறைவான / அதிகமான மதிப்புகளிலிருந்து நெருங்கும்போது எல்லை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எல்லை (Limit): x → x0 எனில் f(x) நெருங்கும் தனித்த மெய்யெண்",
+      "chapter": "differential-calculus-limits-and-continuity",
+      "chapterTitle": "அத்தியாயம் 9: வகை நுண்கணிதம் – எல்லைகள் மற்றும் தொடர்ச்சித் தன்மை (Differential Calculus – Limits and Continuity)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-limits-and-continuity/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-limits-and-continuity/term-3",
+      "kind": "vocabulary",
+      "term": "இடப்பக்க / வலப்பக்க எல்லை",
+      "prompt": "“இடப்பக்க / வலப்பக்க எல்லை” என்பதன் பொருள் எது?",
+      "options": [
+        "x0-ஐ விடக் குறைவான / அதிகமான மதிப்புகளிலிருந்து நெருங்கும்போது எல்லை",
+        "மாறுவீதங்களின் கணிதம்",
+        "வகைக்கெழு சார்ந்த நுண்கணிதப் பிரிவு",
+        "x → x0 எனில் f(x) நெருங்கும் தனித்த மெய்யெண்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இடப்பக்க / வலப்பக்க எல்லை (Left / Right hand limit): x0-ஐ விடக் குறைவான / அதிகமான மதிப்புகளிலிருந்து நெருங்கும்போது எல்லை",
+      "chapter": "differential-calculus-limits-and-continuity",
+      "chapterTitle": "அத்தியாயம் 9: வகை நுண்கணிதம் – எல்லைகள் மற்றும் தொடர்ச்சித் தன்மை (Differential Calculus – Limits and Continuity)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-limits-and-continuity/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-limits-and-continuity/term-4",
+      "kind": "vocabulary",
+      "term": "ஒருபுற எல்லைகள்",
+      "prompt": "“ஒருபுற எல்லைகள்” என்பதன் பொருள் எது?",
+      "options": [
+        "இடப்பக்க, வலப்பக்க எல்லைகள்",
+        "மாறுவீதங்களின் கணிதம்",
+        "வகைக்கெழு சார்ந்த நுண்கணிதப் பிரிவு",
+        "x → x0 எனில் f(x) நெருங்கும் தனித்த மெய்யெண்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஒருபுற எல்லைகள் (One sided limits): இடப்பக்க, வலப்பக்க எல்லைகள்",
+      "chapter": "differential-calculus-limits-and-continuity",
+      "chapterTitle": "அத்தியாயம் 9: வகை நுண்கணிதம் – எல்லைகள் மற்றும் தொடர்ச்சித் தன்மை (Differential Calculus – Limits and Continuity)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-limits-and-continuity/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-limits-and-continuity/term-5",
+      "kind": "vocabulary",
+      "term": "அண்மைப்பகுதி",
+      "prompt": "“அண்மைப்பகுதி” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரு புள்ளியை உள்ளடக்கிய திறந்த இடைவெளி",
+        "மாறுவீதங்களின் கணிதம்",
+        "வகைக்கெழு சார்ந்த நுண்கணிதப் பிரிவு",
+        "x → x0 எனில் f(x) நெருங்கும் தனித்த மெய்யெண்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அண்மைப்பகுதி (Neighbourhood): ஒரு புள்ளியை உள்ளடக்கிய திறந்த இடைவெளி",
+      "chapter": "differential-calculus-limits-and-continuity",
+      "chapterTitle": "அத்தியாயம் 9: வகை நுண்கணிதம் – எல்லைகள் மற்றும் தொடர்ச்சித் தன்மை (Differential Calculus – Limits and Continuity)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-limits-and-continuity/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-limits-and-continuity/term-6",
+      "kind": "vocabulary",
+      "term": "பல்லுறுப்புக் கோவை",
+      "prompt": "“பல்லுறுப்புக் கோவை” என்பதன் பொருள் எது?",
+      "options": [
+        "a0 + a1x + ... + an x^n",
+        "மாறுவீதங்களின் கணிதம்",
+        "வகைக்கெழு சார்ந்த நுண்கணிதப் பிரிவு",
+        "x → x0 எனில் f(x) நெருங்கும் தனித்த மெய்யெண்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பல்லுறுப்புக் கோவை (Polynomial): a0 + a1x + ... + an x^n",
+      "chapter": "differential-calculus-limits-and-continuity",
+      "chapterTitle": "அத்தியாயம் 9: வகை நுண்கணிதம் – எல்லைகள் மற்றும் தொடர்ச்சித் தன்மை (Differential Calculus – Limits and Continuity)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-limits-and-continuity/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-limits-and-continuity/term-7",
+      "kind": "vocabulary",
+      "term": "விகிதமுறு சார்பு",
+      "prompt": "“விகிதமுறு சார்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "p(x)/q(x)",
+        "மாறுவீதங்களின் கணிதம்",
+        "வகைக்கெழு சார்ந்த நுண்கணிதப் பிரிவு",
+        "x → x0 எனில் f(x) நெருங்கும் தனித்த மெய்யெண்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "விகிதமுறு சார்பு (Rational function): p(x)/q(x)",
+      "chapter": "differential-calculus-limits-and-continuity",
+      "chapterTitle": "அத்தியாயம் 9: வகை நுண்கணிதம் – எல்லைகள் மற்றும் தொடர்ச்சித் தன்மை (Differential Calculus – Limits and Continuity)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-limits-and-continuity/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-differentiability-and-methods-of-differentiation/term-0",
+      "kind": "vocabulary",
+      "term": "வகைக்கெழு / வகையீடு",
+      "prompt": "“வகைக்கெழு / வகையீடு” என்பதன் பொருள் எது?",
+      "options": [
+        "வேறுபாட்டுப் பின்னத்தின் எல்லை; மாறு வீதம்",
+        "வகைக்கெழு காணும் செயல்",
+        "ஒரு புள்ளியில் வகைக்கெழு இருத்தல்",
+        "[f(x0+Δx) − f(x0)]/Δx"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வகைக்கெழு / வகையீடு (Derivative): வேறுபாட்டுப் பின்னத்தின் எல்லை; மாறு வீதம்",
+      "chapter": "differential-calculus-differentiability-and-methods-of-differentiation",
+      "chapterTitle": "அத்தியாயம் 10: வகை நுண்கணிதம் – வகைமை மற்றும் வகையிடல் முறைகள் (Differential Calculus – Differentiability and Methods of Differentiation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-differentiability-and-methods-of-differentiation/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-differentiability-and-methods-of-differentiation/term-1",
+      "kind": "vocabulary",
+      "term": "வகையிடல்",
+      "prompt": "“வகையிடல்” என்பதன் பொருள் எது?",
+      "options": [
+        "வகைக்கெழு காணும் செயல்",
+        "வேறுபாட்டுப் பின்னத்தின் எல்லை; மாறு வீதம்",
+        "ஒரு புள்ளியில் வகைக்கெழு இருத்தல்",
+        "[f(x0+Δx) − f(x0)]/Δx"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வகையிடல் (Differentiation): வகைக்கெழு காணும் செயல்",
+      "chapter": "differential-calculus-differentiability-and-methods-of-differentiation",
+      "chapterTitle": "அத்தியாயம் 10: வகை நுண்கணிதம் – வகைமை மற்றும் வகையிடல் முறைகள் (Differential Calculus – Differentiability and Methods of Differentiation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-differentiability-and-methods-of-differentiation/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-differentiability-and-methods-of-differentiation/term-2",
+      "kind": "vocabulary",
+      "term": "வகைமை / வகையிடத்தக்கது",
+      "prompt": "“வகைமை / வகையிடத்தக்கது” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரு புள்ளியில் வகைக்கெழு இருத்தல்",
+        "வேறுபாட்டுப் பின்னத்தின் எல்லை; மாறு வீதம்",
+        "வகைக்கெழு காணும் செயல்",
+        "[f(x0+Δx) − f(x0)]/Δx"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வகைமை / வகையிடத்தக்கது (Differentiability / Differentiable): ஒரு புள்ளியில் வகைக்கெழு இருத்தல்",
+      "chapter": "differential-calculus-differentiability-and-methods-of-differentiation",
+      "chapterTitle": "அத்தியாயம் 10: வகை நுண்கணிதம் – வகைமை மற்றும் வகையிடல் முறைகள் (Differential Calculus – Differentiability and Methods of Differentiation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-differentiability-and-methods-of-differentiation/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-differentiability-and-methods-of-differentiation/term-3",
+      "kind": "vocabulary",
+      "term": "வேறுபாட்டுப் பின்னம்",
+      "prompt": "“வேறுபாட்டுப் பின்னம்” என்பதன் பொருள் எது?",
+      "options": [
+        "[f(x0+Δx) − f(x0)]/Δx",
+        "வேறுபாட்டுப் பின்னத்தின் எல்லை; மாறு வீதம்",
+        "வகைக்கெழு காணும் செயல்",
+        "ஒரு புள்ளியில் வகைக்கெழு இருத்தல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வேறுபாட்டுப் பின்னம் (Difference quotient): [f(x0+Δx) − f(x0)]/Δx",
+      "chapter": "differential-calculus-differentiability-and-methods-of-differentiation",
+      "chapterTitle": "அத்தியாயம் 10: வகை நுண்கணிதம் – வகைமை மற்றும் வகையிடல் முறைகள் (Differential Calculus – Differentiability and Methods of Differentiation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-differentiability-and-methods-of-differentiation/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-differentiability-and-methods-of-differentiation/term-4",
+      "kind": "vocabulary",
+      "term": "தொடுகோடு",
+      "prompt": "“தொடுகோடு” என்பதன் பொருள் எது?",
+      "options": [
+        "வளைவரையை ஒரு புள்ளியில் தொடும் கோடு; சாய்வு f′(x0)",
+        "வேறுபாட்டுப் பின்னத்தின் எல்லை; மாறு வீதம்",
+        "வகைக்கெழு காணும் செயல்",
+        "ஒரு புள்ளியில் வகைக்கெழு இருத்தல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தொடுகோடு (Tangent line): வளைவரையை ஒரு புள்ளியில் தொடும் கோடு; சாய்வு f′(x0)",
+      "chapter": "differential-calculus-differentiability-and-methods-of-differentiation",
+      "chapterTitle": "அத்தியாயம் 10: வகை நுண்கணிதம் – வகைமை மற்றும் வகையிடல் முறைகள் (Differential Calculus – Differentiability and Methods of Differentiation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-differentiability-and-methods-of-differentiation/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-differentiability-and-methods-of-differentiation/term-5",
+      "kind": "vocabulary",
+      "term": "வெட்டுக்கோடு",
+      "prompt": "“வெட்டுக்கோடு” என்பதன் பொருள் எது?",
+      "options": [
+        "வளைவரையின் இரு புள்ளிகளை இணைக்கும் கோடு",
+        "வேறுபாட்டுப் பின்னத்தின் எல்லை; மாறு வீதம்",
+        "வகைக்கெழு காணும் செயல்",
+        "ஒரு புள்ளியில் வகைக்கெழு இருத்தல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வெட்டுக்கோடு (Secant line): வளைவரையின் இரு புள்ளிகளை இணைக்கும் கோடு",
+      "chapter": "differential-calculus-differentiability-and-methods-of-differentiation",
+      "chapterTitle": "அத்தியாயம் 10: வகை நுண்கணிதம் – வகைமை மற்றும் வகையிடல் முறைகள் (Differential Calculus – Differentiability and Methods of Differentiation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-differentiability-and-methods-of-differentiation/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-differentiability-and-methods-of-differentiation/term-6",
+      "kind": "vocabulary",
+      "term": "சாய்வு",
+      "prompt": "“சாய்வு” என்பதன் பொருள் எது?",
+      "options": [
+        "கோட்டின் சரிவு அளவு",
+        "வேறுபாட்டுப் பின்னத்தின் எல்லை; மாறு வீதம்",
+        "வகைக்கெழு காணும் செயல்",
+        "ஒரு புள்ளியில் வகைக்கெழு இருத்தல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சாய்வு (Slope): கோட்டின் சரிவு அளவு",
+      "chapter": "differential-calculus-differentiability-and-methods-of-differentiation",
+      "chapterTitle": "அத்தியாயம் 10: வகை நுண்கணிதம் – வகைமை மற்றும் வகையிடல் முறைகள் (Differential Calculus – Differentiability and Methods of Differentiation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-differentiability-and-methods-of-differentiation/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-differentiability-and-methods-of-differentiation/term-7",
+      "kind": "vocabulary",
+      "term": "கணநேரத் திசைவேகம்",
+      "prompt": "“கணநேரத் திசைவேகம்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரு கணத்தில் நிலையின் மாறு வீதம்",
+        "வேறுபாட்டுப் பின்னத்தின் எல்லை; மாறு வீதம்",
+        "வகைக்கெழு காணும் செயல்",
+        "ஒரு புள்ளியில் வகைக்கெழு இருத்தல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கணநேரத் திசைவேகம் (Instantaneous velocity): ஒரு கணத்தில் நிலையின் மாறு வீதம்",
+      "chapter": "differential-calculus-differentiability-and-methods-of-differentiation",
+      "chapterTitle": "அத்தியாயம் 10: வகை நுண்கணிதம் – வகைமை மற்றும் வகையிடல் முறைகள் (Differential Calculus – Differentiability and Methods of Differentiation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/differential-calculus-differentiability-and-methods-of-differentiation/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/integral-calculus/term-0",
+      "kind": "vocabulary",
+      "term": "தொகை நுண்கணிதம்",
+      "prompt": "“தொகை நுண்கணிதம்” என்பதன் பொருள் எது?",
+      "options": [
+        "தொகையிடலைப் பற்றிய நுண்கணிதப் பிரிவு",
+        "வகையிடலின் எதிர்ச் செயல்; தொகை காணும் முறை",
+        "F′ = f ஆகும் F",
+        "எல்லைகளற்ற தொகை ∫ f(x) dx = F(x) + c"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தொகை நுண்கணிதம் (Integral calculus): தொகையிடலைப் பற்றிய நுண்கணிதப் பிரிவு",
+      "chapter": "integral-calculus",
+      "chapterTitle": "அத்தியாயம் 11: தொகை நுண்கணிதம் (Integral Calculus)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/integral-calculus/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/integral-calculus/term-1",
+      "kind": "vocabulary",
+      "term": "தொகையிடல்",
+      "prompt": "“தொகையிடல்” என்பதன் பொருள் எது?",
+      "options": [
+        "வகையிடலின் எதிர்ச் செயல்; தொகை காணும் முறை",
+        "தொகையிடலைப் பற்றிய நுண்கணிதப் பிரிவு",
+        "F′ = f ஆகும் F",
+        "எல்லைகளற்ற தொகை ∫ f(x) dx = F(x) + c"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தொகையிடல் (Integration): வகையிடலின் எதிர்ச் செயல்; தொகை காணும் முறை",
+      "chapter": "integral-calculus",
+      "chapterTitle": "அத்தியாயம் 11: தொகை நுண்கணிதம் (Integral Calculus)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/integral-calculus/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/integral-calculus/term-2",
+      "kind": "vocabulary",
+      "term": "எதிர் வகையிடல் (எதிர் வகையீடு)",
+      "prompt": "“எதிர் வகையிடல் (எதிர் வகையீடு)” என்பதன் பொருள் எது?",
+      "options": [
+        "F′ = f ஆகும் F",
+        "தொகையிடலைப் பற்றிய நுண்கணிதப் பிரிவு",
+        "வகையிடலின் எதிர்ச் செயல்; தொகை காணும் முறை",
+        "எல்லைகளற்ற தொகை ∫ f(x) dx = F(x) + c"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எதிர் வகையிடல் (எதிர் வகையீடு) (Anti-differentiation (Anti-derivative)): F′ = f ஆகும் F",
+      "chapter": "integral-calculus",
+      "chapterTitle": "அத்தியாயம் 11: தொகை நுண்கணிதம் (Integral Calculus)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/integral-calculus/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/integral-calculus/term-3",
+      "kind": "vocabulary",
+      "term": "அறுதியிடப்படாத தொகை",
+      "prompt": "“அறுதியிடப்படாத தொகை” என்பதன் பொருள் எது?",
+      "options": [
+        "எல்லைகளற்ற தொகை ∫ f(x) dx = F(x) + c",
+        "தொகையிடலைப் பற்றிய நுண்கணிதப் பிரிவு",
+        "வகையிடலின் எதிர்ச் செயல்; தொகை காணும் முறை",
+        "F′ = f ஆகும் F"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அறுதியிடப்படாத தொகை (Indefinite integral): எல்லைகளற்ற தொகை ∫ f(x) dx = F(x) + c",
+      "chapter": "integral-calculus",
+      "chapterTitle": "அத்தியாயம் 11: தொகை நுண்கணிதம் (Integral Calculus)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/integral-calculus/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/integral-calculus/term-4",
+      "kind": "vocabulary",
+      "term": "வரையறுத்த தொகை",
+      "prompt": "“வரையறுத்த தொகை” என்பதன் பொருள் எது?",
+      "options": [
+        "எல்லைகளுடைய தொகை",
+        "தொகையிடலைப் பற்றிய நுண்கணிதப் பிரிவு",
+        "வகையிடலின் எதிர்ச் செயல்; தொகை காணும் முறை",
+        "F′ = f ஆகும் F"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வரையறுத்த தொகை (Definite integral): எல்லைகளுடைய தொகை",
+      "chapter": "integral-calculus",
+      "chapterTitle": "அத்தியாயம் 11: தொகை நுண்கணிதம் (Integral Calculus)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/integral-calculus/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/integral-calculus/term-5",
+      "kind": "vocabulary",
+      "term": "தொகைச் சார்பு",
+      "prompt": "“தொகைச் சார்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "தொகையிடப்படும் சார்பு f(x)",
+        "தொகையிடலைப் பற்றிய நுண்கணிதப் பிரிவு",
+        "வகையிடலின் எதிர்ச் செயல்; தொகை காணும் முறை",
+        "F′ = f ஆகும் F"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தொகைச் சார்பு (Integrand): தொகையிடப்படும் சார்பு f(x)",
+      "chapter": "integral-calculus",
+      "chapterTitle": "அத்தியாயம் 11: தொகை நுண்கணிதம் (Integral Calculus)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/integral-calculus/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/integral-calculus/term-6",
+      "kind": "vocabulary",
+      "term": "தொகையிடல் மாறி",
+      "prompt": "“தொகையிடல் மாறி” என்பதன் பொருள் எது?",
+      "options": [
+        "dx-ல் உள்ள x",
+        "தொகையிடலைப் பற்றிய நுண்கணிதப் பிரிவு",
+        "வகையிடலின் எதிர்ச் செயல்; தொகை காணும் முறை",
+        "F′ = f ஆகும் F"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தொகையிடல் மாறி (Variable of integration (Integrator)): dx-ல் உள்ள x",
+      "chapter": "integral-calculus",
+      "chapterTitle": "அத்தியாயம் 11: தொகை நுண்கணிதம் (Integral Calculus)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/integral-calculus/#sec-6"
+      }
+    },
+    {
+      "id": "11/maths/integral-calculus/term-7",
+      "kind": "vocabulary",
+      "term": "தன்னிச்சை மாறிலி (தொகை மாறிலி)",
+      "prompt": "“தன்னிச்சை மாறிலி (தொகை மாறிலி)” என்பதன் பொருள் எது?",
+      "options": [
+        "c",
+        "தொகையிடலைப் பற்றிய நுண்கணிதப் பிரிவு",
+        "வகையிடலின் எதிர்ச் செயல்; தொகை காணும் முறை",
+        "F′ = f ஆகும் F"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தன்னிச்சை மாறிலி (தொகை மாறிலி) (Arbitrary constant (constant of integration)): c",
+      "chapter": "integral-calculus",
+      "chapterTitle": "அத்தியாயம் 11: தொகை நுண்கணிதம் (Integral Calculus)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/maths/integral-calculus/#sec-6"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "id": "11/maths/sets-relations-functions/example-1",
+      "title": "எ.கா 1.2 (செவ்வெண்மை / வென்படம்): மக்கள்தொகை 5000. மொழி A 45%, B 25%, C 10%, A∩B 5%, B∩C 4%, A∩C 4%, மூன்றும் 3%. A மட்டும் தெரிந்தவர்கள்?",
+      "steps": [
+        "n(A) = 2250, n(A∩B) = 250, n(A∩C) = 200, n(A∩B∩C) = 150.",
+        "n(A ∩ B' ∩ C') = n(A) − n(A∩B) − n(A∩C) + n(A∩B∩C) = 2250 − 250 − 200 + 150 = 1950.",
+        "(வென்படம்: A மட்டும் = 45 − 2 − 1 − 3 = 39%; 5000 × 39/100 = 1950.)"
+      ],
+      "answer": "",
+      "chapter": "sets-relations-functions",
+      "chapterTitle": "அத்தியாயம் 1: கணங்கள், தொடர்புகள் மற்றும் சார்புகள் (Sets, Relations and Functions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/maths/sets-relations-functions/#sec-3"
+      }
+    },
+    {
+      "id": "11/maths/sets-relations-functions/example-2",
+      "title": "எ.கா 1.3: ((A ∪ B' ∪ C) ∩ (A ∩ B' ∩ C')) ∪ ((A ∪ B ∪ C') ∩ (B' ∩ C')) = B' ∩ C' என நிரூபிக்க.",
+      "steps": [
+        "A ∩ B' ∩ C' ⊆ A ⊆ A ∪ B' ∪ C ⇒ முதல் அடைப்பு = A ∩ B' ∩ C'. B' ∩ C' ⊆ C' ⊆ A ∪ B ∪ C' ⇒ இரண்டாம் அடைப்பு = B' ∩ C'. A ∩ B' ∩ C' ⊆ B' ∩ C' ⇒ சேர்ப்பு = B' ∩ C'."
+      ],
+      "answer": "",
+      "chapter": "sets-relations-functions",
+      "chapterTitle": "அத்தியாயம் 1: கணங்கள், தொடர்புகள் மற்றும் சார்புகள் (Sets, Relations and Functions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/maths/sets-relations-functions/#sec-3"
+      }
+    },
+    {
+      "id": "11/maths/matrices-and-determinants/example-1",
+      "title": "எ.கா. 7.2 (அணியை உருவாக்குதல்). a_ij = (√3/2)|2i − 3j|, 2×3 அணி.",
+      "steps": [
+        "a11 = (√3/2)|2 − 3| = √3/2, a12 = (√3/2)(4) = 2√3, a13 = 7√3/2, a21 = √3/2, a22 = √3, a23 = 5√3/2.",
+        "A = [√3/2 2√3 7√3/2; √3/2 √3 5√3/2]."
+      ],
+      "answer": "",
+      "chapter": "matrices-and-determinants",
+      "chapterTitle": "அத்தியாயம் 7: அணிகளும் அணிக்கோவைகளும் (Matrices and Determinants)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/maths/matrices-and-determinants/#sec-3"
+      }
+    },
+    {
+      "id": "11/maths/matrices-and-determinants/example-3",
+      "title": "எ.கா. 7.6. B = [2 3 0; 1 −1 5], C = [−1 −2 3; −1 0 2], D = [0 4 −1; 5 6 −5].",
+      "steps": [
+        "3B + 4C − D = [6 9 0; 3 −3 15] + [−4 −8 12; −4 0 8] − [0 4 −1; 5 6 −5] = [2 −3 13; −6 −9 28]."
+      ],
+      "answer": "",
+      "chapter": "matrices-and-determinants",
+      "chapterTitle": "அத்தியாயம் 7: அணிகளும் அணிக்கோவைகளும் (Matrices and Determinants)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/maths/matrices-and-determinants/#sec-3"
+      }
+    },
+    {
+      "id": "11/maths/vector-algebra/example-0",
+      "title": "எ.கா 8.2: ஒழுங்கு அறுகோணம் ABCDEF-ல் AB = a, BC = b எனில் பிற பக்கங்கள்.",
+      "steps": [
+        "- ஒழுங்கு அறுகோணத்தில் AB ∥ CF ∥ ED, BC ∥ AD ∥ EF; CF = 2AB, AD = 2BC.",
+        "- DE = −a, EF = −b, CF = −2a, AD = 2b.",
+        "- AC = a + b; AC + CD = AD ⇒ CD = 2b − (a + b) = b − a. FA = −CD = a − b.",
+        "- விடை: CD = b − a, DE = −a, EF = −b, FA = a − b."
+      ],
+      "answer": "",
+      "chapter": "vector-algebra",
+      "chapterTitle": "அத்தியாயம் 8: வெக்டர் இயற்கணிதம் (Vector Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/maths/vector-algebra/#sec-3"
+      }
+    },
+    {
+      "id": "11/maths/vector-algebra/example-1",
+      "title": "எ.கா 8.3: A, B-ன் நிலை வெக்டர்கள் 2a + 4b, 2a − 8b. AB-ஐ 1 : 3 விகிதத்தில் உட்புறமாக C, வெளிப்புறமாக D பிரிக்கின்றன.",
+      "steps": [
+        "- OC = (3·OA + 1·OB)/(3 + 1) = [3(2a + 4b) + (2a − 8b)]/4 = 2a + b.",
+        "- OD = (3·OA − 1·OB)/(3 − 1) = [3(2a + 4b) − (2a − 8b)]/2 = 2a + 10b."
+      ],
+      "answer": "",
+      "chapter": "vector-algebra",
+      "chapterTitle": "அத்தியாயம் 8: வெக்டர் இயற்கணிதம் (Vector Algebra)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/maths/vector-algebra/#sec-3"
+      }
+    },
+    {
+      "id": "11/maths/differential-calculus-differentiability-and-methods-of-differentiation/example-2",
+      "title": "எ.கா 10.2. f(x) = −5x² + 7x, புள்ளி (5, f(5)).",
+      "steps": [
+        "1. f(5) = −125 + 35 = −90.",
+        "2. f(5+Δx) = −5(5+Δx)² + 7(5+Δx) = −90 − 43Δx − 5(Δx)².",
+        "3. Δy/Δx = −43 − 5Δx; எல்லை −43."
+      ],
+      "answer": "",
+      "chapter": "differential-calculus-differentiability-and-methods-of-differentiation",
+      "chapterTitle": "அத்தியாயம் 10: வகை நுண்கணிதம் – வகைமை மற்றும் வகையிடல் முறைகள் (Differential Calculus – Differentiability and Methods of Differentiation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/maths/differential-calculus-differentiability-and-methods-of-differentiation/#sec-3"
+      }
+    }
+  ]
+}

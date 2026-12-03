@@ -1,0 +1,248 @@
+{
+  "id": "8/english",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "8/english/original-1",
+      "prompt": "In the sparrow story, why did Ramayya want the diamond stud to be handed over to the village magistrate?",
+      "options": [
+        "He feared that a police search of their house would bring disgrace on them",
+        "He hoped the magistrate would give him a reward for honesty",
+        "He wanted to return the jewel to Meenakshi Ammal's daughter himself",
+        "He thought the sparrows would be punished for picking it up"
+      ],
+      "answer": 0,
+      "hint": "Think about what Ramayya says could happen the next day.",
+      "explanation": "Ramayya was worried that keeping a jewel that did not belong to them would look like theft. He told his wife that if the police came and searched their house it would be a disgrace, so he wanted to give it to the magistrate.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-2",
+      "prompt": "Once the whole village came to know about the lost nose-stud, whom did everyone suspect of stealing it?",
+      "options": [
+        "Kuppayi, the maid-servant",
+        "Ramayya's wife",
+        "Ramanatham",
+        "The little girl of Meenakshi Ammal's house"
+      ],
+      "answer": 0,
+      "hint": "Recall who was believed to have swept the jewel out of the bathroom.",
+      "explanation": "The family believed the maid had carelessly swept the jewel out with the dirt, so when the loss became public, everyone suspected Kuppayi. The police even searched her hut but found nothing.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-3",
+      "prompt": "What did the female sparrow say would be enough work for her and the male sparrow?",
+      "options": [
+        "Keeping the cat away from their nest",
+        "Helping Ramayya settle his family quarrels",
+        "Collecting diamond jewels from the muck heap",
+        "Informing the villagers about the missing jewel"
+      ],
+      "answer": 0,
+      "hint": "She wanted her husband to mind their own business.",
+      "explanation": "The female sparrow was practical and self-focused. She told her husband not to talk about matters that did not concern them and said that guarding the nest from the cat was enough for the two of them.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-4",
+      "prompt": "In the story of the farmer and the hen, why did the farmer kill the hen?",
+      "options": [
+        "He greedily wanted to get all the golden eggs at one time",
+        "He was angry because the eggs had stopped being golden",
+        "He needed money only once and not every day",
+        "He feared the hen would escape and lay eggs elsewhere"
+      ],
+      "answer": 0,
+      "hint": "Look at the thought that runs through the farmer's mind before he acts.",
+      "explanation": "One egg a day was not enough for the greedy farmer. He believed all the eggs were stored inside the hen, so he killed it to get them together, found nothing and lost his daily income.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-5",
+      "prompt": "Adjectives of Quality answer which of these questions?",
+      "options": [
+        "Of what kind?",
+        "How much?",
+        "Which one?",
+        "In what order?"
+      ],
+      "answer": 0,
+      "hint": "These adjectives tell you about the nature of a person or thing, as in 'an honest man'.",
+      "explanation": "Adjectives of Quality describe the kind or quality of a noun, such as 'large' in 'a large city' or 'honest' in 'an honest man'. So they answer the question 'Of what kind?'",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-6",
+      "prompt": "The lesson compares the speeds of three animals. Based on those speeds, which animal would finish a race first?",
+      "options": [
+        "The cheetah",
+        "The deer",
+        "The ostrich",
+        "All three would finish together"
+      ],
+      "answer": 0,
+      "hint": "Compare the kilometres per hour given for each animal.",
+      "explanation": "The lesson gives the ostrich 40 km per hour, the deer 60 km per hour and the cheetah 80 km per hour. Since the cheetah covers the most distance in an hour, it is the fastest and would win.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-7",
+      "prompt": "According to the section 'Steps to gain wisdom', how does a person get wisdom?",
+      "options": [
+        "It is acquired through experience",
+        "It is present in a person from birth",
+        "It comes automatically with growing wealth",
+        "It is passed on only within a family"
+      ],
+      "answer": 0,
+      "hint": "The text says wisdom is not something we are born with.",
+      "explanation": "The lesson states that wisdom is not innate; it can only be gained through experience, which is why it lists trying new things, learning from wise people and putting wisdom into practice.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-8",
+      "prompt": "In the riverside passage, what has taken the place of the little riverside nests surrounded by greenery?",
+      "options": [
+        "Mills that belch out black smoke",
+        "New schools and reading rooms",
+        "Boats and harmoniums",
+        "Lotus blossoms floating on the stream"
+      ],
+      "answer": 0,
+      "hint": "The writer describes them as dragon-like and hissing.",
+      "explanation": "The writer says time has brought many changes: the green riverside homes have been replaced by mills that raise hissing heads like dragons and pour out black smoke, showing the spread of industry.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-9",
+      "prompt": "According to the 'Language Check' table, which sentence is correct?",
+      "options": [
+        "Work hard lest you should fail.",
+        "Work hard lest you will fail.",
+        "Work hard lest you would fail.",
+        "Work hard lest you shall fail."
+      ],
+      "answer": 0,
+      "hint": "The word 'lest' has a fixed helper verb that must follow it.",
+      "explanation": "The table marks 'lest you will fail' as incorrect and gives 'lest you should fail' as the correct usage, because 'lest' must always be followed by 'should'.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-10",
+      "prompt": "In the poem 'Fire Work Night', where does the dog decide to hide until the bangs are over?",
+      "options": [
+        "Behind the couch inside the house",
+        "Under a tree in the garden",
+        "On the roof of the house",
+        "In a neighbour's kennel"
+      ],
+      "answer": 0,
+      "hint": "After the door is opened, the dog rushes in and looks for a safe spot indoors.",
+      "explanation": "Once let in, the dog feels safe in the light and warmth, licks the mistress's hand and then slips behind the couch, where it crouches safely until the fireworks stop, before returning to its kennel.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-11",
+      "prompt": "Which euphemistic expression does the lesson give in place of the word 'died'?",
+      "options": [
+        "passed away",
+        "between jobs",
+        "over the hill",
+        "late bloomers"
+      ],
+      "answer": 0,
+      "hint": "A euphemism is a gentler word used instead of a harsh one.",
+      "explanation": "The table of common euphemisms pairs 'died' with 'passed away', a softer way of speaking about death. The other expressions listed stand for 'unemployed', 'old' and 'slow learners'.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    },
+    {
+      "id": "8/english/original-12",
+      "prompt": "Choose the correct question tag: 'The books are interesting, ______?'",
+      "options": [
+        "aren't they",
+        "are they",
+        "isn't it",
+        "don't they"
+      ],
+      "answer": 0,
+      "hint": "A positive statement takes a tag of the opposite kind, using the same helping verb and a matching pronoun.",
+      "explanation": "The rule says a positive statement is followed by a negative tag made from the same auxiliary and a pronoun. Here the verb is 'are' and 'books' is plural, so the tag becomes 'aren't they'.",
+      "kind": "concept",
+      "chapter": "Class_8_English_English_Medium-2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

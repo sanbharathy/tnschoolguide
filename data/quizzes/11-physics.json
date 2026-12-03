@@ -1,0 +1,2233 @@
+{
+  "id": "11/physics",
+  "reviewStatus": "published-source",
+  "questions": [
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/term-0",
+      "kind": "vocabulary",
+      "term": "அறிவியல் முறை",
+      "prompt": "“அறிவியல் முறை” என்பதன் பொருள் எது?",
+      "options": [
+        "இயற்கை நிகழ்வுகளை அறியும் படிப்படியான அணுகுமுறை",
+        "பல நிகழ்வுகளை ஒரு சில விதிகளால் விளக்குதல்",
+        "பெரிய அமைப்பை அதன் நுண் துகள்களால் விளக்குதல்",
+        "அளவிடக்கூடிய, விதிகளை விவரிக்க உதவும் அளவு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அறிவியல் முறை (Scientific method): இயற்கை நிகழ்வுகளை அறியும் படிப்படியான அணுகுமுறை",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/term-1",
+      "kind": "vocabulary",
+      "term": "ஒன்றிணைத்துப் பார்த்தல்",
+      "prompt": "“ஒன்றிணைத்துப் பார்த்தல்” என்பதன் பொருள் எது?",
+      "options": [
+        "பல நிகழ்வுகளை ஒரு சில விதிகளால் விளக்குதல்",
+        "இயற்கை நிகழ்வுகளை அறியும் படிப்படியான அணுகுமுறை",
+        "பெரிய அமைப்பை அதன் நுண் துகள்களால் விளக்குதல்",
+        "அளவிடக்கூடிய, விதிகளை விவரிக்க உதவும் அளவு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஒன்றிணைத்துப் பார்த்தல் (Unification): பல நிகழ்வுகளை ஒரு சில விதிகளால் விளக்குதல்",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/term-2",
+      "kind": "vocabulary",
+      "term": "பகுத்துப் பார்த்தல்",
+      "prompt": "“பகுத்துப் பார்த்தல்” என்பதன் பொருள் எது?",
+      "options": [
+        "பெரிய அமைப்பை அதன் நுண் துகள்களால் விளக்குதல்",
+        "இயற்கை நிகழ்வுகளை அறியும் படிப்படியான அணுகுமுறை",
+        "பல நிகழ்வுகளை ஒரு சில விதிகளால் விளக்குதல்",
+        "அளவிடக்கூடிய, விதிகளை விவரிக்க உதவும் அளவு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பகுத்துப் பார்த்தல் (Reductionism): பெரிய அமைப்பை அதன் நுண் துகள்களால் விளக்குதல்",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/term-3",
+      "kind": "vocabulary",
+      "term": "இயற்பியல் அளவு",
+      "prompt": "“இயற்பியல் அளவு” என்பதன் பொருள் எது?",
+      "options": [
+        "அளவிடக்கூடிய, விதிகளை விவரிக்க உதவும் அளவு",
+        "இயற்கை நிகழ்வுகளை அறியும் படிப்படியான அணுகுமுறை",
+        "பல நிகழ்வுகளை ஒரு சில விதிகளால் விளக்குதல்",
+        "பெரிய அமைப்பை அதன் நுண் துகள்களால் விளக்குதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இயற்பியல் அளவு (Physical quantity): அளவிடக்கூடிய, விதிகளை விவரிக்க உதவும் அளவு",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/term-4",
+      "kind": "vocabulary",
+      "term": "அடிப்படை அளவு",
+      "prompt": "“அடிப்படை அளவு” என்பதன் பொருள் எது?",
+      "options": [
+        "பிற அளவுகளால் குறிப்பிட இயலாத அளவு",
+        "இயற்கை நிகழ்வுகளை அறியும் படிப்படியான அணுகுமுறை",
+        "பல நிகழ்வுகளை ஒரு சில விதிகளால் விளக்குதல்",
+        "பெரிய அமைப்பை அதன் நுண் துகள்களால் விளக்குதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அடிப்படை அளவு (Fundamental quantity): பிற அளவுகளால் குறிப்பிட இயலாத அளவு",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/term-5",
+      "kind": "vocabulary",
+      "term": "வழி அளவு",
+      "prompt": "“வழி அளவு” என்பதன் பொருள் எது?",
+      "options": [
+        "அடிப்படை அளவுகளால் குறிப்பிடப்படும் அளவு",
+        "இயற்கை நிகழ்வுகளை அறியும் படிப்படியான அணுகுமுறை",
+        "பல நிகழ்வுகளை ஒரு சில விதிகளால் விளக்குதல்",
+        "பெரிய அமைப்பை அதன் நுண் துகள்களால் விளக்குதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வழி அளவு (Derived quantity): அடிப்படை அளவுகளால் குறிப்பிடப்படும் அளவு",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/term-6",
+      "kind": "vocabulary",
+      "term": "அலகு",
+      "prompt": "“அலகு” என்பதன் பொருள் எது?",
+      "options": [
+        "ஓர் அளவின் படித்தர அளவு",
+        "இயற்கை நிகழ்வுகளை அறியும் படிப்படியான அணுகுமுறை",
+        "பல நிகழ்வுகளை ஒரு சில விதிகளால் விளக்குதல்",
+        "பெரிய அமைப்பை அதன் நுண் துகள்களால் விளக்குதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அலகு (Unit): ஓர் அளவின் படித்தர அளவு",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/term-7",
+      "kind": "vocabulary",
+      "term": "பன்னாட்டு அலகு முறை",
+      "prompt": "“பன்னாட்டு அலகு முறை” என்பதன் பொருள் எது?",
+      "options": [
+        "உலகளவில் ஏற்கப்பட்ட அலகு முறை",
+        "இயற்கை நிகழ்வுகளை அறியும் படிப்படியான அணுகுமுறை",
+        "பல நிகழ்வுகளை ஒரு சில விதிகளால் விளக்குதல்",
+        "பெரிய அமைப்பை அதன் நுண் துகள்களால் விளக்குதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பன்னாட்டு அலகு முறை (SI system): உலகளவில் ஏற்கப்பட்ட அலகு முறை",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/term-0",
+      "kind": "vocabulary",
+      "term": "இயக்கவியல் (இயங்கியல்)",
+      "prompt": "“இயக்கவியல் (இயங்கியல்)” என்பதன் பொருள் எது?",
+      "options": [
+        "விசையைக் கருதாமல் இயக்கத்தை விவரித்தல்",
+        "பொருளின் நிலையைக் குறிப்பிடப் பயன்படும் ஆய அச்சுத் தொகுப்பு",
+        "x, y, z செங்குத்து அச்சுகள் கொண்ட தொகுப்பு",
+        "நிறை முழுவதும் ஒரு புள்ளியில் இருப்பதாகக் கருதுதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இயக்கவியல் (இயங்கியல்) (Kinematics): விசையைக் கருதாமல் இயக்கத்தை விவரித்தல்",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinematics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/term-1",
+      "kind": "vocabulary",
+      "term": "குறிப்பாயம்",
+      "prompt": "“குறிப்பாயம்” என்பதன் பொருள் எது?",
+      "options": [
+        "பொருளின் நிலையைக் குறிப்பிடப் பயன்படும் ஆய அச்சுத் தொகுப்பு",
+        "விசையைக் கருதாமல் இயக்கத்தை விவரித்தல்",
+        "x, y, z செங்குத்து அச்சுகள் கொண்ட தொகுப்பு",
+        "நிறை முழுவதும் ஒரு புள்ளியில் இருப்பதாகக் கருதுதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "குறிப்பாயம் (Frame of reference): பொருளின் நிலையைக் குறிப்பிடப் பயன்படும் ஆய அச்சுத் தொகுப்பு",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinematics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/term-2",
+      "kind": "vocabulary",
+      "term": "கார்டீசியன் ஆய அச்சுத் தொகுப்பு",
+      "prompt": "“கார்டீசியன் ஆய அச்சுத் தொகுப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "x, y, z செங்குத்து அச்சுகள் கொண்ட தொகுப்பு",
+        "விசையைக் கருதாமல் இயக்கத்தை விவரித்தல்",
+        "பொருளின் நிலையைக் குறிப்பிடப் பயன்படும் ஆய அச்சுத் தொகுப்பு",
+        "நிறை முழுவதும் ஒரு புள்ளியில் இருப்பதாகக் கருதுதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கார்டீசியன் ஆய அச்சுத் தொகுப்பு (Cartesian coordinate system): x, y, z செங்குத்து அச்சுகள் கொண்ட தொகுப்பு",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinematics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/term-3",
+      "kind": "vocabulary",
+      "term": "புள்ளி நிறை",
+      "prompt": "“புள்ளி நிறை” என்பதன் பொருள் எது?",
+      "options": [
+        "நிறை முழுவதும் ஒரு புள்ளியில் இருப்பதாகக் கருதுதல்",
+        "விசையைக் கருதாமல் இயக்கத்தை விவரித்தல்",
+        "பொருளின் நிலையைக் குறிப்பிடப் பயன்படும் ஆய அச்சுத் தொகுப்பு",
+        "x, y, z செங்குத்து அச்சுகள் கொண்ட தொகுப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "புள்ளி நிறை (Point mass): நிறை முழுவதும் ஒரு புள்ளியில் இருப்பதாகக் கருதுதல்",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinematics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/term-4",
+      "kind": "vocabulary",
+      "term": "நேர்க்கோட்டு இயக்கம்",
+      "prompt": "“நேர்க்கோட்டு இயக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "நேர்க்கோட்டில் நிகழும் இயக்கம்",
+        "விசையைக் கருதாமல் இயக்கத்தை விவரித்தல்",
+        "பொருளின் நிலையைக் குறிப்பிடப் பயன்படும் ஆய அச்சுத் தொகுப்பு",
+        "x, y, z செங்குத்து அச்சுகள் கொண்ட தொகுப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நேர்க்கோட்டு இயக்கம் (Linear / Rectilinear motion): நேர்க்கோட்டில் நிகழும் இயக்கம்",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinematics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/term-5",
+      "kind": "vocabulary",
+      "term": "சுழற்சி இயக்கம்",
+      "prompt": "“சுழற்சி இயக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "அச்சைப் பொறுத்துச் சுழலுதல்",
+        "விசையைக் கருதாமல் இயக்கத்தை விவரித்தல்",
+        "பொருளின் நிலையைக் குறிப்பிடப் பயன்படும் ஆய அச்சுத் தொகுப்பு",
+        "x, y, z செங்குத்து அச்சுகள் கொண்ட தொகுப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சுழற்சி இயக்கம் (Rotational motion): அச்சைப் பொறுத்துச் சுழலுதல்",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinematics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/term-6",
+      "kind": "vocabulary",
+      "term": "அதிர்வு இயக்கம்",
+      "prompt": "“அதிர்வு இயக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "நிலைப்புள்ளியைப் பொறுத்து முன்பின் இயக்கம்",
+        "விசையைக் கருதாமல் இயக்கத்தை விவரித்தல்",
+        "பொருளின் நிலையைக் குறிப்பிடப் பயன்படும் ஆய அச்சுத் தொகுப்பு",
+        "x, y, z செங்குத்து அச்சுகள் கொண்ட தொகுப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அதிர்வு இயக்கம் (Vibratory / Oscillatory motion): நிலைப்புள்ளியைப் பொறுத்து முன்பின் இயக்கம்",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinematics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/term-7",
+      "kind": "vocabulary",
+      "term": "ஸ்கேலர்",
+      "prompt": "“ஸ்கேலர்” என்பதன் பொருள் எது?",
+      "options": [
+        "எண்மதிப்பு மட்டும் உடைய அளவு",
+        "விசையைக் கருதாமல் இயக்கத்தை விவரித்தல்",
+        "பொருளின் நிலையைக் குறிப்பிடப் பயன்படும் ஆய அச்சுத் தொகுப்பு",
+        "x, y, z செங்குத்து அச்சுகள் கொண்ட தொகுப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஸ்கேலர் (Scalar): எண்மதிப்பு மட்டும் உடைய அளவு",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinematics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/laws-of-motion/term-0",
+      "kind": "vocabulary",
+      "term": "நிலைமம்",
+      "prompt": "“நிலைமம்” என்பதன் பொருள் எது?",
+      "options": [
+        "தன் ஓய்வு / இயக்க நிலையைத் தானே மாற்ற இயலாத தன்மை",
+        "ஓய்வு நிலையைத் தானே மாற்ற இயலாமை",
+        "சீரான இயக்க நிலையைத் தானே மாற்ற இயலாமை",
+        "இயக்கத் திசையைத் தானே மாற்ற இயலாமை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிலைமம் (Inertia): தன் ஓய்வு / இயக்க நிலையைத் தானே மாற்ற இயலாத தன்மை",
+      "chapter": "laws-of-motion",
+      "chapterTitle": "அலகு 3: இயக்க விதிகள் (Laws of Motion)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/laws-of-motion/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/laws-of-motion/term-1",
+      "kind": "vocabulary",
+      "term": "ஓய்வில் நிலைமம்",
+      "prompt": "“ஓய்வில் நிலைமம்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஓய்வு நிலையைத் தானே மாற்ற இயலாமை",
+        "தன் ஓய்வு / இயக்க நிலையைத் தானே மாற்ற இயலாத தன்மை",
+        "சீரான இயக்க நிலையைத் தானே மாற்ற இயலாமை",
+        "இயக்கத் திசையைத் தானே மாற்ற இயலாமை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஓய்வில் நிலைமம் (Inertia of rest): ஓய்வு நிலையைத் தானே மாற்ற இயலாமை",
+      "chapter": "laws-of-motion",
+      "chapterTitle": "அலகு 3: இயக்க விதிகள் (Laws of Motion)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/laws-of-motion/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/laws-of-motion/term-2",
+      "kind": "vocabulary",
+      "term": "இயக்கத்தில் நிலைமம்",
+      "prompt": "“இயக்கத்தில் நிலைமம்” என்பதன் பொருள் எது?",
+      "options": [
+        "சீரான இயக்க நிலையைத் தானே மாற்ற இயலாமை",
+        "தன் ஓய்வு / இயக்க நிலையைத் தானே மாற்ற இயலாத தன்மை",
+        "ஓய்வு நிலையைத் தானே மாற்ற இயலாமை",
+        "இயக்கத் திசையைத் தானே மாற்ற இயலாமை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இயக்கத்தில் நிலைமம் (Inertia of motion): சீரான இயக்க நிலையைத் தானே மாற்ற இயலாமை",
+      "chapter": "laws-of-motion",
+      "chapterTitle": "அலகு 3: இயக்க விதிகள் (Laws of Motion)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/laws-of-motion/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/laws-of-motion/term-3",
+      "kind": "vocabulary",
+      "term": "திசையில் நிலைமம்",
+      "prompt": "“திசையில் நிலைமம்” என்பதன் பொருள் எது?",
+      "options": [
+        "இயக்கத் திசையைத் தானே மாற்ற இயலாமை",
+        "தன் ஓய்வு / இயக்க நிலையைத் தானே மாற்ற இயலாத தன்மை",
+        "ஓய்வு நிலையைத் தானே மாற்ற இயலாமை",
+        "சீரான இயக்க நிலையைத் தானே மாற்ற இயலாமை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "திசையில் நிலைமம் (Inertia of direction): இயக்கத் திசையைத் தானே மாற்ற இயலாமை",
+      "chapter": "laws-of-motion",
+      "chapterTitle": "அலகு 3: இயக்க விதிகள் (Laws of Motion)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/laws-of-motion/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/laws-of-motion/term-4",
+      "kind": "vocabulary",
+      "term": "நிலைமக் குறிப்பாயம்",
+      "prompt": "“நிலைமக் குறிப்பாயம்” என்பதன் பொருள் எது?",
+      "options": [
+        "விசையற்ற பொருள் ஓய்விலோ சீரான இயக்கத்திலோ இருக்கும் குறிப்பாயம்",
+        "தன் ஓய்வு / இயக்க நிலையைத் தானே மாற்ற இயலாத தன்மை",
+        "ஓய்வு நிலையைத் தானே மாற்ற இயலாமை",
+        "சீரான இயக்க நிலையைத் தானே மாற்ற இயலாமை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிலைமக் குறிப்பாயம் (Inertial frame): விசையற்ற பொருள் ஓய்விலோ சீரான இயக்கத்திலோ இருக்கும் குறிப்பாயம்",
+      "chapter": "laws-of-motion",
+      "chapterTitle": "அலகு 3: இயக்க விதிகள் (Laws of Motion)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/laws-of-motion/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/laws-of-motion/term-5",
+      "kind": "vocabulary",
+      "term": "நிலைமமற்ற குறிப்பாயம்",
+      "prompt": "“நிலைமமற்ற குறிப்பாயம்” என்பதன் பொருள் எது?",
+      "options": [
+        "முடுக்கமடையும் (அல்லது சுழலும்) குறிப்பாயம்",
+        "தன் ஓய்வு / இயக்க நிலையைத் தானே மாற்ற இயலாத தன்மை",
+        "ஓய்வு நிலையைத் தானே மாற்ற இயலாமை",
+        "சீரான இயக்க நிலையைத் தானே மாற்ற இயலாமை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிலைமமற்ற குறிப்பாயம் (Non-inertial frame): முடுக்கமடையும் (அல்லது சுழலும்) குறிப்பாயம்",
+      "chapter": "laws-of-motion",
+      "chapterTitle": "அலகு 3: இயக்க விதிகள் (Laws of Motion)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/laws-of-motion/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/laws-of-motion/term-6",
+      "kind": "vocabulary",
+      "term": "உந்தம்",
+      "prompt": "“உந்தம்” என்பதன் பொருள் எது?",
+      "options": [
+        "நிறை × திசைவேகம், p⃗ = m v⃗",
+        "தன் ஓய்வு / இயக்க நிலையைத் தானே மாற்ற இயலாத தன்மை",
+        "ஓய்வு நிலையைத் தானே மாற்ற இயலாமை",
+        "சீரான இயக்க நிலையைத் தானே மாற்ற இயலாமை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "உந்தம் (Momentum): நிறை × திசைவேகம், p⃗ = m v⃗",
+      "chapter": "laws-of-motion",
+      "chapterTitle": "அலகு 3: இயக்க விதிகள் (Laws of Motion)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/laws-of-motion/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/laws-of-motion/term-7",
+      "kind": "vocabulary",
+      "term": "விசை",
+      "prompt": "“விசை” என்பதன் பொருள் எது?",
+      "options": [
+        "உந்த மாறுபாட்டு வீதம்; அலகு N",
+        "தன் ஓய்வு / இயக்க நிலையைத் தானே மாற்ற இயலாத தன்மை",
+        "ஓய்வு நிலையைத் தானே மாற்ற இயலாமை",
+        "சீரான இயக்க நிலையைத் தானே மாற்ற இயலாமை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "விசை (Force): உந்த மாறுபாட்டு வீதம்; அலகு N",
+      "chapter": "laws-of-motion",
+      "chapterTitle": "அலகு 3: இயக்க விதிகள் (Laws of Motion)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/laws-of-motion/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/work-energy-power/term-0",
+      "kind": "vocabulary",
+      "term": "வேலை",
+      "prompt": "“வேலை” என்பதன் பொருள் எது?",
+      "options": [
+        "விசை × விசையின் திசையிலான இடப்பெயர்ச்சி",
+        "வேலை செய்யும் திறமை",
+        "வேலை செய்யப்படும் வீதம்",
+        "இயக்கத்தினால் பெற்ற ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வேலை (Work): விசை × விசையின் திசையிலான இடப்பெயர்ச்சி",
+      "chapter": "work-energy-power",
+      "chapterTitle": "அலகு 4: வேலை, ஆற்றல் மற்றும் திறன் (Work, Energy and Power)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/work-energy-power/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/work-energy-power/term-1",
+      "kind": "vocabulary",
+      "term": "ஆற்றல்",
+      "prompt": "“ஆற்றல்” என்பதன் பொருள் எது?",
+      "options": [
+        "வேலை செய்யும் திறமை",
+        "விசை × விசையின் திசையிலான இடப்பெயர்ச்சி",
+        "வேலை செய்யப்படும் வீதம்",
+        "இயக்கத்தினால் பெற்ற ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஆற்றல் (Energy): வேலை செய்யும் திறமை",
+      "chapter": "work-energy-power",
+      "chapterTitle": "அலகு 4: வேலை, ஆற்றல் மற்றும் திறன் (Work, Energy and Power)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/work-energy-power/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/work-energy-power/term-2",
+      "kind": "vocabulary",
+      "term": "திறன்",
+      "prompt": "“திறன்” என்பதன் பொருள் எது?",
+      "options": [
+        "வேலை செய்யப்படும் வீதம்",
+        "விசை × விசையின் திசையிலான இடப்பெயர்ச்சி",
+        "வேலை செய்யும் திறமை",
+        "இயக்கத்தினால் பெற்ற ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "திறன் (Power): வேலை செய்யப்படும் வீதம்",
+      "chapter": "work-energy-power",
+      "chapterTitle": "அலகு 4: வேலை, ஆற்றல் மற்றும் திறன் (Work, Energy and Power)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/work-energy-power/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/work-energy-power/term-3",
+      "kind": "vocabulary",
+      "term": "இயக்க ஆற்றல்",
+      "prompt": "“இயக்க ஆற்றல்” என்பதன் பொருள் எது?",
+      "options": [
+        "இயக்கத்தினால் பெற்ற ஆற்றல்",
+        "விசை × விசையின் திசையிலான இடப்பெயர்ச்சி",
+        "வேலை செய்யும் திறமை",
+        "வேலை செய்யப்படும் வீதம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இயக்க ஆற்றல் (Kinetic energy): இயக்கத்தினால் பெற்ற ஆற்றல்",
+      "chapter": "work-energy-power",
+      "chapterTitle": "அலகு 4: வேலை, ஆற்றல் மற்றும் திறன் (Work, Energy and Power)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/work-energy-power/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/work-energy-power/term-4",
+      "kind": "vocabulary",
+      "term": "நிலை ஆற்றல்",
+      "prompt": "“நிலை ஆற்றல்” என்பதன் பொருள் எது?",
+      "options": [
+        "நிலை/அமைப்பினால் பெற்ற ஆற்றல்",
+        "விசை × விசையின் திசையிலான இடப்பெயர்ச்சி",
+        "வேலை செய்யும் திறமை",
+        "வேலை செய்யப்படும் வீதம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிலை ஆற்றல் (Potential energy): நிலை/அமைப்பினால் பெற்ற ஆற்றல்",
+      "chapter": "work-energy-power",
+      "chapterTitle": "அலகு 4: வேலை, ஆற்றல் மற்றும் திறன் (Work, Energy and Power)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/work-energy-power/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/work-energy-power/term-5",
+      "kind": "vocabulary",
+      "term": "ஈர்ப்பு அழுத்த ஆற்றல்",
+      "prompt": "“ஈர்ப்பு அழுத்த ஆற்றல்” என்பதன் பொருள் எது?",
+      "options": [
+        "புவியீர்ப்பினால் பெற்ற நிலை ஆற்றல், mgh",
+        "விசை × விசையின் திசையிலான இடப்பெயர்ச்சி",
+        "வேலை செய்யும் திறமை",
+        "வேலை செய்யப்படும் வீதம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஈர்ப்பு அழுத்த ஆற்றல் (Gravitational potential energy): புவியீர்ப்பினால் பெற்ற நிலை ஆற்றல், mgh",
+      "chapter": "work-energy-power",
+      "chapterTitle": "அலகு 4: வேலை, ஆற்றல் மற்றும் திறன் (Work, Energy and Power)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/work-energy-power/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/work-energy-power/term-6",
+      "kind": "vocabulary",
+      "term": "மீட்சி நிலை ஆற்றல்",
+      "prompt": "“மீட்சி நிலை ஆற்றல்” என்பதன் பொருள் எது?",
+      "options": [
+        "நீட்டிய/அமுக்கிய சுருள்வில்லின் ஆற்றல்",
+        "விசை × விசையின் திசையிலான இடப்பெயர்ச்சி",
+        "வேலை செய்யும் திறமை",
+        "வேலை செய்யப்படும் வீதம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மீட்சி நிலை ஆற்றல் (Elastic potential energy): நீட்டிய/அமுக்கிய சுருள்வில்லின் ஆற்றல்",
+      "chapter": "work-energy-power",
+      "chapterTitle": "அலகு 4: வேலை, ஆற்றல் மற்றும் திறன் (Work, Energy and Power)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/work-energy-power/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/work-energy-power/term-7",
+      "kind": "vocabulary",
+      "term": "சுருள்வில் மாறிலி (விசை மாறிலி)",
+      "prompt": "“சுருள்வில் மாறிலி (விசை மாறிலி)” என்பதன் பொருள் எது?",
+      "options": [
+        "F = −kx இல் k",
+        "விசை × விசையின் திசையிலான இடப்பெயர்ச்சி",
+        "வேலை செய்யும் திறமை",
+        "வேலை செய்யப்படும் வீதம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சுருள்வில் மாறிலி (விசை மாறிலி) (Spring constant (force constant)): F = −kx இல் k",
+      "chapter": "work-energy-power",
+      "chapterTitle": "அலகு 4: வேலை, ஆற்றல் மற்றும் திறன் (Work, Energy and Power)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/work-energy-power/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/motion-of-system-of-particles-and-rigid-bodies/term-0",
+      "kind": "vocabulary",
+      "term": "திண்மப்பொருள்",
+      "prompt": "“திண்மப்பொருள்” என்பதன் பொருள் எது?",
+      "options": [
+        "புறவிசையால் வடிவம், அளவு மாறாத பொருள்",
+        "அளவற்ற, நிறை மட்டும் கொண்ட புள்ளி",
+        "மொத்த நிறையும் செறிந்ததாகத் தோன்றும் புள்ளி",
+        "மொத்த எடையும் செயல்படுவதாகத் தோன்றும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "திண்மப்பொருள் (Rigid body): புறவிசையால் வடிவம், அளவு மாறாத பொருள்",
+      "chapter": "motion-of-system-of-particles-and-rigid-bodies",
+      "chapterTitle": "அலகு 5: துகள்களாலான அமைப்பு மற்றும் திண்மப்பொருட்களின் இயக்கம் (Motion of System of Particles and Rigid Bodies)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/motion-of-system-of-particles-and-rigid-bodies/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/motion-of-system-of-particles-and-rigid-bodies/term-1",
+      "kind": "vocabulary",
+      "term": "புள்ளி நிறை",
+      "prompt": "“புள்ளி நிறை” என்பதன் பொருள் எது?",
+      "options": [
+        "அளவற்ற, நிறை மட்டும் கொண்ட புள்ளி",
+        "புறவிசையால் வடிவம், அளவு மாறாத பொருள்",
+        "மொத்த நிறையும் செறிந்ததாகத் தோன்றும் புள்ளி",
+        "மொத்த எடையும் செயல்படுவதாகத் தோன்றும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "புள்ளி நிறை (Point mass): அளவற்ற, நிறை மட்டும் கொண்ட புள்ளி",
+      "chapter": "motion-of-system-of-particles-and-rigid-bodies",
+      "chapterTitle": "அலகு 5: துகள்களாலான அமைப்பு மற்றும் திண்மப்பொருட்களின் இயக்கம் (Motion of System of Particles and Rigid Bodies)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/motion-of-system-of-particles-and-rigid-bodies/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/motion-of-system-of-particles-and-rigid-bodies/term-2",
+      "kind": "vocabulary",
+      "term": "நிறை மையம்",
+      "prompt": "“நிறை மையம்” என்பதன் பொருள் எது?",
+      "options": [
+        "மொத்த நிறையும் செறிந்ததாகத் தோன்றும் புள்ளி",
+        "புறவிசையால் வடிவம், அளவு மாறாத பொருள்",
+        "அளவற்ற, நிறை மட்டும் கொண்ட புள்ளி",
+        "மொத்த எடையும் செயல்படுவதாகத் தோன்றும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிறை மையம் (Centre of mass): மொத்த நிறையும் செறிந்ததாகத் தோன்றும் புள்ளி",
+      "chapter": "motion-of-system-of-particles-and-rigid-bodies",
+      "chapterTitle": "அலகு 5: துகள்களாலான அமைப்பு மற்றும் திண்மப்பொருட்களின் இயக்கம் (Motion of System of Particles and Rigid Bodies)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/motion-of-system-of-particles-and-rigid-bodies/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/motion-of-system-of-particles-and-rigid-bodies/term-3",
+      "kind": "vocabulary",
+      "term": "ஈர்ப்பு மையம்",
+      "prompt": "“ஈர்ப்பு மையம்” என்பதன் பொருள் எது?",
+      "options": [
+        "மொத்த எடையும் செயல்படுவதாகத் தோன்றும் புள்ளி",
+        "புறவிசையால் வடிவம், அளவு மாறாத பொருள்",
+        "அளவற்ற, நிறை மட்டும் கொண்ட புள்ளி",
+        "மொத்த நிறையும் செறிந்ததாகத் தோன்றும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஈர்ப்பு மையம் (Centre of gravity): மொத்த எடையும் செயல்படுவதாகத் தோன்றும் புள்ளி",
+      "chapter": "motion-of-system-of-particles-and-rigid-bodies",
+      "chapterTitle": "அலகு 5: துகள்களாலான அமைப்பு மற்றும் திண்மப்பொருட்களின் இயக்கம் (Motion of System of Particles and Rigid Bodies)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/motion-of-system-of-particles-and-rigid-bodies/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/motion-of-system-of-particles-and-rigid-bodies/term-4",
+      "kind": "vocabulary",
+      "term": "அகவிசை / புறவிசை",
+      "prompt": "“அகவிசை / புறவிசை” என்பதன் பொருள் எது?",
+      "options": [
+        "அமைப்பிற்குள் / வெளியிலிருந்து செயல்படும் விசை",
+        "புறவிசையால் வடிவம், அளவு மாறாத பொருள்",
+        "அளவற்ற, நிறை மட்டும் கொண்ட புள்ளி",
+        "மொத்த நிறையும் செறிந்ததாகத் தோன்றும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அகவிசை / புறவிசை (Internal / External force): அமைப்பிற்குள் / வெளியிலிருந்து செயல்படும் விசை",
+      "chapter": "motion-of-system-of-particles-and-rigid-bodies",
+      "chapterTitle": "அலகு 5: துகள்களாலான அமைப்பு மற்றும் திண்மப்பொருட்களின் இயக்கம் (Motion of System of Particles and Rigid Bodies)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/motion-of-system-of-particles-and-rigid-bodies/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/motion-of-system-of-particles-and-rigid-bodies/term-5",
+      "kind": "vocabulary",
+      "term": "திருப்பு விசை",
+      "prompt": "“திருப்பு விசை” என்பதன் பொருள் எது?",
+      "options": [
+        "விசையின் திருப்புத்திறன், τ = r × F",
+        "புறவிசையால் வடிவம், அளவு மாறாத பொருள்",
+        "அளவற்ற, நிறை மட்டும் கொண்ட புள்ளி",
+        "மொத்த நிறையும் செறிந்ததாகத் தோன்றும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "திருப்பு விசை (Torque): விசையின் திருப்புத்திறன், τ = r × F",
+      "chapter": "motion-of-system-of-particles-and-rigid-bodies",
+      "chapterTitle": "அலகு 5: துகள்களாலான அமைப்பு மற்றும் திண்மப்பொருட்களின் இயக்கம் (Motion of System of Particles and Rigid Bodies)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/motion-of-system-of-particles-and-rigid-bodies/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/motion-of-system-of-particles-and-rigid-bodies/term-6",
+      "kind": "vocabulary",
+      "term": "கோண உந்தம்",
+      "prompt": "“கோண உந்தம்” என்பதன் பொருள் எது?",
+      "options": [
+        "உந்தத்தின் திருப்புத்திறன், L = r × p",
+        "புறவிசையால் வடிவம், அளவு மாறாத பொருள்",
+        "அளவற்ற, நிறை மட்டும் கொண்ட புள்ளி",
+        "மொத்த நிறையும் செறிந்ததாகத் தோன்றும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கோண உந்தம் (Angular momentum): உந்தத்தின் திருப்புத்திறன், L = r × p",
+      "chapter": "motion-of-system-of-particles-and-rigid-bodies",
+      "chapterTitle": "அலகு 5: துகள்களாலான அமைப்பு மற்றும் திண்மப்பொருட்களின் இயக்கம் (Motion of System of Particles and Rigid Bodies)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/motion-of-system-of-particles-and-rigid-bodies/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/motion-of-system-of-particles-and-rigid-bodies/term-7",
+      "kind": "vocabulary",
+      "term": "கோண முடுக்கம்",
+      "prompt": "“கோண முடுக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "கோணத் திசைவேக மாறுபாட்டு வீதம்",
+        "புறவிசையால் வடிவம், அளவு மாறாத பொருள்",
+        "அளவற்ற, நிறை மட்டும் கொண்ட புள்ளி",
+        "மொத்த நிறையும் செறிந்ததாகத் தோன்றும் புள்ளி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கோண முடுக்கம் (Angular acceleration): கோணத் திசைவேக மாறுபாட்டு வீதம்",
+      "chapter": "motion-of-system-of-particles-and-rigid-bodies",
+      "chapterTitle": "அலகு 5: துகள்களாலான அமைப்பு மற்றும் திண்மப்பொருட்களின் இயக்கம் (Motion of System of Particles and Rigid Bodies)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/motion-of-system-of-particles-and-rigid-bodies/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/gravitation/term-0",
+      "kind": "vocabulary",
+      "term": "ஈர்ப்பியல்",
+      "prompt": "“ஈர்ப்பியல்” என்பதன் பொருள் எது?",
+      "options": [
+        "நிறைகளுக்கிடையேயான கவர்ச்சி பற்றிய இயல்",
+        "6.67 × 10^-11 N m^2 kg^-2",
+        "புவியை மையமாகக் கொண்ட மாதிரி (தாலமி)",
+        "சூரியனை மையமாகக் கொண்ட மாதிரி (கோப்பர்னிக்கஸ்)"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஈர்ப்பியல் (Gravitation): நிறைகளுக்கிடையேயான கவர்ச்சி பற்றிய இயல்",
+      "chapter": "gravitation",
+      "chapterTitle": "அலகு 6: ஈர்ப்பியல் (Gravitation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/gravitation/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/gravitation/term-1",
+      "kind": "vocabulary",
+      "term": "ஈர்ப்பியல் மாறிலி",
+      "prompt": "“ஈர்ப்பியல் மாறிலி” என்பதன் பொருள் எது?",
+      "options": [
+        "6.67 × 10^-11 N m^2 kg^-2",
+        "நிறைகளுக்கிடையேயான கவர்ச்சி பற்றிய இயல்",
+        "புவியை மையமாகக் கொண்ட மாதிரி (தாலமி)",
+        "சூரியனை மையமாகக் கொண்ட மாதிரி (கோப்பர்னிக்கஸ்)"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஈர்ப்பியல் மாறிலி (Gravitational constant (G)): 6.67 × 10^-11 N m^2 kg^-2",
+      "chapter": "gravitation",
+      "chapterTitle": "அலகு 6: ஈர்ப்பியல் (Gravitation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/gravitation/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/gravitation/term-2",
+      "kind": "vocabulary",
+      "term": "புவிமையக் கொள்கை",
+      "prompt": "“புவிமையக் கொள்கை” என்பதன் பொருள் எது?",
+      "options": [
+        "புவியை மையமாகக் கொண்ட மாதிரி (தாலமி)",
+        "நிறைகளுக்கிடையேயான கவர்ச்சி பற்றிய இயல்",
+        "6.67 × 10^-11 N m^2 kg^-2",
+        "சூரியனை மையமாகக் கொண்ட மாதிரி (கோப்பர்னிக்கஸ்)"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "புவிமையக் கொள்கை (Geocentric model): புவியை மையமாகக் கொண்ட மாதிரி (தாலமி)",
+      "chapter": "gravitation",
+      "chapterTitle": "அலகு 6: ஈர்ப்பியல் (Gravitation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/gravitation/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/gravitation/term-3",
+      "kind": "vocabulary",
+      "term": "சூரியமையக் கொள்கை",
+      "prompt": "“சூரியமையக் கொள்கை” என்பதன் பொருள் எது?",
+      "options": [
+        "சூரியனை மையமாகக் கொண்ட மாதிரி (கோப்பர்னிக்கஸ்)",
+        "நிறைகளுக்கிடையேயான கவர்ச்சி பற்றிய இயல்",
+        "6.67 × 10^-11 N m^2 kg^-2",
+        "புவியை மையமாகக் கொண்ட மாதிரி (தாலமி)"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சூரியமையக் கொள்கை (Heliocentric model): சூரியனை மையமாகக் கொண்ட மாதிரி (கோப்பர்னிக்கஸ்)",
+      "chapter": "gravitation",
+      "chapterTitle": "அலகு 6: ஈர்ப்பியல் (Gravitation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/gravitation/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/gravitation/term-4",
+      "kind": "vocabulary",
+      "term": "நீள்வட்டப்பாதை",
+      "prompt": "“நீள்வட்டப்பாதை” என்பதன் பொருள் எது?",
+      "options": [
+        "கோள்களின் பாதை",
+        "நிறைகளுக்கிடையேயான கவர்ச்சி பற்றிய இயல்",
+        "6.67 × 10^-11 N m^2 kg^-2",
+        "புவியை மையமாகக் கொண்ட மாதிரி (தாலமி)"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நீள்வட்டப்பாதை (Elliptical orbit): கோள்களின் பாதை",
+      "chapter": "gravitation",
+      "chapterTitle": "அலகு 6: ஈர்ப்பியல் (Gravitation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/gravitation/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/gravitation/term-5",
+      "kind": "vocabulary",
+      "term": "அரை நெட்டச்சு / அரை குற்றச்சு",
+      "prompt": "“அரை நெட்டச்சு / அரை குற்றச்சு” என்பதன் பொருள் எது?",
+      "options": [
+        "நீள்வட்டத்தின் a / b",
+        "நிறைகளுக்கிடையேயான கவர்ச்சி பற்றிய இயல்",
+        "6.67 × 10^-11 N m^2 kg^-2",
+        "புவியை மையமாகக் கொண்ட மாதிரி (தாலமி)"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அரை நெட்டச்சு / அரை குற்றச்சு (Semi-major / semi-minor axis): நீள்வட்டத்தின் a / b",
+      "chapter": "gravitation",
+      "chapterTitle": "அலகு 6: ஈர்ப்பியல் (Gravitation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/gravitation/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/gravitation/term-6",
+      "kind": "vocabulary",
+      "term": "அண்மை நிலை",
+      "prompt": "“அண்மை நிலை” என்பதன் பொருள் எது?",
+      "options": [
+        "சூரியனுக்கு மிக அருகிலுள்ள நிலை",
+        "நிறைகளுக்கிடையேயான கவர்ச்சி பற்றிய இயல்",
+        "6.67 × 10^-11 N m^2 kg^-2",
+        "புவியை மையமாகக் கொண்ட மாதிரி (தாலமி)"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அண்மை நிலை (Perihelion): சூரியனுக்கு மிக அருகிலுள்ள நிலை",
+      "chapter": "gravitation",
+      "chapterTitle": "அலகு 6: ஈர்ப்பியல் (Gravitation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/gravitation/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/gravitation/term-7",
+      "kind": "vocabulary",
+      "term": "சேய்மை நிலை",
+      "prompt": "“சேய்மை நிலை” என்பதன் பொருள் எது?",
+      "options": [
+        "சூரியனிலிருந்து பெருமத் தொலைவு நிலை",
+        "நிறைகளுக்கிடையேயான கவர்ச்சி பற்றிய இயல்",
+        "6.67 × 10^-11 N m^2 kg^-2",
+        "புவியை மையமாகக் கொண்ட மாதிரி (தாலமி)"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சேய்மை நிலை (Aphelion): சூரியனிலிருந்து பெருமத் தொலைவு நிலை",
+      "chapter": "gravitation",
+      "chapterTitle": "அலகு 6: ஈர்ப்பியல் (Gravitation)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/gravitation/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/properties-of-matter/term-0",
+      "kind": "vocabulary",
+      "term": "மீட்சிப்பண்பு",
+      "prompt": "“மீட்சிப்பண்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "விசை நீங்கியதும் தொடக்க வடிவம், அளவை மீளப்பெறும் பண்பு",
+        "தொடக்க நிலையை மீளப்பெறாத பண்பு",
+        "அளவு/வடிவத்தை மாற்றும் விசை",
+        "ஓரலகு பரப்பில் செயல்படும் (மீள்) விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மீட்சிப்பண்பு (Elasticity): விசை நீங்கியதும் தொடக்க வடிவம், அளவை மீளப்பெறும் பண்பு",
+      "chapter": "properties-of-matter",
+      "chapterTitle": "அலகு 7: பருப்பொருளின் பண்புகள் (Properties of Matter)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/properties-of-matter/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/properties-of-matter/term-1",
+      "kind": "vocabulary",
+      "term": "மீட்சியற்ற பண்பு",
+      "prompt": "“மீட்சியற்ற பண்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "தொடக்க நிலையை மீளப்பெறாத பண்பு",
+        "விசை நீங்கியதும் தொடக்க வடிவம், அளவை மீளப்பெறும் பண்பு",
+        "அளவு/வடிவத்தை மாற்றும் விசை",
+        "ஓரலகு பரப்பில் செயல்படும் (மீள்) விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மீட்சியற்ற பண்பு (Plasticity): தொடக்க நிலையை மீளப்பெறாத பண்பு",
+      "chapter": "properties-of-matter",
+      "chapterTitle": "அலகு 7: பருப்பொருளின் பண்புகள் (Properties of Matter)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/properties-of-matter/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/properties-of-matter/term-2",
+      "kind": "vocabulary",
+      "term": "உருக்குலைவிக்கும் விசை",
+      "prompt": "“உருக்குலைவிக்கும் விசை” என்பதன் பொருள் எது?",
+      "options": [
+        "அளவு/வடிவத்தை மாற்றும் விசை",
+        "விசை நீங்கியதும் தொடக்க வடிவம், அளவை மீளப்பெறும் பண்பு",
+        "தொடக்க நிலையை மீளப்பெறாத பண்பு",
+        "ஓரலகு பரப்பில் செயல்படும் (மீள்) விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "உருக்குலைவிக்கும் விசை (Deforming force): அளவு/வடிவத்தை மாற்றும் விசை",
+      "chapter": "properties-of-matter",
+      "chapterTitle": "அலகு 7: பருப்பொருளின் பண்புகள் (Properties of Matter)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/properties-of-matter/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/properties-of-matter/term-3",
+      "kind": "vocabulary",
+      "term": "தகைவு",
+      "prompt": "“தகைவு” என்பதன் பொருள் எது?",
+      "options": [
+        "ஓரலகு பரப்பில் செயல்படும் (மீள்) விசை",
+        "விசை நீங்கியதும் தொடக்க வடிவம், அளவை மீளப்பெறும் பண்பு",
+        "தொடக்க நிலையை மீளப்பெறாத பண்பு",
+        "அளவு/வடிவத்தை மாற்றும் விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தகைவு (Stress): ஓரலகு பரப்பில் செயல்படும் (மீள்) விசை",
+      "chapter": "properties-of-matter",
+      "chapterTitle": "அலகு 7: பருப்பொருளின் பண்புகள் (Properties of Matter)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/properties-of-matter/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/properties-of-matter/term-4",
+      "kind": "vocabulary",
+      "term": "திரிபு",
+      "prompt": "“திரிபு” என்பதன் பொருள் எது?",
+      "options": [
+        "பரிமாண மாற்றம் / தொடக்கப் பரிமாணம்",
+        "விசை நீங்கியதும் தொடக்க வடிவம், அளவை மீளப்பெறும் பண்பு",
+        "தொடக்க நிலையை மீளப்பெறாத பண்பு",
+        "அளவு/வடிவத்தை மாற்றும் விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "திரிபு (Strain): பரிமாண மாற்றம் / தொடக்கப் பரிமாணம்",
+      "chapter": "properties-of-matter",
+      "chapterTitle": "அலகு 7: பருப்பொருளின் பண்புகள் (Properties of Matter)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/properties-of-matter/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/properties-of-matter/term-5",
+      "kind": "vocabulary",
+      "term": "நீட்சித்தகைவு",
+      "prompt": "“நீட்சித்தகைவு” என்பதன் பொருள் எது?",
+      "options": [
+        "பரப்புக்குச் செங்குத்தான தகைவு",
+        "விசை நீங்கியதும் தொடக்க வடிவம், அளவை மீளப்பெறும் பண்பு",
+        "தொடக்க நிலையை மீளப்பெறாத பண்பு",
+        "அளவு/வடிவத்தை மாற்றும் விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நீட்சித்தகைவு (Longitudinal stress): பரப்புக்குச் செங்குத்தான தகைவு",
+      "chapter": "properties-of-matter",
+      "chapterTitle": "அலகு 7: பருப்பொருளின் பண்புகள் (Properties of Matter)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/properties-of-matter/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/properties-of-matter/term-6",
+      "kind": "vocabulary",
+      "term": "இழுவிசைத்தகைவு / அமுக்கத்தகைவு",
+      "prompt": "“இழுவிசைத்தகைவு / அமுக்கத்தகைவு” என்பதன் பொருள் எது?",
+      "options": [
+        "இழுக்கும் / தள்ளும் நீட்சித்தகைவு",
+        "விசை நீங்கியதும் தொடக்க வடிவம், அளவை மீளப்பெறும் பண்பு",
+        "தொடக்க நிலையை மீளப்பெறாத பண்பு",
+        "அளவு/வடிவத்தை மாற்றும் விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இழுவிசைத்தகைவு / அமுக்கத்தகைவு (Tensile / Compressive stress): இழுக்கும் / தள்ளும் நீட்சித்தகைவு",
+      "chapter": "properties-of-matter",
+      "chapterTitle": "அலகு 7: பருப்பொருளின் பண்புகள் (Properties of Matter)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/properties-of-matter/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/properties-of-matter/term-7",
+      "kind": "vocabulary",
+      "term": "சறுக்குப்பெயர்ச்சித் தகைவு",
+      "prompt": "“சறுக்குப்பெயர்ச்சித் தகைவு” என்பதன் பொருள் எது?",
+      "options": [
+        "பரப்பின் தொடுவரைத் திசைத் தகைவு",
+        "விசை நீங்கியதும் தொடக்க வடிவம், அளவை மீளப்பெறும் பண்பு",
+        "தொடக்க நிலையை மீளப்பெறாத பண்பு",
+        "அளவு/வடிவத்தை மாற்றும் விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சறுக்குப்பெயர்ச்சித் தகைவு (Shearing stress): பரப்பின் தொடுவரைத் திசைத் தகைவு",
+      "chapter": "properties-of-matter",
+      "chapterTitle": "அலகு 7: பருப்பொருளின் பண்புகள் (Properties of Matter)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/properties-of-matter/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/term-0",
+      "kind": "vocabulary",
+      "term": "வெப்ப இயக்கவியல்",
+      "prompt": "“வெப்ப இயக்கவியல்” என்பதன் பொருள் எது?",
+      "options": [
+        "வெப்பம்–வேலை மாற்ற விதிகளைக் கூறும் பிரிவு",
+        "PV = NkT-க்கு உட்படும் வாயு",
+        "நிலை மாறிகளைத் தொடர்புபடுத்தும் சமன்பாடு",
+        "வெப்பநிலையை 1 K உயர்த்தத் தேவையான வெப்பம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வெப்ப இயக்கவியல் (Thermodynamics): வெப்பம்–வேலை மாற்ற விதிகளைக் கூறும் பிரிவு",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/term-1",
+      "kind": "vocabulary",
+      "term": "நல்லியல்பு வாயு",
+      "prompt": "“நல்லியல்பு வாயு” என்பதன் பொருள் எது?",
+      "options": [
+        "PV = NkT-க்கு உட்படும் வாயு",
+        "வெப்பம்–வேலை மாற்ற விதிகளைக் கூறும் பிரிவு",
+        "நிலை மாறிகளைத் தொடர்புபடுத்தும் சமன்பாடு",
+        "வெப்பநிலையை 1 K உயர்த்தத் தேவையான வெப்பம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நல்லியல்பு வாயு (Ideal gas): PV = NkT-க்கு உட்படும் வாயு",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/term-2",
+      "kind": "vocabulary",
+      "term": "நிலைச் சமன்பாடு",
+      "prompt": "“நிலைச் சமன்பாடு” என்பதன் பொருள் எது?",
+      "options": [
+        "நிலை மாறிகளைத் தொடர்புபடுத்தும் சமன்பாடு",
+        "வெப்பம்–வேலை மாற்ற விதிகளைக் கூறும் பிரிவு",
+        "PV = NkT-க்கு உட்படும் வாயு",
+        "வெப்பநிலையை 1 K உயர்த்தத் தேவையான வெப்பம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிலைச் சமன்பாடு (Equation of state): நிலை மாறிகளைத் தொடர்புபடுத்தும் சமன்பாடு",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/term-3",
+      "kind": "vocabulary",
+      "term": "வெப்ப ஏற்புத்திறன்",
+      "prompt": "“வெப்ப ஏற்புத்திறன்” என்பதன் பொருள் எது?",
+      "options": [
+        "வெப்பநிலையை 1 K உயர்த்தத் தேவையான வெப்பம்",
+        "வெப்பம்–வேலை மாற்ற விதிகளைக் கூறும் பிரிவு",
+        "PV = NkT-க்கு உட்படும் வாயு",
+        "நிலை மாறிகளைத் தொடர்புபடுத்தும் சமன்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வெப்ப ஏற்புத்திறன் (Heat capacity): வெப்பநிலையை 1 K உயர்த்தத் தேவையான வெப்பம்",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/term-4",
+      "kind": "vocabulary",
+      "term": "தன்வெப்ப ஏற்புத்திறன்",
+      "prompt": "“தன்வெப்ப ஏற்புத்திறன்” என்பதன் பொருள் எது?",
+      "options": [
+        "1 kg பொருளுக்கு 1 K உயர்வுக்கான வெப்பம்",
+        "வெப்பம்–வேலை மாற்ற விதிகளைக் கூறும் பிரிவு",
+        "PV = NkT-க்கு உட்படும் வாயு",
+        "நிலை மாறிகளைத் தொடர்புபடுத்தும் சமன்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தன்வெப்ப ஏற்புத்திறன் (Specific heat capacity): 1 kg பொருளுக்கு 1 K உயர்வுக்கான வெப்பம்",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/term-5",
+      "kind": "vocabulary",
+      "term": "மோலார் தன்வெப்ப ஏற்புத்திறன்",
+      "prompt": "“மோலார் தன்வெப்ப ஏற்புத்திறன்” என்பதன் பொருள் எது?",
+      "options": [
+        "1 மோலுக்கு 1 K உயர்வுக்கான வெப்பம்",
+        "வெப்பம்–வேலை மாற்ற விதிகளைக் கூறும் பிரிவு",
+        "PV = NkT-க்கு உட்படும் வாயு",
+        "நிலை மாறிகளைத் தொடர்புபடுத்தும் சமன்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மோலார் தன்வெப்ப ஏற்புத்திறன் (Molar specific heat capacity): 1 மோலுக்கு 1 K உயர்வுக்கான வெப்பம்",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/term-6",
+      "kind": "vocabulary",
+      "term": "வெப்ப விரிவு",
+      "prompt": "“வெப்ப விரிவு” என்பதன் பொருள் எது?",
+      "options": [
+        "வெப்பநிலை மாற்றத்தால் பரிமாண மாற்றம்",
+        "வெப்பம்–வேலை மாற்ற விதிகளைக் கூறும் பிரிவு",
+        "PV = NkT-க்கு உட்படும் வாயு",
+        "நிலை மாறிகளைத் தொடர்புபடுத்தும் சமன்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வெப்ப விரிவு (Thermal expansion): வெப்பநிலை மாற்றத்தால் பரிமாண மாற்றம்",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/term-7",
+      "kind": "vocabulary",
+      "term": "நீள் விரிவுக் குணகம்",
+      "prompt": "“நீள் விரிவுக் குணகம்” என்பதன் பொருள் எது?",
+      "options": [
+        "ΔL/(L0 ΔT)",
+        "வெப்பம்–வேலை மாற்ற விதிகளைக் கூறும் பிரிவு",
+        "PV = NkT-க்கு உட்படும் வாயு",
+        "நிலை மாறிகளைத் தொடர்புபடுத்தும் சமன்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நீள் விரிவுக் குணகம் (Coefficient of linear expansion): ΔL/(L0 ΔT)",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/term-0",
+      "kind": "vocabulary",
+      "term": "இயக்கவியற் கொள்கை",
+      "prompt": "“இயக்கவியற் கொள்கை” என்பதன் பொருள் எது?",
+      "options": [
+        "வாயுவின் பண்புகளை மூலக்கூறு இயக்கத்தால் விளக்கும் கொள்கை",
+        "கொள்கையின் அடிப்படை அனுமானங்கள்",
+        "எல்லாத் திசைகளிலும் நிகழும் முறையற்ற இயக்கம்",
+        "இயக்க ஆற்றல் இழப்பற்ற மோதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இயக்கவியற் கொள்கை (Kinetic theory): வாயுவின் பண்புகளை மூலக்கூறு இயக்கத்தால் விளக்கும் கொள்கை",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/term-1",
+      "kind": "vocabulary",
+      "term": "எடுகோள்கள்",
+      "prompt": "“எடுகோள்கள்” என்பதன் பொருள் எது?",
+      "options": [
+        "கொள்கையின் அடிப்படை அனுமானங்கள்",
+        "வாயுவின் பண்புகளை மூலக்கூறு இயக்கத்தால் விளக்கும் கொள்கை",
+        "எல்லாத் திசைகளிலும் நிகழும் முறையற்ற இயக்கம்",
+        "இயக்க ஆற்றல் இழப்பற்ற மோதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எடுகோள்கள் (Postulates): கொள்கையின் அடிப்படை அனுமானங்கள்",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/term-2",
+      "kind": "vocabulary",
+      "term": "ஒழுங்கற்ற இயக்கம்",
+      "prompt": "“ஒழுங்கற்ற இயக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "எல்லாத் திசைகளிலும் நிகழும் முறையற்ற இயக்கம்",
+        "வாயுவின் பண்புகளை மூலக்கூறு இயக்கத்தால் விளக்கும் கொள்கை",
+        "கொள்கையின் அடிப்படை அனுமானங்கள்",
+        "இயக்க ஆற்றல் இழப்பற்ற மோதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஒழுங்கற்ற இயக்கம் (Random motion): எல்லாத் திசைகளிலும் நிகழும் முறையற்ற இயக்கம்",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/term-3",
+      "kind": "vocabulary",
+      "term": "மீட்சி மோதல்",
+      "prompt": "“மீட்சி மோதல்” என்பதன் பொருள் எது?",
+      "options": [
+        "இயக்க ஆற்றல் இழப்பற்ற மோதல்",
+        "வாயுவின் பண்புகளை மூலக்கூறு இயக்கத்தால் விளக்கும் கொள்கை",
+        "கொள்கையின் அடிப்படை அனுமானங்கள்",
+        "எல்லாத் திசைகளிலும் நிகழும் முறையற்ற இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மீட்சி மோதல் (Elastic collision): இயக்க ஆற்றல் இழப்பற்ற மோதல்",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/term-4",
+      "kind": "vocabulary",
+      "term": "எண்ணடர்த்தி",
+      "prompt": "“எண்ணடர்த்தி” என்பதன் பொருள் எது?",
+      "options": [
+        "ஓரலகு பருமனிலுள்ள மூலக்கூறுகளின் எண்ணிக்கை, n = N/V",
+        "வாயுவின் பண்புகளை மூலக்கூறு இயக்கத்தால் விளக்கும் கொள்கை",
+        "கொள்கையின் அடிப்படை அனுமானங்கள்",
+        "எல்லாத் திசைகளிலும் நிகழும் முறையற்ற இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எண்ணடர்த்தி (Number density): ஓரலகு பருமனிலுள்ள மூலக்கூறுகளின் எண்ணிக்கை, n = N/V",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/term-5",
+      "kind": "vocabulary",
+      "term": "சராசரி இருமடி வேகம்",
+      "prompt": "“சராசரி இருமடி வேகம்” என்பதன் பொருள் எது?",
+      "options": [
+        "வேகங்களின் இருமடிகளின் சராசரி",
+        "வாயுவின் பண்புகளை மூலக்கூறு இயக்கத்தால் விளக்கும் கொள்கை",
+        "கொள்கையின் அடிப்படை அனுமானங்கள்",
+        "எல்லாத் திசைகளிலும் நிகழும் முறையற்ற இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சராசரி இருமடி வேகம் (Mean square speed): வேகங்களின் இருமடிகளின் சராசரி",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/term-6",
+      "kind": "vocabulary",
+      "term": "சராசரி இருமடிமூல வேகம்",
+      "prompt": "“சராசரி இருமடிமூல வேகம்” என்பதன் பொருள் எது?",
+      "options": [
+        "√<v^2>",
+        "வாயுவின் பண்புகளை மூலக்கூறு இயக்கத்தால் விளக்கும் கொள்கை",
+        "கொள்கையின் அடிப்படை அனுமானங்கள்",
+        "எல்லாத் திசைகளிலும் நிகழும் முறையற்ற இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சராசரி இருமடிமூல வேகம் (Root mean square speed): √<v^2>",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/term-7",
+      "kind": "vocabulary",
+      "term": "சராசரி வேகம்",
+      "prompt": "“சராசரி வேகம்” என்பதன் பொருள் எது?",
+      "options": [
+        "வேகங்களின் சராசரி",
+        "வாயுவின் பண்புகளை மூலக்கூறு இயக்கத்தால் விளக்கும் கொள்கை",
+        "கொள்கையின் அடிப்படை அனுமானங்கள்",
+        "எல்லாத் திசைகளிலும் நிகழும் முறையற்ற இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சராசரி வேகம் (Average / mean speed): வேகங்களின் சராசரி",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/oscillations/term-0",
+      "kind": "vocabulary",
+      "term": "அலைவுகள்",
+      "prompt": "“அலைவுகள்” என்பதன் பொருள் எது?",
+      "options": [
+        "நடுநிலையைப் பொருத்து முன்னும் பின்னுமான மீள்நிகழ் இயக்கம்",
+        "சமகால இடைவெளியில் மீண்டும் நிகழும் இயக்கம்",
+        "சமகால இடைவெளியில் மீளாத இயக்கம்",
+        "ஒரு புள்ளியை மையமாகக் கொண்ட முன்பின் இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அலைவுகள் (Oscillations): நடுநிலையைப் பொருத்து முன்னும் பின்னுமான மீள்நிகழ் இயக்கம்",
+      "chapter": "oscillations",
+      "chapterTitle": "அலகு 10: அலைவுகள் (Oscillations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/oscillations/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/oscillations/term-1",
+      "kind": "vocabulary",
+      "term": "சீரலைவு இயக்கம்",
+      "prompt": "“சீரலைவு இயக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "சமகால இடைவெளியில் மீண்டும் நிகழும் இயக்கம்",
+        "நடுநிலையைப் பொருத்து முன்னும் பின்னுமான மீள்நிகழ் இயக்கம்",
+        "சமகால இடைவெளியில் மீளாத இயக்கம்",
+        "ஒரு புள்ளியை மையமாகக் கொண்ட முன்பின் இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சீரலைவு இயக்கம் (Periodic motion): சமகால இடைவெளியில் மீண்டும் நிகழும் இயக்கம்",
+      "chapter": "oscillations",
+      "chapterTitle": "அலகு 10: அலைவுகள் (Oscillations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/oscillations/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/oscillations/term-2",
+      "kind": "vocabulary",
+      "term": "சீரற்ற அலைவு இயக்கம்",
+      "prompt": "“சீரற்ற அலைவு இயக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "சமகால இடைவெளியில் மீளாத இயக்கம்",
+        "நடுநிலையைப் பொருத்து முன்னும் பின்னுமான மீள்நிகழ் இயக்கம்",
+        "சமகால இடைவெளியில் மீண்டும் நிகழும் இயக்கம்",
+        "ஒரு புள்ளியை மையமாகக் கொண்ட முன்பின் இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சீரற்ற அலைவு இயக்கம் (Non-periodic motion): சமகால இடைவெளியில் மீளாத இயக்கம்",
+      "chapter": "oscillations",
+      "chapterTitle": "அலகு 10: அலைவுகள் (Oscillations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/oscillations/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/oscillations/term-3",
+      "kind": "vocabulary",
+      "term": "அலைவுறு இயக்கம்",
+      "prompt": "“அலைவுறு இயக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரு புள்ளியை மையமாகக் கொண்ட முன்பின் இயக்கம்",
+        "நடுநிலையைப் பொருத்து முன்னும் பின்னுமான மீள்நிகழ் இயக்கம்",
+        "சமகால இடைவெளியில் மீண்டும் நிகழும் இயக்கம்",
+        "சமகால இடைவெளியில் மீளாத இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அலைவுறு இயக்கம் (Oscillatory motion): ஒரு புள்ளியை மையமாகக் கொண்ட முன்பின் இயக்கம்",
+      "chapter": "oscillations",
+      "chapterTitle": "அலகு 10: அலைவுகள் (Oscillations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/oscillations/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/oscillations/term-4",
+      "kind": "vocabulary",
+      "term": "தனிச்சீரிசை இயக்கம்",
+      "prompt": "“தனிச்சீரிசை இயக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "மீள் விசை இடப்பெயர்ச்சிக்கு நேர்த்தகவாக உள்ள அலைவு",
+        "நடுநிலையைப் பொருத்து முன்னும் பின்னுமான மீள்நிகழ் இயக்கம்",
+        "சமகால இடைவெளியில் மீண்டும் நிகழும் இயக்கம்",
+        "சமகால இடைவெளியில் மீளாத இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தனிச்சீரிசை இயக்கம் (Simple harmonic motion): மீள் விசை இடப்பெயர்ச்சிக்கு நேர்த்தகவாக உள்ள அலைவு",
+      "chapter": "oscillations",
+      "chapterTitle": "அலகு 10: அலைவுகள் (Oscillations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/oscillations/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/oscillations/term-5",
+      "kind": "vocabulary",
+      "term": "மீள் விசை",
+      "prompt": "“மீள் விசை” என்பதன் பொருள் எது?",
+      "options": [
+        "துகளை நடுநிலைக்கு இழுக்கும் விசை",
+        "நடுநிலையைப் பொருத்து முன்னும் பின்னுமான மீள்நிகழ் இயக்கம்",
+        "சமகால இடைவெளியில் மீண்டும் நிகழும் இயக்கம்",
+        "சமகால இடைவெளியில் மீளாத இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மீள் விசை (Restoring force): துகளை நடுநிலைக்கு இழுக்கும் விசை",
+      "chapter": "oscillations",
+      "chapterTitle": "அலகு 10: அலைவுகள் (Oscillations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/oscillations/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/oscillations/term-6",
+      "kind": "vocabulary",
+      "term": "விசை மாறிலி / சுருள்மாறிலி / விறைப்பு மாறிலி",
+      "prompt": "“விசை மாறிலி / சுருள்மாறிலி / விறைப்பு மாறிலி” என்பதன் பொருள் எது?",
+      "options": [
+        "ஓரலகு நீட்சிக்கான விசை (N m^-1)",
+        "நடுநிலையைப் பொருத்து முன்னும் பின்னுமான மீள்நிகழ் இயக்கம்",
+        "சமகால இடைவெளியில் மீண்டும் நிகழும் இயக்கம்",
+        "சமகால இடைவெளியில் மீளாத இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "விசை மாறிலி / சுருள்மாறிலி / விறைப்பு மாறிலி (Force constant / Spring constant / Stiffness constant): ஓரலகு நீட்சிக்கான விசை (N m^-1)",
+      "chapter": "oscillations",
+      "chapterTitle": "அலகு 10: அலைவுகள் (Oscillations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/oscillations/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/oscillations/term-7",
+      "kind": "vocabulary",
+      "term": "மேற்கோள் வட்டம்",
+      "prompt": "“மேற்கோள் வட்டம்” என்பதன் பொருள் எது?",
+      "options": [
+        "SHM ஐ வீழலாகத் தரும் சீரான வட்ட இயக்கத்தின் வட்டம்",
+        "நடுநிலையைப் பொருத்து முன்னும் பின்னுமான மீள்நிகழ் இயக்கம்",
+        "சமகால இடைவெளியில் மீண்டும் நிகழும் இயக்கம்",
+        "சமகால இடைவெளியில் மீளாத இயக்கம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மேற்கோள் வட்டம் (Circle of reference): SHM ஐ வீழலாகத் தரும் சீரான வட்ட இயக்கத்தின் வட்டம்",
+      "chapter": "oscillations",
+      "chapterTitle": "அலகு 10: அலைவுகள் (Oscillations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/oscillations/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/waves/term-0",
+      "kind": "vocabulary",
+      "term": "அலை",
+      "prompt": "“அலை” என்பதன் பொருள் எது?",
+      "options": [
+        "ஊடகம் இடம்பெயராமல் ஆற்றல், உந்தம் கடத்தும் இடர்பாடு",
+        "ஊடகத்தின் சமநிலையில் ஏற்படும் மாறுபாடு",
+        "குறுகிய நேரம் நீடிக்கும் ஒற்றை இடர்பாடு",
+        "பரவ ஊடகம் தேவைப்படும் அலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அலை (Wave): ஊடகம் இடம்பெயராமல் ஆற்றல், உந்தம் கடத்தும் இடர்பாடு",
+      "chapter": "waves",
+      "chapterTitle": "அலகு 11: அலைகள் (Waves)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/waves/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/waves/term-1",
+      "kind": "vocabulary",
+      "term": "இடர்பாடு",
+      "prompt": "“இடர்பாடு” என்பதன் பொருள் எது?",
+      "options": [
+        "ஊடகத்தின் சமநிலையில் ஏற்படும் மாறுபாடு",
+        "ஊடகம் இடம்பெயராமல் ஆற்றல், உந்தம் கடத்தும் இடர்பாடு",
+        "குறுகிய நேரம் நீடிக்கும் ஒற்றை இடர்பாடு",
+        "பரவ ஊடகம் தேவைப்படும் அலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இடர்பாடு (Disturbance): ஊடகத்தின் சமநிலையில் ஏற்படும் மாறுபாடு",
+      "chapter": "waves",
+      "chapterTitle": "அலகு 11: அலைகள் (Waves)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/waves/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/waves/term-2",
+      "kind": "vocabulary",
+      "term": "அலைத்துடிப்பு",
+      "prompt": "“அலைத்துடிப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "குறுகிய நேரம் நீடிக்கும் ஒற்றை இடர்பாடு",
+        "ஊடகம் இடம்பெயராமல் ஆற்றல், உந்தம் கடத்தும் இடர்பாடு",
+        "ஊடகத்தின் சமநிலையில் ஏற்படும் மாறுபாடு",
+        "பரவ ஊடகம் தேவைப்படும் அலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அலைத்துடிப்பு (Wave pulse): குறுகிய நேரம் நீடிக்கும் ஒற்றை இடர்பாடு",
+      "chapter": "waves",
+      "chapterTitle": "அலகு 11: அலைகள் (Waves)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/waves/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/waves/term-3",
+      "kind": "vocabulary",
+      "term": "இயந்திர அலை",
+      "prompt": "“இயந்திர அலை” என்பதன் பொருள் எது?",
+      "options": [
+        "பரவ ஊடகம் தேவைப்படும் அலை",
+        "ஊடகம் இடம்பெயராமல் ஆற்றல், உந்தம் கடத்தும் இடர்பாடு",
+        "ஊடகத்தின் சமநிலையில் ஏற்படும் மாறுபாடு",
+        "குறுகிய நேரம் நீடிக்கும் ஒற்றை இடர்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இயந்திர அலை (Mechanical wave): பரவ ஊடகம் தேவைப்படும் அலை",
+      "chapter": "waves",
+      "chapterTitle": "அலகு 11: அலைகள் (Waves)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/waves/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/waves/term-4",
+      "kind": "vocabulary",
+      "term": "குறுக்கலை",
+      "prompt": "“குறுக்கலை” என்பதன் பொருள் எது?",
+      "options": [
+        "துகள் அதிர்வு அலை பரவும் திசைக்குச் செங்குத்து",
+        "ஊடகம் இடம்பெயராமல் ஆற்றல், உந்தம் கடத்தும் இடர்பாடு",
+        "ஊடகத்தின் சமநிலையில் ஏற்படும் மாறுபாடு",
+        "குறுகிய நேரம் நீடிக்கும் ஒற்றை இடர்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "குறுக்கலை (Transverse wave): துகள் அதிர்வு அலை பரவும் திசைக்குச் செங்குத்து",
+      "chapter": "waves",
+      "chapterTitle": "அலகு 11: அலைகள் (Waves)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/waves/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/waves/term-5",
+      "kind": "vocabulary",
+      "term": "நெட்டலை",
+      "prompt": "“நெட்டலை” என்பதன் பொருள் எது?",
+      "options": [
+        "துகள் அதிர்வு அலை பரவும் திசைக்கு இணை",
+        "ஊடகம் இடம்பெயராமல் ஆற்றல், உந்தம் கடத்தும் இடர்பாடு",
+        "ஊடகத்தின் சமநிலையில் ஏற்படும் மாறுபாடு",
+        "குறுகிய நேரம் நீடிக்கும் ஒற்றை இடர்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நெட்டலை (Longitudinal wave): துகள் அதிர்வு அலை பரவும் திசைக்கு இணை",
+      "chapter": "waves",
+      "chapterTitle": "அலகு 11: அலைகள் (Waves)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/waves/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/waves/term-6",
+      "kind": "vocabulary",
+      "term": "முகடு, அகடு",
+      "prompt": "“முகடு, அகடு” என்பதன் பொருள் எது?",
+      "options": [
+        "குறுக்கலையின் உச்ச, தாழ் புள்ளிகள்",
+        "ஊடகம் இடம்பெயராமல் ஆற்றல், உந்தம் கடத்தும் இடர்பாடு",
+        "ஊடகத்தின் சமநிலையில் ஏற்படும் மாறுபாடு",
+        "குறுகிய நேரம் நீடிக்கும் ஒற்றை இடர்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "முகடு, அகடு (Crest, Trough): குறுக்கலையின் உச்ச, தாழ் புள்ளிகள்",
+      "chapter": "waves",
+      "chapterTitle": "அலகு 11: அலைகள் (Waves)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/waves/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/waves/term-7",
+      "kind": "vocabulary",
+      "term": "இறுக்கம், தளர்ச்சி",
+      "prompt": "“இறுக்கம், தளர்ச்சி” என்பதன் பொருள் எது?",
+      "options": [
+        "நெட்டலையில் அடர்த்தி மிகுந்த, குறைந்த பகுதிகள்",
+        "ஊடகம் இடம்பெயராமல் ஆற்றல், உந்தம் கடத்தும் இடர்பாடு",
+        "ஊடகத்தின் சமநிலையில் ஏற்படும் மாறுபாடு",
+        "குறுகிய நேரம் நீடிக்கும் ஒற்றை இடர்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இறுக்கம், தளர்ச்சி (Compression, Rarefaction): நெட்டலையில் அடர்த்தி மிகுந்த, குறைந்த பகுதிகள்",
+      "chapter": "waves",
+      "chapterTitle": "அலகு 11: அலைகள் (Waves)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/waves/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/practicals/term-0",
+      "kind": "vocabulary",
+      "term": "செய்முறை",
+      "prompt": "“செய்முறை” என்பதன் பொருள் எது?",
+      "options": [
+        "ஆய்வகத்தில் செய்யும் சோதனை",
+        "சோதனையில் கண்டறிய வேண்டியது",
+        "சோதனைக்குப் பயன்படும் பொருள்கள்",
+        "கணக்கீட்டுக்கான சமன்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "செய்முறை (Practical / Experiment): ஆய்வகத்தில் செய்யும் சோதனை",
+      "chapter": "practicals",
+      "chapterTitle": "அலகு 12: மேல்நிலை முதலாம் ஆண்டு இயற்பியல் செய்முறை (Physics Practicals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/practicals/term-1",
+      "kind": "vocabulary",
+      "term": "நோக்கம்",
+      "prompt": "“நோக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "சோதனையில் கண்டறிய வேண்டியது",
+        "ஆய்வகத்தில் செய்யும் சோதனை",
+        "சோதனைக்குப் பயன்படும் பொருள்கள்",
+        "கணக்கீட்டுக்கான சமன்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நோக்கம் (Aim): சோதனையில் கண்டறிய வேண்டியது",
+      "chapter": "practicals",
+      "chapterTitle": "அலகு 12: மேல்நிலை முதலாம் ஆண்டு இயற்பியல் செய்முறை (Physics Practicals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/practicals/term-2",
+      "kind": "vocabulary",
+      "term": "தேவையான கருவிகள்",
+      "prompt": "“தேவையான கருவிகள்” என்பதன் பொருள் எது?",
+      "options": [
+        "சோதனைக்குப் பயன்படும் பொருள்கள்",
+        "ஆய்வகத்தில் செய்யும் சோதனை",
+        "சோதனையில் கண்டறிய வேண்டியது",
+        "கணக்கீட்டுக்கான சமன்பாடு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தேவையான கருவிகள் (Apparatus required): சோதனைக்குப் பயன்படும் பொருள்கள்",
+      "chapter": "practicals",
+      "chapterTitle": "அலகு 12: மேல்நிலை முதலாம் ஆண்டு இயற்பியல் செய்முறை (Physics Practicals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/practicals/term-3",
+      "kind": "vocabulary",
+      "term": "வாய்ப்பாடு",
+      "prompt": "“வாய்ப்பாடு” என்பதன் பொருள் எது?",
+      "options": [
+        "கணக்கீட்டுக்கான சமன்பாடு",
+        "ஆய்வகத்தில் செய்யும் சோதனை",
+        "சோதனையில் கண்டறிய வேண்டியது",
+        "சோதனைக்குப் பயன்படும் பொருள்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வாய்ப்பாடு (Formula): கணக்கீட்டுக்கான சமன்பாடு",
+      "chapter": "practicals",
+      "chapterTitle": "அலகு 12: மேல்நிலை முதலாம் ஆண்டு இயற்பியல் செய்முறை (Physics Practicals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/practicals/term-4",
+      "kind": "vocabulary",
+      "term": "காட்சிப்பதிவுகள்",
+      "prompt": "“காட்சிப்பதிவுகள்” என்பதன் பொருள் எது?",
+      "options": [
+        "எடுத்த அளவீடுகளின் பதிவு",
+        "ஆய்வகத்தில் செய்யும் சோதனை",
+        "சோதனையில் கண்டறிய வேண்டியது",
+        "சோதனைக்குப் பயன்படும் பொருள்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "காட்சிப்பதிவுகள் (Observations): எடுத்த அளவீடுகளின் பதிவு",
+      "chapter": "practicals",
+      "chapterTitle": "அலகு 12: மேல்நிலை முதலாம் ஆண்டு இயற்பியல் செய்முறை (Physics Practicals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/practicals/term-5",
+      "kind": "vocabulary",
+      "term": "கணக்கீடு",
+      "prompt": "“கணக்கீடு” என்பதன் பொருள் எது?",
+      "options": [
+        "அளவீடுகளிலிருந்து முடிவைக் கணக்கிடல்",
+        "ஆய்வகத்தில் செய்யும் சோதனை",
+        "சோதனையில் கண்டறிய வேண்டியது",
+        "சோதனைக்குப் பயன்படும் பொருள்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கணக்கீடு (Calculation): அளவீடுகளிலிருந்து முடிவைக் கணக்கிடல்",
+      "chapter": "practicals",
+      "chapterTitle": "அலகு 12: மேல்நிலை முதலாம் ஆண்டு இயற்பியல் செய்முறை (Physics Practicals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/practicals/term-6",
+      "kind": "vocabulary",
+      "term": "முடிவு",
+      "prompt": "“முடிவு” என்பதன் பொருள் எது?",
+      "options": [
+        "சோதனையின் இறுதி மதிப்பு / கூற்று",
+        "ஆய்வகத்தில் செய்யும் சோதனை",
+        "சோதனையில் கண்டறிய வேண்டியது",
+        "சோதனைக்குப் பயன்படும் பொருள்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "முடிவு (Result): சோதனையின் இறுதி மதிப்பு / கூற்று",
+      "chapter": "practicals",
+      "chapterTitle": "அலகு 12: மேல்நிலை முதலாம் ஆண்டு இயற்பியல் செய்முறை (Physics Practicals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/physics/practicals/term-7",
+      "kind": "vocabulary",
+      "term": "வெர்னியர் அளவி",
+      "prompt": "“வெர்னியர் அளவி” என்பதன் பொருள் எது?",
+      "options": [
+        "0.01 cm வரை நீளம் அளக்கும் கருவி",
+        "ஆய்வகத்தில் செய்யும் சோதனை",
+        "சோதனையில் கண்டறிய வேண்டியது",
+        "சோதனைக்குப் பயன்படும் பொருள்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வெர்னியர் அளவி (Vernier caliper): 0.01 cm வரை நீளம் அளக்கும் கருவி",
+      "chapter": "practicals",
+      "chapterTitle": "அலகு 12: மேல்நிலை முதலாம் ஆண்டு இயற்பியல் செய்முறை (Physics Practicals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/physics/practicals/#sec-6"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/example-0",
+      "title": "எ.கா 1.1 (முக்கோண முறை). தரையில் ஒரு புள்ளியிலிருந்து மரத்தின் உச்சி 60° ஏற்றக்கோணத்தில் தெரிகிறது. மரத்திற்கும் புள்ளிக்கும் இடைத்தொலைவு 50 m. மரத்தின் உயரம்?",
+      "steps": [
+        "- h = x tan θ = 50 × tan 60° = 50 × 1.732 = 86.6 m"
+      ],
+      "answer": "",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/example-1",
+      "title": "எ.கா 1.2 (இடமாறு தோற்ற முறை). புவியின் விட்டத்திற்குச் சமமான அடிக்கோட்டுடன் சந்திரன் 1°55′ கோணத்தை உருவாக்குகிறது. புவியிலிருந்து சந்திரனின் தொலைவு? (புவியின் ஆரம் 6.4 × 10^6 m)",
+      "steps": [
+        "- θ = 1°55′ = 115′ = (115 × 60)″ × 4.85 × 10^-6 rad = 3.34 × 10^-2 rad",
+        "- b = புவியின் விட்டம் = 2 × 6.4 × 10^6 m",
+        "- x = b/θ = (2 × 6.4 × 10^6)/(3.34 × 10^-2) = 3.83 × 10^8 m"
+      ],
+      "answer": "",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/example-2",
+      "title": "எ.கா 1.3 (ரேடார் முறை). ஒரு கோளின் மீது செலுத்திய ரேடார் துடிப்பு 7 நிமிடங்களுக்குப் பின் திரும்பப் பெறப்படுகிறது. கோளின் தொலைவு 6.3 × 10^10 m எனில் துடிப்பின் திசைவேகம்?",
+      "steps": [
+        "- v = 2d/t = (2 × 6.3 × 10^10)/(7 × 60) = 3 × 10^8 m s^-1"
+      ],
+      "answer": "",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/nature-of-physical-world-and-measurement/example-3",
+      "title": "எ.கா 1.4 (பிழைப் பகுப்பாய்வு). தனி ஊசலின் அலைவு நேர அளவீடுகள் 2.63 s, 2.56 s, 2.42 s, 2.71 s, 2.80 s.",
+      "steps": [
+        "- சராசரி T_m = (2.63 + 2.56 + 2.42 + 2.71 + 2.80)/5 = 13.12/5 = 2.624 = 2.62 s",
+        "- தனிப் பிழைகள் |T_m - t|: 0.01, 0.06, 0.20, 0.09, 0.18 s",
+        "- சராசரி தனிப் பிழை ΔT_m = 0.54/5 = 0.108 = 0.11 s",
+        "- ஒப்பீட்டுப் பிழை = 0.11/2.62 = 0.0419 = 0.04",
+        "- விழுக்காட்டுப் பிழை = 4 %",
+        "- முடிவு: T = (2.62 ± 0.11) s"
+      ],
+      "answer": "",
+      "chapter": "nature-of-physical-world-and-measurement",
+      "chapterTitle": "அலகு 1: இயல் உலகத்தின் தன்மையும் அளவீட்டியலும் (Nature of Physical World and Measurement)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/nature-of-physical-world-and-measurement/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/example-0",
+      "title": "எ.கா 2.1. A = 5 அலகு, B = 7 அலகு, இடைக்கோணம் 60°. A⃗ + B⃗ இன் எண்மதிப்பு, திசை?",
+      "steps": [
+        "- R = √(5^2 + 7^2 + 2×5×7×cos 60°) = √(25 + 49 + 35) = √109 அலகுகள்",
+        "- tan α = B sin θ/(A + B cos θ) = 7 sin 60°/(5 + 7 cos 60°) = 7√3/17 ≅ 0.713; α ≅ 35° (A⃗ ஐப் பொறுத்து)"
+      ],
+      "answer": "",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/kinematics/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/example-1",
+      "title": "எ.கா 2.2. அதே வெக்டர்களுக்கு A⃗ - B⃗?",
+      "steps": [
+        "- |A⃗ - B⃗| = √(25 + 49 - 35) = √39 அலகுகள்",
+        "- tan α2 = 7 sin 60°/(5 - 7 cos 60°) = 7√3/3 = 4.041; α2 ≅ 76°"
+      ],
+      "answer": "",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/kinematics/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/kinematics/example-2",
+      "title": "எ.கா 2.4. A⃗ = 5î + 7ĵ - 4k̂, B⃗ = 6î + 3ĵ + 2k̂.",
+      "steps": [
+        "- A⃗ + B⃗ = B⃗ + A⃗ = 11î + 10ĵ - 2k̂",
+        "- A⃗ - B⃗ = -î + 4ĵ - 6k̂; B⃗ - A⃗ = î - 4ĵ + 6k̂"
+      ],
+      "answer": "",
+      "chapter": "kinematics",
+      "chapterTitle": "அலகு 2: இயக்கவியல் (Kinematics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/kinematics/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/example-0",
+      "title": "எ.கா 8.2 (மாறாப் பருமன்). 27°C-ல் மிதிவண்டிச் சக்கரக் காற்றழுத்தம் 240 kPa; 39°C-ல் அழுத்தம்?",
+      "steps": [
+        "V, N மாறிலி: P1/T1 = P2/T2. P2 = (T2/T1) P1 = (312/300) × 240 kPa = 249.6 kPa."
+      ],
+      "answer": "",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/example-1",
+      "title": "எ.கா 8.3 (PV = NkT). 37°C, 1 atm (101 kPa)-ல் நுரையீரலில் 5.5 L காற்று; ஆக்சிஜன் மூலக்கூறுகள் (21%)?",
+      "steps": [
+        "N = PV/kT = (1.01×10^5 × 5.5×10^-3)/(1.38×10^-23 × 310) = 1.29 × 10^23. ஆக்சிஜன் = 0.21 × 1.29×10^23 = 2.7 × 10^22 மூலக்கூறுகள்."
+      ],
+      "answer": "",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/heat-and-thermodynamics/example-3",
+      "title": "எ.கா 8.6 (நீள் விரிவு). ஈபிள் கோபுரம் 300 m; குளிர்காலம் 2°C, கோடை 25°C; α = 10×10^-6 /°C.",
+      "steps": [
+        "ΔL = α L0 ΔT = 10×10^-6 × 300 × 23 = 0.069 m = 69 mm."
+      ],
+      "answer": "",
+      "chapter": "heat-and-thermodynamics",
+      "chapterTitle": "அலகு 8: வெப்பமும் வெப்ப இயக்கவியலும் (Heat and Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/heat-and-thermodynamics/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/example-0",
+      "title": "எ.கா 9.1 (அக ஆற்றல்). 27°C-ல் கால்பந்தினுள் 0.5 மோல் காற்று; அக ஆற்றல்?",
+      "steps": [
+        "U = (3/2) μRT = (3/2) × 0.5 × 8.31 × 300 = 1869.75 J. (57 kg மனிதர் 8 m/s வேகத்தில் ஓடும்போதுள்ள இயக்க ஆற்றலுக்குச் சமம்.)"
+      ],
+      "answer": "",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/example-1",
+      "title": "எ.கா 9.2 (v_rms, இயக்க ஆற்றல்). அறையில் O2 : H2 = 3 : 1; T = 27°C = 300 K; M(O2) = 32 g/mol, M(H2) = 2 g/mol; R = 8.32.",
+      "steps": [
+        "(a) O2: v_rms = √(3RT/M) = √(3 × 8.32 × 300/(32×10^-3)) = 483.73 ≈ 484 m/s. H2: √(3 × 8.32 × 300/(2×10^-3)) = 1934 m/s = 1.93 km/s. (நிறை 16 மடங்கு, எனவே வேகம் 4 மடங்கு.)",
+        "(b) ஒரு மூலக்கூறின் சராசரி இயக்க ஆற்றல் = (3/2)kT = 1.5 × 1.38×10^-23 × 300 = 6.21 × 10^-21 J (இரண்டுக்கும் சமம்).",
+        "(c) மொத்த இயக்க ஆற்றல் விகிதம் = (3/2)N_O kT : (3/2)N_H kT = 3 : 1."
+      ],
+      "answer": "",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/example-2",
+      "title": "எ.கா 9.3 (மூன்று வேகங்கள், தரவிலிருந்து). பத்து மூலக்கூறுகளின் வேகங்கள் 2, 3, 4, 5, 5, 5, 6, 6, 7, 9 m/s.",
+      "steps": [
+        "சராசரி வேகம் = 52/10 = 5.2 m/s. <v^2> = (4+9+16+25+25+25+36+36+49+81)/10 = 30.6 m^2/s^2; v_rms = √30.6 = 5.53 m/s. v_mp = 5 m/s (மூன்று மூலக்கூறுகள்)."
+      ],
+      "answer": "",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-3"
+      }
+    },
+    {
+      "id": "11/physics/kinetic-theory-of-gases/example-3",
+      "title": "எ.கா 9.4 (சூத்திரங்களிலிருந்து). 300 K-ல் H2 மூலக்கூறு; m = 2 × 1.67×10^-27 kg; k = 1.38×10^-23.",
+      "steps": [
+        "√(kT/m) = √(1.38×10^-23 × 300/(3.34×10^-27)) ≈ 1.113 × 10^3 m/s.",
+        "<v> = 1.60 × அது = 1.78 × 10^3 m/s; v_rms = 1.73 × அது = 1.93 × 10^3 m/s; v_mp = 1.41 × அது = 1.57 × 10^3 m/s. v_rms > <v> > v_mp."
+      ],
+      "answer": "",
+      "chapter": "kinetic-theory-of-gases",
+      "chapterTitle": "அலகு 9: வாயுக்களின் இயக்கவியற் கொள்கை (Kinetic Theory of Gases)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/physics/kinetic-theory-of-gases/#sec-3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2477 @@
+{
+  "id": "11/chemistry",
+  "reviewStatus": "published-source",
+  "questions": [
+    {
+      "id": "11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/term-0",
+      "kind": "vocabulary",
+      "term": "பருப்பொருள்",
+      "prompt": "“பருப்பொருள்” என்பதன் பொருள் எது?",
+      "options": [
+        "நிறையுள்ள, இடத்தை அடைக்கும் அனைத்தும்",
+        "ஒரே வகை அணுக்கள் கொண்ட தூய பொருள்",
+        "வெவ்வேறு தனிம அணுக்கள் கொண்ட மூலக்கூறுகளால் ஆனது",
+        "சீரான / சீரற்ற தோற்றமுடைய கலவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பருப்பொருள் (Matter): நிறையுள்ள, இடத்தை அடைக்கும் அனைத்தும்",
+      "chapter": "basic-concepts-of-chemistry-and-chemical-calculations",
+      "chapterTitle": "அலகு 1: வேதியியலின் அடிப்படைக் கருத்துக்கள் மற்றும் வேதிக் கணக்கீடுகள் (Basic Concepts of Chemistry and Chemical Calculations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/term-1",
+      "kind": "vocabulary",
+      "term": "தனிமம்",
+      "prompt": "“தனிமம்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரே வகை அணுக்கள் கொண்ட தூய பொருள்",
+        "நிறையுள்ள, இடத்தை அடைக்கும் அனைத்தும்",
+        "வெவ்வேறு தனிம அணுக்கள் கொண்ட மூலக்கூறுகளால் ஆனது",
+        "சீரான / சீரற்ற தோற்றமுடைய கலவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தனிமம் (Element): ஒரே வகை அணுக்கள் கொண்ட தூய பொருள்",
+      "chapter": "basic-concepts-of-chemistry-and-chemical-calculations",
+      "chapterTitle": "அலகு 1: வேதியியலின் அடிப்படைக் கருத்துக்கள் மற்றும் வேதிக் கணக்கீடுகள் (Basic Concepts of Chemistry and Chemical Calculations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/term-2",
+      "kind": "vocabulary",
+      "term": "சேர்மம்",
+      "prompt": "“சேர்மம்” என்பதன் பொருள் எது?",
+      "options": [
+        "வெவ்வேறு தனிம அணுக்கள் கொண்ட மூலக்கூறுகளால் ஆனது",
+        "நிறையுள்ள, இடத்தை அடைக்கும் அனைத்தும்",
+        "ஒரே வகை அணுக்கள் கொண்ட தூய பொருள்",
+        "சீரான / சீரற்ற தோற்றமுடைய கலவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சேர்மம் (Compound): வெவ்வேறு தனிம அணுக்கள் கொண்ட மூலக்கூறுகளால் ஆனது",
+      "chapter": "basic-concepts-of-chemistry-and-chemical-calculations",
+      "chapterTitle": "அலகு 1: வேதியியலின் அடிப்படைக் கருத்துக்கள் மற்றும் வேதிக் கணக்கீடுகள் (Basic Concepts of Chemistry and Chemical Calculations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/term-3",
+      "kind": "vocabulary",
+      "term": "ஒருபடித்தான / பலபடித்தான கலவை",
+      "prompt": "“ஒருபடித்தான / பலபடித்தான கலவை” என்பதன் பொருள் எது?",
+      "options": [
+        "சீரான / சீரற்ற தோற்றமுடைய கலவை",
+        "நிறையுள்ள, இடத்தை அடைக்கும் அனைத்தும்",
+        "ஒரே வகை அணுக்கள் கொண்ட தூய பொருள்",
+        "வெவ்வேறு தனிம அணுக்கள் கொண்ட மூலக்கூறுகளால் ஆனது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஒருபடித்தான / பலபடித்தான கலவை (Homogeneous / Heterogeneous mixture): சீரான / சீரற்ற தோற்றமுடைய கலவை",
+      "chapter": "basic-concepts-of-chemistry-and-chemical-calculations",
+      "chapterTitle": "அலகு 1: வேதியியலின் அடிப்படைக் கருத்துக்கள் மற்றும் வேதிக் கணக்கீடுகள் (Basic Concepts of Chemistry and Chemical Calculations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/term-4",
+      "kind": "vocabulary",
+      "term": "ஒருமைப்படுத்தப்பட்ட அணு நிறை",
+      "prompt": "“ஒருமைப்படுத்தப்பட்ட அணு நிறை” என்பதன் பொருள் எது?",
+      "options": [
+        "C-12 அணு நிறையில் 1/12",
+        "நிறையுள்ள, இடத்தை அடைக்கும் அனைத்தும்",
+        "ஒரே வகை அணுக்கள் கொண்ட தூய பொருள்",
+        "வெவ்வேறு தனிம அணுக்கள் கொண்ட மூலக்கூறுகளால் ஆனது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஒருமைப்படுத்தப்பட்ட அணு நிறை (Unified atomic mass (u)): C-12 அணு நிறையில் 1/12",
+      "chapter": "basic-concepts-of-chemistry-and-chemical-calculations",
+      "chapterTitle": "அலகு 1: வேதியியலின் அடிப்படைக் கருத்துக்கள் மற்றும் வேதிக் கணக்கீடுகள் (Basic Concepts of Chemistry and Chemical Calculations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/term-5",
+      "kind": "vocabulary",
+      "term": "ஒப்பு அணு நிறை",
+      "prompt": "“ஒப்பு அணு நிறை” என்பதன் பொருள் எது?",
+      "options": [
+        "சராசரி அணு நிறை / u",
+        "நிறையுள்ள, இடத்தை அடைக்கும் அனைத்தும்",
+        "ஒரே வகை அணுக்கள் கொண்ட தூய பொருள்",
+        "வெவ்வேறு தனிம அணுக்கள் கொண்ட மூலக்கூறுகளால் ஆனது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஒப்பு அணு நிறை (Relative atomic mass): சராசரி அணு நிறை / u",
+      "chapter": "basic-concepts-of-chemistry-and-chemical-calculations",
+      "chapterTitle": "அலகு 1: வேதியியலின் அடிப்படைக் கருத்துக்கள் மற்றும் வேதிக் கணக்கீடுகள் (Basic Concepts of Chemistry and Chemical Calculations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/term-6",
+      "kind": "vocabulary",
+      "term": "ஒப்பு மூலக்கூறு நிறை",
+      "prompt": "“ஒப்பு மூலக்கூறு நிறை” என்பதன் பொருள் எது?",
+      "options": [
+        "மூலக்கூறின் நிறை / u",
+        "நிறையுள்ள, இடத்தை அடைக்கும் அனைத்தும்",
+        "ஒரே வகை அணுக்கள் கொண்ட தூய பொருள்",
+        "வெவ்வேறு தனிம அணுக்கள் கொண்ட மூலக்கூறுகளால் ஆனது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஒப்பு மூலக்கூறு நிறை (Relative molecular mass): மூலக்கூறின் நிறை / u",
+      "chapter": "basic-concepts-of-chemistry-and-chemical-calculations",
+      "chapterTitle": "அலகு 1: வேதியியலின் அடிப்படைக் கருத்துக்கள் மற்றும் வேதிக் கணக்கீடுகள் (Basic Concepts of Chemistry and Chemical Calculations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/term-7",
+      "kind": "vocabulary",
+      "term": "மோல்",
+      "prompt": "“மோல்” என்பதன் பொருள் எது?",
+      "options": [
+        "12 g C-12-ல் உள்ள அணுக்களுக்குச் சமமான துகள்கள் கொண்ட பொருளின் அளவு",
+        "நிறையுள்ள, இடத்தை அடைக்கும் அனைத்தும்",
+        "ஒரே வகை அணுக்கள் கொண்ட தூய பொருள்",
+        "வெவ்வேறு தனிம அணுக்கள் கொண்ட மூலக்கூறுகளால் ஆனது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மோல் (Mole): 12 g C-12-ல் உள்ள அணுக்களுக்குச் சமமான துகள்கள் கொண்ட பொருளின் அளவு",
+      "chapter": "basic-concepts-of-chemistry-and-chemical-calculations",
+      "chapterTitle": "அலகு 1: வேதியியலின் அடிப்படைக் கருத்துக்கள் மற்றும் வேதிக் கணக்கீடுகள் (Basic Concepts of Chemistry and Chemical Calculations)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-chemistry-and-chemical-calculations/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/quantum-mechanical-model-of-atom/term-0",
+      "kind": "vocabulary",
+      "term": "நிலை வட்டப்பாதை",
+      "prompt": "“நிலை வட்டப்பாதை” என்பதன் பொருள் எது?",
+      "options": [
+        "ஆற்றல் இழப்பின்றி எலக்ட்ரான் சுற்றும் போர் பாதை",
+        "mvr",
+        "காந்தப்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்",
+        "மின்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிலை வட்டப்பாதை (Stationary orbit): ஆற்றல் இழப்பின்றி எலக்ட்ரான் சுற்றும் போர் பாதை",
+      "chapter": "quantum-mechanical-model-of-atom",
+      "chapterTitle": "அலகு 2: அணுவின் குவாண்டம் இயக்கவியல் மாதிரி (Quantum Mechanical Model of Atom)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/quantum-mechanical-model-of-atom/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/quantum-mechanical-model-of-atom/term-1",
+      "kind": "vocabulary",
+      "term": "கோண உந்தம்",
+      "prompt": "“கோண உந்தம்” என்பதன் பொருள் எது?",
+      "options": [
+        "mvr",
+        "ஆற்றல் இழப்பின்றி எலக்ட்ரான் சுற்றும் போர் பாதை",
+        "காந்தப்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்",
+        "மின்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கோண உந்தம் (Angular momentum): mvr",
+      "chapter": "quantum-mechanical-model-of-atom",
+      "chapterTitle": "அலகு 2: அணுவின் குவாண்டம் இயக்கவியல் மாதிரி (Quantum Mechanical Model of Atom)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/quantum-mechanical-model-of-atom/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/quantum-mechanical-model-of-atom/term-2",
+      "kind": "vocabulary",
+      "term": "சீமன் விளைவு",
+      "prompt": "“சீமன் விளைவு” என்பதன் பொருள் எது?",
+      "options": [
+        "காந்தப்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்",
+        "ஆற்றல் இழப்பின்றி எலக்ட்ரான் சுற்றும் போர் பாதை",
+        "mvr",
+        "மின்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சீமன் விளைவு (Zeeman effect): காந்தப்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்",
+      "chapter": "quantum-mechanical-model-of-atom",
+      "chapterTitle": "அலகு 2: அணுவின் குவாண்டம் இயக்கவியல் மாதிரி (Quantum Mechanical Model of Atom)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/quantum-mechanical-model-of-atom/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/quantum-mechanical-model-of-atom/term-3",
+      "kind": "vocabulary",
+      "term": "ஸ்டார்க் விளைவு",
+      "prompt": "“ஸ்டார்க் விளைவு” என்பதன் பொருள் எது?",
+      "options": [
+        "மின்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்",
+        "ஆற்றல் இழப்பின்றி எலக்ட்ரான் சுற்றும் போர் பாதை",
+        "mvr",
+        "காந்தப்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஸ்டார்க் விளைவு (Stark effect): மின்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்",
+      "chapter": "quantum-mechanical-model-of-atom",
+      "chapterTitle": "அலகு 2: அணுவின் குவாண்டம் இயக்கவியல் மாதிரி (Quantum Mechanical Model of Atom)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/quantum-mechanical-model-of-atom/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/quantum-mechanical-model-of-atom/term-4",
+      "kind": "vocabulary",
+      "term": "ஈரியல்புத் தன்மை",
+      "prompt": "“ஈரியல்புத் தன்மை” என்பதன் பொருள் எது?",
+      "options": [
+        "துகள், அலை இரு பண்பும் உடைமை",
+        "ஆற்றல் இழப்பின்றி எலக்ட்ரான் சுற்றும் போர் பாதை",
+        "mvr",
+        "காந்தப்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஈரியல்புத் தன்மை (Dual nature): துகள், அலை இரு பண்பும் உடைமை",
+      "chapter": "quantum-mechanical-model-of-atom",
+      "chapterTitle": "அலகு 2: அணுவின் குவாண்டம் இயக்கவியல் மாதிரி (Quantum Mechanical Model of Atom)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/quantum-mechanical-model-of-atom/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/quantum-mechanical-model-of-atom/term-5",
+      "kind": "vocabulary",
+      "term": "டிபிராக்ளி அலைநீளம்",
+      "prompt": "“டிபிராக்ளி அலைநீளம்” என்பதன் பொருள் எது?",
+      "options": [
+        "λ = h/mv",
+        "ஆற்றல் இழப்பின்றி எலக்ட்ரான் சுற்றும் போர் பாதை",
+        "mvr",
+        "காந்தப்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "டிபிராக்ளி அலைநீளம் (de Broglie wavelength): λ = h/mv",
+      "chapter": "quantum-mechanical-model-of-atom",
+      "chapterTitle": "அலகு 2: அணுவின் குவாண்டம் இயக்கவியல் மாதிரி (Quantum Mechanical Model of Atom)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/quantum-mechanical-model-of-atom/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/quantum-mechanical-model-of-atom/term-6",
+      "kind": "vocabulary",
+      "term": "விளிம்பு விளைவு",
+      "prompt": "“விளிம்பு விளைவு” என்பதன் பொருள் எது?",
+      "options": [
+        "அலைப் பண்பை நிரூபிக்கும் நிகழ்வு",
+        "ஆற்றல் இழப்பின்றி எலக்ட்ரான் சுற்றும் போர் பாதை",
+        "mvr",
+        "காந்தப்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "விளிம்பு விளைவு (Diffraction): அலைப் பண்பை நிரூபிக்கும் நிகழ்வு",
+      "chapter": "quantum-mechanical-model-of-atom",
+      "chapterTitle": "அலகு 2: அணுவின் குவாண்டம் இயக்கவியல் மாதிரி (Quantum Mechanical Model of Atom)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/quantum-mechanical-model-of-atom/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/quantum-mechanical-model-of-atom/term-7",
+      "kind": "vocabulary",
+      "term": "நிச்சயமற்றத் தன்மைக் கோட்பாடு",
+      "prompt": "“நிச்சயமற்றத் தன்மைக் கோட்பாடு” என்பதன் பொருள் எது?",
+      "options": [
+        "நிலை, உந்தம் இரண்டையும் ஒருசேரத் துல்லியமாக அறிய இயலாமை",
+        "ஆற்றல் இழப்பின்றி எலக்ட்ரான் சுற்றும் போர் பாதை",
+        "mvr",
+        "காந்தப்புலத்தில் நிறமாலைக் கோடுகள் பிரிதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிச்சயமற்றத் தன்மைக் கோட்பாடு (Uncertainty principle): நிலை, உந்தம் இரண்டையும் ஒருசேரத் துல்லியமாக அறிய இயலாமை",
+      "chapter": "quantum-mechanical-model-of-atom",
+      "chapterTitle": "அலகு 2: அணுவின் குவாண்டம் இயக்கவியல் மாதிரி (Quantum Mechanical Model of Atom)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/quantum-mechanical-model-of-atom/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/periodic-classification-of-elements/term-0",
+      "kind": "vocabulary",
+      "term": "மும்மைத் தொகுதி",
+      "prompt": "“மும்மைத் தொகுதி” என்பதன் பொருள் எது?",
+      "options": [
+        "டாபரீனரின் மூன்று ஒத்த தனிமக் குழு",
+        "நியூலண்ட்: எட்டாவது தனிமம் முதலாவதை ஒத்தது",
+        "பண்புகள் அணு நிறை/அணு எண்ணின் ஆவர்த்தனச் சார்பு",
+        "சீரான இடைவெளியில் பண்புகள் மீண்டும் வருதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மும்மைத் தொகுதி (Triads): டாபரீனரின் மூன்று ஒத்த தனிமக் குழு",
+      "chapter": "periodic-classification-of-elements",
+      "chapterTitle": "அலகு 3: தனிமங்களின் ஆவர்த்தன வகைப்பாடு (Periodic Classification of Elements)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/periodic-classification-of-elements/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/periodic-classification-of-elements/term-1",
+      "kind": "vocabulary",
+      "term": "எண்ம விதி",
+      "prompt": "“எண்ம விதி” என்பதன் பொருள் எது?",
+      "options": [
+        "நியூலண்ட்: எட்டாவது தனிமம் முதலாவதை ஒத்தது",
+        "டாபரீனரின் மூன்று ஒத்த தனிமக் குழு",
+        "பண்புகள் அணு நிறை/அணு எண்ணின் ஆவர்த்தனச் சார்பு",
+        "சீரான இடைவெளியில் பண்புகள் மீண்டும் வருதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எண்ம விதி (Law of octaves): நியூலண்ட்: எட்டாவது தனிமம் முதலாவதை ஒத்தது",
+      "chapter": "periodic-classification-of-elements",
+      "chapterTitle": "அலகு 3: தனிமங்களின் ஆவர்த்தன வகைப்பாடு (Periodic Classification of Elements)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/periodic-classification-of-elements/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/periodic-classification-of-elements/term-2",
+      "kind": "vocabulary",
+      "term": "ஆவர்த்தன விதி",
+      "prompt": "“ஆவர்த்தன விதி” என்பதன் பொருள் எது?",
+      "options": [
+        "பண்புகள் அணு நிறை/அணு எண்ணின் ஆவர்த்தனச் சார்பு",
+        "டாபரீனரின் மூன்று ஒத்த தனிமக் குழு",
+        "நியூலண்ட்: எட்டாவது தனிமம் முதலாவதை ஒத்தது",
+        "சீரான இடைவெளியில் பண்புகள் மீண்டும் வருதல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஆவர்த்தன விதி (Periodic law): பண்புகள் அணு நிறை/அணு எண்ணின் ஆவர்த்தனச் சார்பு",
+      "chapter": "periodic-classification-of-elements",
+      "chapterTitle": "அலகு 3: தனிமங்களின் ஆவர்த்தன வகைப்பாடு (Periodic Classification of Elements)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/periodic-classification-of-elements/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/periodic-classification-of-elements/term-3",
+      "kind": "vocabulary",
+      "term": "ஆவர்த்தனத் தன்மை",
+      "prompt": "“ஆவர்த்தனத் தன்மை” என்பதன் பொருள் எது?",
+      "options": [
+        "சீரான இடைவெளியில் பண்புகள் மீண்டும் வருதல்",
+        "டாபரீனரின் மூன்று ஒத்த தனிமக் குழு",
+        "நியூலண்ட்: எட்டாவது தனிமம் முதலாவதை ஒத்தது",
+        "பண்புகள் அணு நிறை/அணு எண்ணின் ஆவர்த்தனச் சார்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஆவர்த்தனத் தன்மை (Periodicity): சீரான இடைவெளியில் பண்புகள் மீண்டும் வருதல்",
+      "chapter": "periodic-classification-of-elements",
+      "chapterTitle": "அலகு 3: தனிமங்களின் ஆவர்த்தன வகைப்பாடு (Periodic Classification of Elements)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/periodic-classification-of-elements/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/periodic-classification-of-elements/term-4",
+      "kind": "vocabulary",
+      "term": "தொகுதி",
+      "prompt": "“தொகுதி” என்பதன் பொருள் எது?",
+      "options": [
+        "செங்குத்து நிரல்",
+        "டாபரீனரின் மூன்று ஒத்த தனிமக் குழு",
+        "நியூலண்ட்: எட்டாவது தனிமம் முதலாவதை ஒத்தது",
+        "பண்புகள் அணு நிறை/அணு எண்ணின் ஆவர்த்தனச் சார்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தொகுதி (Group): செங்குத்து நிரல்",
+      "chapter": "periodic-classification-of-elements",
+      "chapterTitle": "அலகு 3: தனிமங்களின் ஆவர்த்தன வகைப்பாடு (Periodic Classification of Elements)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/periodic-classification-of-elements/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/periodic-classification-of-elements/term-5",
+      "kind": "vocabulary",
+      "term": "வரிசை",
+      "prompt": "“வரிசை” என்பதன் பொருள் எது?",
+      "options": [
+        "கிடைமட்ட நிரை",
+        "டாபரீனரின் மூன்று ஒத்த தனிமக் குழு",
+        "நியூலண்ட்: எட்டாவது தனிமம் முதலாவதை ஒத்தது",
+        "பண்புகள் அணு நிறை/அணு எண்ணின் ஆவர்த்தனச் சார்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வரிசை (Period): கிடைமட்ட நிரை",
+      "chapter": "periodic-classification-of-elements",
+      "chapterTitle": "அலகு 3: தனிமங்களின் ஆவர்த்தன வகைப்பாடு (Periodic Classification of Elements)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/periodic-classification-of-elements/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/periodic-classification-of-elements/term-6",
+      "kind": "vocabulary",
+      "term": "கார உலோகங்கள்",
+      "prompt": "“கார உலோகங்கள்” என்பதன் பொருள் எது?",
+      "options": [
+        "தொகுதி 1",
+        "டாபரீனரின் மூன்று ஒத்த தனிமக் குழு",
+        "நியூலண்ட்: எட்டாவது தனிமம் முதலாவதை ஒத்தது",
+        "பண்புகள் அணு நிறை/அணு எண்ணின் ஆவர்த்தனச் சார்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கார உலோகங்கள் (Alkali metals): தொகுதி 1",
+      "chapter": "periodic-classification-of-elements",
+      "chapterTitle": "அலகு 3: தனிமங்களின் ஆவர்த்தன வகைப்பாடு (Periodic Classification of Elements)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/periodic-classification-of-elements/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/periodic-classification-of-elements/term-7",
+      "kind": "vocabulary",
+      "term": "காரமண் உலோகங்கள்",
+      "prompt": "“காரமண் உலோகங்கள்” என்பதன் பொருள் எது?",
+      "options": [
+        "தொகுதி 2",
+        "டாபரீனரின் மூன்று ஒத்த தனிமக் குழு",
+        "நியூலண்ட்: எட்டாவது தனிமம் முதலாவதை ஒத்தது",
+        "பண்புகள் அணு நிறை/அணு எண்ணின் ஆவர்த்தனச் சார்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "காரமண் உலோகங்கள் (Alkaline earth metals): தொகுதி 2",
+      "chapter": "periodic-classification-of-elements",
+      "chapterTitle": "அலகு 3: தனிமங்களின் ஆவர்த்தன வகைப்பாடு (Periodic Classification of Elements)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/periodic-classification-of-elements/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/hydrogen/term-0",
+      "kind": "vocabulary",
+      "term": "ஐசோடோப்புகள்",
+      "prompt": "“ஐசோடோப்புகள்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரே அணு எண், வேறுபட்ட நிறை எண் கொண்ட அணுக்கள்",
+        "ஹைட்ரஜனின் மூன்று ஐசோடோப்புகள்",
+        "அணுக்கரு சுழற்சி ஒரே / எதிர்த் திசை மாற்றியங்கள்",
+        "CO + H2 கலவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஐசோடோப்புகள் (Isotopes): ஒரே அணு எண், வேறுபட்ட நிறை எண் கொண்ட அணுக்கள்",
+      "chapter": "hydrogen",
+      "chapterTitle": "அலகு 4: ஹைட்ரஜன் (Hydrogen)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/hydrogen/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/hydrogen/term-1",
+      "kind": "vocabulary",
+      "term": "புரோட்டியம் / டியூட்டிரியம் / டிரிட்டியம்",
+      "prompt": "“புரோட்டியம் / டியூட்டிரியம் / டிரிட்டியம்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஹைட்ரஜனின் மூன்று ஐசோடோப்புகள்",
+        "ஒரே அணு எண், வேறுபட்ட நிறை எண் கொண்ட அணுக்கள்",
+        "அணுக்கரு சுழற்சி ஒரே / எதிர்த் திசை மாற்றியங்கள்",
+        "CO + H2 கலவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "புரோட்டியம் / டியூட்டிரியம் / டிரிட்டியம் (Protium / Deuterium / Tritium): ஹைட்ரஜனின் மூன்று ஐசோடோப்புகள்",
+      "chapter": "hydrogen",
+      "chapterTitle": "அலகு 4: ஹைட்ரஜன் (Hydrogen)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/hydrogen/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/hydrogen/term-2",
+      "kind": "vocabulary",
+      "term": "ஆர்த்தோ / பாரா ஹைட்ரஜன்",
+      "prompt": "“ஆர்த்தோ / பாரா ஹைட்ரஜன்” என்பதன் பொருள் எது?",
+      "options": [
+        "அணுக்கரு சுழற்சி ஒரே / எதிர்த் திசை மாற்றியங்கள்",
+        "ஒரே அணு எண், வேறுபட்ட நிறை எண் கொண்ட அணுக்கள்",
+        "ஹைட்ரஜனின் மூன்று ஐசோடோப்புகள்",
+        "CO + H2 கலவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஆர்த்தோ / பாரா ஹைட்ரஜன் (Ortho / Para hydrogen): அணுக்கரு சுழற்சி ஒரே / எதிர்த் திசை மாற்றியங்கள்",
+      "chapter": "hydrogen",
+      "chapterTitle": "அலகு 4: ஹைட்ரஜன் (Hydrogen)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/hydrogen/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/hydrogen/term-3",
+      "kind": "vocabulary",
+      "term": "நீர் வாயு / தொகுப்பு வாயு",
+      "prompt": "“நீர் வாயு / தொகுப்பு வாயு” என்பதன் பொருள் எது?",
+      "options": [
+        "CO + H2 கலவை",
+        "ஒரே அணு எண், வேறுபட்ட நிறை எண் கொண்ட அணுக்கள்",
+        "ஹைட்ரஜனின் மூன்று ஐசோடோப்புகள்",
+        "அணுக்கரு சுழற்சி ஒரே / எதிர்த் திசை மாற்றியங்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நீர் வாயு / தொகுப்பு வாயு (Water gas / Syngas): CO + H2 கலவை",
+      "chapter": "hydrogen",
+      "chapterTitle": "அலகு 4: ஹைட்ரஜன் (Hydrogen)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/hydrogen/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/hydrogen/term-4",
+      "kind": "vocabulary",
+      "term": "நீர்வாயு மாற்ற வினை",
+      "prompt": "“நீர்வாயு மாற்ற வினை” என்பதன் பொருள் எது?",
+      "options": [
+        "CO + H2O → CO2 + H2",
+        "ஒரே அணு எண், வேறுபட்ட நிறை எண் கொண்ட அணுக்கள்",
+        "ஹைட்ரஜனின் மூன்று ஐசோடோப்புகள்",
+        "அணுக்கரு சுழற்சி ஒரே / எதிர்த் திசை மாற்றியங்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நீர்வாயு மாற்ற வினை (Water gas shift reaction): CO + H2O → CO2 + H2",
+      "chapter": "hydrogen",
+      "chapterTitle": "அலகு 4: ஹைட்ரஜன் (Hydrogen)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/hydrogen/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/hydrogen/term-5",
+      "kind": "vocabulary",
+      "term": "மின்னாற்பகுத்தல்",
+      "prompt": "“மின்னாற்பகுத்தல்” என்பதன் பொருள் எது?",
+      "options": [
+        "மின்னோட்டத்தால் சிதைத்தல்",
+        "ஒரே அணு எண், வேறுபட்ட நிறை எண் கொண்ட அணுக்கள்",
+        "ஹைட்ரஜனின் மூன்று ஐசோடோப்புகள்",
+        "அணுக்கரு சுழற்சி ஒரே / எதிர்த் திசை மாற்றியங்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மின்னாற்பகுத்தல் (Electrolysis): மின்னோட்டத்தால் சிதைத்தல்",
+      "chapter": "hydrogen",
+      "chapterTitle": "அலகு 4: ஹைட்ரஜன் (Hydrogen)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/hydrogen/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/hydrogen/term-6",
+      "kind": "vocabulary",
+      "term": "கடின நீர் / மென்னீர்",
+      "prompt": "“கடின நீர் / மென்னீர்” என்பதன் பொருள் எது?",
+      "options": [
+        "Ca, Mg உப்புகள் உள்ள / இல்லாத நீர்",
+        "ஒரே அணு எண், வேறுபட்ட நிறை எண் கொண்ட அணுக்கள்",
+        "ஹைட்ரஜனின் மூன்று ஐசோடோப்புகள்",
+        "அணுக்கரு சுழற்சி ஒரே / எதிர்த் திசை மாற்றியங்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கடின நீர் / மென்னீர் (Hard water / Soft water): Ca, Mg உப்புகள் உள்ள / இல்லாத நீர்",
+      "chapter": "hydrogen",
+      "chapterTitle": "அலகு 4: ஹைட்ரஜன் (Hydrogen)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/hydrogen/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/hydrogen/term-7",
+      "kind": "vocabulary",
+      "term": "தற்காலிக / நிரந்தரக் கடினத்தன்மை",
+      "prompt": "“தற்காலிக / நிரந்தரக் கடினத்தன்மை” என்பதன் பொருள் எது?",
+      "options": [
+        "பைகார்பனேட் / குளோரைடு, சல்பேட் காரணமான கடினத்தன்மை",
+        "ஒரே அணு எண், வேறுபட்ட நிறை எண் கொண்ட அணுக்கள்",
+        "ஹைட்ரஜனின் மூன்று ஐசோடோப்புகள்",
+        "அணுக்கரு சுழற்சி ஒரே / எதிர்த் திசை மாற்றியங்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தற்காலிக / நிரந்தரக் கடினத்தன்மை (Temporary / Permanent hardness): பைகார்பனேட் / குளோரைடு, சல்பேட் காரணமான கடினத்தன்மை",
+      "chapter": "hydrogen",
+      "chapterTitle": "அலகு 4: ஹைட்ரஜன் (Hydrogen)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/hydrogen/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/alkali-and-alkaline-earth-metals/term-0",
+      "kind": "vocabulary",
+      "term": "கார உலோகங்கள்",
+      "prompt": "“கார உலோகங்கள்” என்பதன் பொருள் எது?",
+      "options": [
+        "தொகுதி 1 தனிமங்கள் (Li–Fr)",
+        "தொகுதி 2 தனிமங்கள் (Be–Ra)",
+        "வாயு அயனி நீரேற்றம் அடையும்போது வெளிப்படும் ஆற்றல்",
+        "அயனிப் படிகத்தை வாயு அயனிகளாகப் பிரிக்கத் தேவையான ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கார உலோகங்கள் (Alkali metals): தொகுதி 1 தனிமங்கள் (Li–Fr)",
+      "chapter": "alkali-and-alkaline-earth-metals",
+      "chapterTitle": "அலகு 5: கார மற்றும் காரமண் உலோகங்கள் (Alkali and Alkaline Earth Metals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/alkali-and-alkaline-earth-metals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/alkali-and-alkaline-earth-metals/term-1",
+      "kind": "vocabulary",
+      "term": "காரமண் உலோகங்கள்",
+      "prompt": "“காரமண் உலோகங்கள்” என்பதன் பொருள் எது?",
+      "options": [
+        "தொகுதி 2 தனிமங்கள் (Be–Ra)",
+        "தொகுதி 1 தனிமங்கள் (Li–Fr)",
+        "வாயு அயனி நீரேற்றம் அடையும்போது வெளிப்படும் ஆற்றல்",
+        "அயனிப் படிகத்தை வாயு அயனிகளாகப் பிரிக்கத் தேவையான ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "காரமண் உலோகங்கள் (Alkaline earth metals): தொகுதி 2 தனிமங்கள் (Be–Ra)",
+      "chapter": "alkali-and-alkaline-earth-metals",
+      "chapterTitle": "அலகு 5: கார மற்றும் காரமண் உலோகங்கள் (Alkali and Alkaline Earth Metals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/alkali-and-alkaline-earth-metals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/alkali-and-alkaline-earth-metals/term-2",
+      "kind": "vocabulary",
+      "term": "நீரேற்று என்தால்பி",
+      "prompt": "“நீரேற்று என்தால்பி” என்பதன் பொருள் எது?",
+      "options": [
+        "வாயு அயனி நீரேற்றம் அடையும்போது வெளிப்படும் ஆற்றல்",
+        "தொகுதி 1 தனிமங்கள் (Li–Fr)",
+        "தொகுதி 2 தனிமங்கள் (Be–Ra)",
+        "அயனிப் படிகத்தை வாயு அயனிகளாகப் பிரிக்கத் தேவையான ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நீரேற்று என்தால்பி (Hydration enthalpy): வாயு அயனி நீரேற்றம் அடையும்போது வெளிப்படும் ஆற்றல்",
+      "chapter": "alkali-and-alkaline-earth-metals",
+      "chapterTitle": "அலகு 5: கார மற்றும் காரமண் உலோகங்கள் (Alkali and Alkaline Earth Metals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/alkali-and-alkaline-earth-metals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/alkali-and-alkaline-earth-metals/term-3",
+      "kind": "vocabulary",
+      "term": "படிகக்கூடு என்தால்பி",
+      "prompt": "“படிகக்கூடு என்தால்பி” என்பதன் பொருள் எது?",
+      "options": [
+        "அயனிப் படிகத்தை வாயு அயனிகளாகப் பிரிக்கத் தேவையான ஆற்றல்",
+        "தொகுதி 1 தனிமங்கள் (Li–Fr)",
+        "தொகுதி 2 தனிமங்கள் (Be–Ra)",
+        "வாயு அயனி நீரேற்றம் அடையும்போது வெளிப்படும் ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "படிகக்கூடு என்தால்பி (Lattice enthalpy): அயனிப் படிகத்தை வாயு அயனிகளாகப் பிரிக்கத் தேவையான ஆற்றல்",
+      "chapter": "alkali-and-alkaline-earth-metals",
+      "chapterTitle": "அலகு 5: கார மற்றும் காரமண் உலோகங்கள் (Alkali and Alkaline Earth Metals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/alkali-and-alkaline-earth-metals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/alkali-and-alkaline-earth-metals/term-4",
+      "kind": "vocabulary",
+      "term": "முனைவாக்கும் திறன்",
+      "prompt": "“முனைவாக்கும் திறன்” என்பதன் பொருள் எது?",
+      "options": [
+        "நேரயனி எதிரயனியின் எலக்ட்ரான் முகிலைச் சிதைக்கும் திறன்",
+        "தொகுதி 1 தனிமங்கள் (Li–Fr)",
+        "தொகுதி 2 தனிமங்கள் (Be–Ra)",
+        "வாயு அயனி நீரேற்றம் அடையும்போது வெளிப்படும் ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "முனைவாக்கும் திறன் (Polarising power): நேரயனி எதிரயனியின் எலக்ட்ரான் முகிலைச் சிதைக்கும் திறன்",
+      "chapter": "alkali-and-alkaline-earth-metals",
+      "chapterTitle": "அலகு 5: கார மற்றும் காரமண் உலோகங்கள் (Alkali and Alkaline Earth Metals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/alkali-and-alkaline-earth-metals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/alkali-and-alkaline-earth-metals/term-5",
+      "kind": "vocabulary",
+      "term": "சுடர் நிறம்",
+      "prompt": "“சுடர் நிறம்” என்பதன் பொருள் எது?",
+      "options": [
+        "உப்பு சுடரில் காட்டும் சிறப்பு நிறம்",
+        "தொகுதி 1 தனிமங்கள் (Li–Fr)",
+        "தொகுதி 2 தனிமங்கள் (Be–Ra)",
+        "வாயு அயனி நீரேற்றம் அடையும்போது வெளிப்படும் ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சுடர் நிறம் (Flame colour): உப்பு சுடரில் காட்டும் சிறப்பு நிறம்",
+      "chapter": "alkali-and-alkaline-earth-metals",
+      "chapterTitle": "அலகு 5: கார மற்றும் காரமண் உலோகங்கள் (Alkali and Alkaline Earth Metals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/alkali-and-alkaline-earth-metals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/alkali-and-alkaline-earth-metals/term-6",
+      "kind": "vocabulary",
+      "term": "மூலைவிட்டத் தொடர்பு",
+      "prompt": "“மூலைவிட்டத் தொடர்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "Li–Mg, Be–Al ஒற்றுமை",
+        "தொகுதி 1 தனிமங்கள் (Li–Fr)",
+        "தொகுதி 2 தனிமங்கள் (Be–Ra)",
+        "வாயு அயனி நீரேற்றம் அடையும்போது வெளிப்படும் ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மூலைவிட்டத் தொடர்பு (Diagonal relationship): Li–Mg, Be–Al ஒற்றுமை",
+      "chapter": "alkali-and-alkaline-earth-metals",
+      "chapterTitle": "அலகு 5: கார மற்றும் காரமண் உலோகங்கள் (Alkali and Alkaline Earth Metals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/alkali-and-alkaline-earth-metals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/alkali-and-alkaline-earth-metals/term-7",
+      "kind": "vocabulary",
+      "term": "மோனாக்சைடு / பெராக்சைடு / சூப்பர் ஆக்சைடு",
+      "prompt": "“மோனாக்சைடு / பெராக்சைடு / சூப்பர் ஆக்சைடு” என்பதன் பொருள் எது?",
+      "options": [
+        "O2- / O2^2- / O2^- கொண்ட ஆக்சைடுகள்",
+        "தொகுதி 1 தனிமங்கள் (Li–Fr)",
+        "தொகுதி 2 தனிமங்கள் (Be–Ra)",
+        "வாயு அயனி நீரேற்றம் அடையும்போது வெளிப்படும் ஆற்றல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மோனாக்சைடு / பெராக்சைடு / சூப்பர் ஆக்சைடு (Monoxide / Peroxide / Superoxide): O2- / O2^2- / O2^- கொண்ட ஆக்சைடுகள்",
+      "chapter": "alkali-and-alkaline-earth-metals",
+      "chapterTitle": "அலகு 5: கார மற்றும் காரமண் உலோகங்கள் (Alkali and Alkaline Earth Metals)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/alkali-and-alkaline-earth-metals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/gaseous-state/term-0",
+      "kind": "vocabulary",
+      "term": "வாயு நிலைமை",
+      "prompt": "“வாயு நிலைமை” என்பதன் பொருள் எது?",
+      "options": [
+        "பருப்பொருளின் எளிய நிலை",
+        "அறை நிலையில் திட/திரவமாக உள்ள பொருளின் வாயு வடிவம்",
+        "ஓரலகு பரப்பில் செயல்படும் விசை",
+        "பொருள் அடைத்துக்கொள்ளும் இடம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வாயு நிலைமை (Gaseous state): பருப்பொருளின் எளிய நிலை",
+      "chapter": "gaseous-state",
+      "chapterTitle": "அலகு 6: வாயு நிலைமை (Gaseous State)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/gaseous-state/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/gaseous-state/term-1",
+      "kind": "vocabulary",
+      "term": "ஆவி",
+      "prompt": "“ஆவி” என்பதன் பொருள் எது?",
+      "options": [
+        "அறை நிலையில் திட/திரவமாக உள்ள பொருளின் வாயு வடிவம்",
+        "பருப்பொருளின் எளிய நிலை",
+        "ஓரலகு பரப்பில் செயல்படும் விசை",
+        "பொருள் அடைத்துக்கொள்ளும் இடம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஆவி (Vapour): அறை நிலையில் திட/திரவமாக உள்ள பொருளின் வாயு வடிவம்",
+      "chapter": "gaseous-state",
+      "chapterTitle": "அலகு 6: வாயு நிலைமை (Gaseous State)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/gaseous-state/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/gaseous-state/term-2",
+      "kind": "vocabulary",
+      "term": "அழுத்தம்",
+      "prompt": "“அழுத்தம்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஓரலகு பரப்பில் செயல்படும் விசை",
+        "பருப்பொருளின் எளிய நிலை",
+        "அறை நிலையில் திட/திரவமாக உள்ள பொருளின் வாயு வடிவம்",
+        "பொருள் அடைத்துக்கொள்ளும் இடம்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அழுத்தம் (Pressure): ஓரலகு பரப்பில் செயல்படும் விசை",
+      "chapter": "gaseous-state",
+      "chapterTitle": "அலகு 6: வாயு நிலைமை (Gaseous State)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/gaseous-state/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/gaseous-state/term-3",
+      "kind": "vocabulary",
+      "term": "கனஅளவு",
+      "prompt": "“கனஅளவு” என்பதன் பொருள் எது?",
+      "options": [
+        "பொருள் அடைத்துக்கொள்ளும் இடம்",
+        "பருப்பொருளின் எளிய நிலை",
+        "அறை நிலையில் திட/திரவமாக உள்ள பொருளின் வாயு வடிவம்",
+        "ஓரலகு பரப்பில் செயல்படும் விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கனஅளவு (Volume): பொருள் அடைத்துக்கொள்ளும் இடம்",
+      "chapter": "gaseous-state",
+      "chapterTitle": "அலகு 6: வாயு நிலைமை (Gaseous State)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/gaseous-state/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/gaseous-state/term-4",
+      "kind": "vocabulary",
+      "term": "நல்லியல்பு வாயு",
+      "prompt": "“நல்லியல்பு வாயு” என்பதன் பொருள் எது?",
+      "options": [
+        "எல்லா நிலைகளிலும் PV = nRT க்கு உட்படும் வாயு",
+        "பருப்பொருளின் எளிய நிலை",
+        "அறை நிலையில் திட/திரவமாக உள்ள பொருளின் வாயு வடிவம்",
+        "ஓரலகு பரப்பில் செயல்படும் விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நல்லியல்பு வாயு (Ideal gas): எல்லா நிலைகளிலும் PV = nRT க்கு உட்படும் வாயு",
+      "chapter": "gaseous-state",
+      "chapterTitle": "அலகு 6: வாயு நிலைமை (Gaseous State)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/gaseous-state/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/gaseous-state/term-5",
+      "kind": "vocabulary",
+      "term": "இயல்பு வாயு",
+      "prompt": "“இயல்பு வாயு” என்பதன் பொருள் எது?",
+      "options": [
+        "நல்லியல்பிலிருந்து விலகும் நடைமுறை வாயு",
+        "பருப்பொருளின் எளிய நிலை",
+        "அறை நிலையில் திட/திரவமாக உள்ள பொருளின் வாயு வடிவம்",
+        "ஓரலகு பரப்பில் செயல்படும் விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இயல்பு வாயு (Real gas): நல்லியல்பிலிருந்து விலகும் நடைமுறை வாயு",
+      "chapter": "gaseous-state",
+      "chapterTitle": "அலகு 6: வாயு நிலைமை (Gaseous State)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/gaseous-state/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/gaseous-state/term-6",
+      "kind": "vocabulary",
+      "term": "வாயு மாறிலி",
+      "prompt": "“வாயு மாறிலி” என்பதன் பொருள் எது?",
+      "options": [
+        "PV = nRT ல் உள்ள விகித மாறிலி",
+        "பருப்பொருளின் எளிய நிலை",
+        "அறை நிலையில் திட/திரவமாக உள்ள பொருளின் வாயு வடிவம்",
+        "ஓரலகு பரப்பில் செயல்படும் விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வாயு மாறிலி (Gas constant (R)): PV = nRT ல் உள்ள விகித மாறிலி",
+      "chapter": "gaseous-state",
+      "chapterTitle": "அலகு 6: வாயு நிலைமை (Gaseous State)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/gaseous-state/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/gaseous-state/term-7",
+      "kind": "vocabulary",
+      "term": "ஐசோபார்",
+      "prompt": "“ஐசோபார்” என்பதன் பொருள் எது?",
+      "options": [
+        "மாறாத அழுத்தத்தில் V–T கோடு",
+        "பருப்பொருளின் எளிய நிலை",
+        "அறை நிலையில் திட/திரவமாக உள்ள பொருளின் வாயு வடிவம்",
+        "ஓரலகு பரப்பில் செயல்படும் விசை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஐசோபார் (Isobar): மாறாத அழுத்தத்தில் V–T கோடு",
+      "chapter": "gaseous-state",
+      "chapterTitle": "அலகு 6: வாயு நிலைமை (Gaseous State)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/gaseous-state/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/thermodynamics/term-0",
+      "kind": "vocabulary",
+      "term": "அமைப்பு",
+      "prompt": "“அமைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "ஆய்விற்கு எடுத்துக்கொள்ளப்படும் அண்டத்தின் பகுதி",
+        "அமைப்பு தவிர்த்த அனைத்தும்",
+        "அமைப்பையும் சூழலையும் பிரிப்பது",
+        "பொருண்மை, ஆற்றல் இரண்டும் பரிமாறாது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அமைப்பு (System): ஆய்விற்கு எடுத்துக்கொள்ளப்படும் அண்டத்தின் பகுதி",
+      "chapter": "thermodynamics",
+      "chapterTitle": "அலகு 7: வெப்ப இயக்கவியல் (Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/thermodynamics/term-1",
+      "kind": "vocabulary",
+      "term": "சூழல்",
+      "prompt": "“சூழல்” என்பதன் பொருள் எது?",
+      "options": [
+        "அமைப்பு தவிர்த்த அனைத்தும்",
+        "ஆய்விற்கு எடுத்துக்கொள்ளப்படும் அண்டத்தின் பகுதி",
+        "அமைப்பையும் சூழலையும் பிரிப்பது",
+        "பொருண்மை, ஆற்றல் இரண்டும் பரிமாறாது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சூழல் (Surroundings): அமைப்பு தவிர்த்த அனைத்தும்",
+      "chapter": "thermodynamics",
+      "chapterTitle": "அலகு 7: வெப்ப இயக்கவியல் (Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/thermodynamics/term-2",
+      "kind": "vocabulary",
+      "term": "எல்லை",
+      "prompt": "“எல்லை” என்பதன் பொருள் எது?",
+      "options": [
+        "அமைப்பையும் சூழலையும் பிரிப்பது",
+        "ஆய்விற்கு எடுத்துக்கொள்ளப்படும் அண்டத்தின் பகுதி",
+        "அமைப்பு தவிர்த்த அனைத்தும்",
+        "பொருண்மை, ஆற்றல் இரண்டும் பரிமாறாது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எல்லை (Boundary): அமைப்பையும் சூழலையும் பிரிப்பது",
+      "chapter": "thermodynamics",
+      "chapterTitle": "அலகு 7: வெப்ப இயக்கவியல் (Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/thermodynamics/term-3",
+      "kind": "vocabulary",
+      "term": "தனித்த அமைப்பு",
+      "prompt": "“தனித்த அமைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "பொருண்மை, ஆற்றல் இரண்டும் பரிமாறாது",
+        "ஆய்விற்கு எடுத்துக்கொள்ளப்படும் அண்டத்தின் பகுதி",
+        "அமைப்பு தவிர்த்த அனைத்தும்",
+        "அமைப்பையும் சூழலையும் பிரிப்பது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தனித்த அமைப்பு (Isolated system): பொருண்மை, ஆற்றல் இரண்டும் பரிமாறாது",
+      "chapter": "thermodynamics",
+      "chapterTitle": "அலகு 7: வெப்ப இயக்கவியல் (Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/thermodynamics/term-4",
+      "kind": "vocabulary",
+      "term": "மூடிய அமைப்பு",
+      "prompt": "“மூடிய அமைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "ஆற்றல் மட்டும் பரிமாறும்",
+        "ஆய்விற்கு எடுத்துக்கொள்ளப்படும் அண்டத்தின் பகுதி",
+        "அமைப்பு தவிர்த்த அனைத்தும்",
+        "அமைப்பையும் சூழலையும் பிரிப்பது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மூடிய அமைப்பு (Closed system): ஆற்றல் மட்டும் பரிமாறும்",
+      "chapter": "thermodynamics",
+      "chapterTitle": "அலகு 7: வெப்ப இயக்கவியல் (Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/thermodynamics/term-5",
+      "kind": "vocabulary",
+      "term": "திறந்த அமைப்பு",
+      "prompt": "“திறந்த அமைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "பொருண்மை, ஆற்றல் இரண்டும் பரிமாறும்",
+        "ஆய்விற்கு எடுத்துக்கொள்ளப்படும் அண்டத்தின் பகுதி",
+        "அமைப்பு தவிர்த்த அனைத்தும்",
+        "அமைப்பையும் சூழலையும் பிரிப்பது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "திறந்த அமைப்பு (Open system): பொருண்மை, ஆற்றல் இரண்டும் பரிமாறும்",
+      "chapter": "thermodynamics",
+      "chapterTitle": "அலகு 7: வெப்ப இயக்கவியல் (Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/thermodynamics/term-6",
+      "kind": "vocabulary",
+      "term": "பொருண்மை சார் பண்பு",
+      "prompt": "“பொருண்மை சார் பண்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "பொருளின் அளவைப் பொறுத்த பண்பு",
+        "ஆய்விற்கு எடுத்துக்கொள்ளப்படும் அண்டத்தின் பகுதி",
+        "அமைப்பு தவிர்த்த அனைத்தும்",
+        "அமைப்பையும் சூழலையும் பிரிப்பது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பொருண்மை சார் பண்பு (Extensive property): பொருளின் அளவைப் பொறுத்த பண்பு",
+      "chapter": "thermodynamics",
+      "chapterTitle": "அலகு 7: வெப்ப இயக்கவியல் (Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/thermodynamics/term-7",
+      "kind": "vocabulary",
+      "term": "பொருண்மை சாராப் பண்பு",
+      "prompt": "“பொருண்மை சாராப் பண்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "பொருளின் அளவைப் பொறுத்தமையாத பண்பு",
+        "ஆய்விற்கு எடுத்துக்கொள்ளப்படும் அண்டத்தின் பகுதி",
+        "அமைப்பு தவிர்த்த அனைத்தும்",
+        "அமைப்பையும் சூழலையும் பிரிப்பது"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பொருண்மை சாராப் பண்பு (Intensive property): பொருளின் அளவைப் பொறுத்தமையாத பண்பு",
+      "chapter": "thermodynamics",
+      "chapterTitle": "அலகு 7: வெப்ப இயக்கவியல் (Thermodynamics)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/thermodynamics/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/term-0",
+      "kind": "vocabulary",
+      "term": "மீள் வினை",
+      "prompt": "“மீள் வினை” என்பதன் பொருள் எது?",
+      "options": [
+        "இரு திசைகளிலும் நிகழும் வினை",
+        "ஒரே திசையில் மட்டும் நிகழும் வினை",
+        "ஒரு பொருளின் நிலைமைகளுக்கிடையேயான சமநிலை",
+        "முன்னோக்கு, பின்னோக்கு வினைவேகங்கள் சமமான நிலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மீள் வினை (Reversible reaction): இரு திசைகளிலும் நிகழும் வினை",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/term-1",
+      "kind": "vocabulary",
+      "term": "மீளா வினை",
+      "prompt": "“மீளா வினை” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரே திசையில் மட்டும் நிகழும் வினை",
+        "இரு திசைகளிலும் நிகழும் வினை",
+        "ஒரு பொருளின் நிலைமைகளுக்கிடையேயான சமநிலை",
+        "முன்னோக்கு, பின்னோக்கு வினைவேகங்கள் சமமான நிலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மீளா வினை (Irreversible reaction): ஒரே திசையில் மட்டும் நிகழும் வினை",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/term-2",
+      "kind": "vocabulary",
+      "term": "இயற் சமநிலை",
+      "prompt": "“இயற் சமநிலை” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரு பொருளின் நிலைமைகளுக்கிடையேயான சமநிலை",
+        "இரு திசைகளிலும் நிகழும் வினை",
+        "ஒரே திசையில் மட்டும் நிகழும் வினை",
+        "முன்னோக்கு, பின்னோக்கு வினைவேகங்கள் சமமான நிலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இயற் சமநிலை (Physical equilibrium): ஒரு பொருளின் நிலைமைகளுக்கிடையேயான சமநிலை",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/term-3",
+      "kind": "vocabulary",
+      "term": "வேதிச்சமநிலை",
+      "prompt": "“வேதிச்சமநிலை” என்பதன் பொருள் எது?",
+      "options": [
+        "முன்னோக்கு, பின்னோக்கு வினைவேகங்கள் சமமான நிலை",
+        "இரு திசைகளிலும் நிகழும் வினை",
+        "ஒரே திசையில் மட்டும் நிகழும் வினை",
+        "ஒரு பொருளின் நிலைமைகளுக்கிடையேயான சமநிலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வேதிச்சமநிலை (Chemical equilibrium): முன்னோக்கு, பின்னோக்கு வினைவேகங்கள் சமமான நிலை",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/term-4",
+      "kind": "vocabulary",
+      "term": "இயங்கு சமநிலை",
+      "prompt": "“இயங்கு சமநிலை” என்பதன் பொருள் எது?",
+      "options": [
+        "வினைகள் தொடர்ந்தும் நிகர மாற்றம் இல்லாத நிலை",
+        "இரு திசைகளிலும் நிகழும் வினை",
+        "ஒரே திசையில் மட்டும் நிகழும் வினை",
+        "ஒரு பொருளின் நிலைமைகளுக்கிடையேயான சமநிலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இயங்கு சமநிலை (Dynamic equilibrium): வினைகள் தொடர்ந்தும் நிகர மாற்றம் இல்லாத நிலை",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/term-5",
+      "kind": "vocabulary",
+      "term": "ஒருபடித்தான சமநிலை",
+      "prompt": "“ஒருபடித்தான சமநிலை” என்பதன் பொருள் எது?",
+      "options": [
+        "அனைத்துப் பொருட்களும் ஒரே நிலைமையில் உள்ள சமநிலை",
+        "இரு திசைகளிலும் நிகழும் வினை",
+        "ஒரே திசையில் மட்டும் நிகழும் வினை",
+        "ஒரு பொருளின் நிலைமைகளுக்கிடையேயான சமநிலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஒருபடித்தான சமநிலை (Homogeneous equilibrium): அனைத்துப் பொருட்களும் ஒரே நிலைமையில் உள்ள சமநிலை",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/term-6",
+      "kind": "vocabulary",
+      "term": "பலபடித்தான சமநிலை",
+      "prompt": "“பலபடித்தான சமநிலை” என்பதன் பொருள் எது?",
+      "options": [
+        "பொருட்கள் வெவ்வேறு நிலைமைகளில் உள்ள சமநிலை",
+        "இரு திசைகளிலும் நிகழும் வினை",
+        "ஒரே திசையில் மட்டும் நிகழும் வினை",
+        "ஒரு பொருளின் நிலைமைகளுக்கிடையேயான சமநிலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பலபடித்தான சமநிலை (Heterogeneous equilibrium): பொருட்கள் வெவ்வேறு நிலைமைகளில் உள்ள சமநிலை",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/term-7",
+      "kind": "vocabulary",
+      "term": "நிறைதாக்க விதி",
+      "prompt": "“நிறைதாக்க விதி” என்பதன் பொருள் எது?",
+      "options": [
+        "வினைவேகம் வினைபடுபொருள் மோலார் செறிவுகளின் பெருக்கற்பலனுக்கு நேர்விகிதம்",
+        "இரு திசைகளிலும் நிகழும் வினை",
+        "ஒரே திசையில் மட்டும் நிகழும் வினை",
+        "ஒரு பொருளின் நிலைமைகளுக்கிடையேயான சமநிலை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நிறைதாக்க விதி (Law of mass action): வினைவேகம் வினைபடுபொருள் மோலார் செறிவுகளின் பெருக்கற்பலனுக்கு நேர்விகிதம்",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/term-0",
+      "kind": "vocabulary",
+      "term": "கரைசல்",
+      "prompt": "“கரைசல்” என்பதன் பொருள் எது?",
+      "options": [
+        "இரண்டு அல்லது மேற்பட்ட பொருட்களின் ஒருபடித்தான கலவை",
+        "கரைசலில் அதிக அளவில் உள்ள கூறு",
+        "கரைசலில் குறைந்த அளவில் உள்ள கூறு",
+        "நீரைக் கரைப்பானாகக் கொண்ட கரைசல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கரைசல் (Solution): இரண்டு அல்லது மேற்பட்ட பொருட்களின் ஒருபடித்தான கலவை",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/solutions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/term-1",
+      "kind": "vocabulary",
+      "term": "கரைப்பான்",
+      "prompt": "“கரைப்பான்” என்பதன் பொருள் எது?",
+      "options": [
+        "கரைசலில் அதிக அளவில் உள்ள கூறு",
+        "இரண்டு அல்லது மேற்பட்ட பொருட்களின் ஒருபடித்தான கலவை",
+        "கரைசலில் குறைந்த அளவில் உள்ள கூறு",
+        "நீரைக் கரைப்பானாகக் கொண்ட கரைசல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கரைப்பான் (Solvent): கரைசலில் அதிக அளவில் உள்ள கூறு",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/solutions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/term-2",
+      "kind": "vocabulary",
+      "term": "கரைபொருள்",
+      "prompt": "“கரைபொருள்” என்பதன் பொருள் எது?",
+      "options": [
+        "கரைசலில் குறைந்த அளவில் உள்ள கூறு",
+        "இரண்டு அல்லது மேற்பட்ட பொருட்களின் ஒருபடித்தான கலவை",
+        "கரைசலில் அதிக அளவில் உள்ள கூறு",
+        "நீரைக் கரைப்பானாகக் கொண்ட கரைசல்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கரைபொருள் (Solute): கரைசலில் குறைந்த அளவில் உள்ள கூறு",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/solutions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/term-3",
+      "kind": "vocabulary",
+      "term": "நீர்க்கரைசல்",
+      "prompt": "“நீர்க்கரைசல்” என்பதன் பொருள் எது?",
+      "options": [
+        "நீரைக் கரைப்பானாகக் கொண்ட கரைசல்",
+        "இரண்டு அல்லது மேற்பட்ட பொருட்களின் ஒருபடித்தான கலவை",
+        "கரைசலில் அதிக அளவில் உள்ள கூறு",
+        "கரைசலில் குறைந்த அளவில் உள்ள கூறு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நீர்க்கரைசல் (Aqueous solution): நீரைக் கரைப்பானாகக் கொண்ட கரைசல்",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/solutions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/term-4",
+      "kind": "vocabulary",
+      "term": "மோலாலிட்டி",
+      "prompt": "“மோலாலிட்டி” என்பதன் பொருள் எது?",
+      "options": [
+        "1 kg கரைப்பானில் உள்ள கரைபொருளின் மோல்கள்",
+        "இரண்டு அல்லது மேற்பட்ட பொருட்களின் ஒருபடித்தான கலவை",
+        "கரைசலில் அதிக அளவில் உள்ள கூறு",
+        "கரைசலில் குறைந்த அளவில் உள்ள கூறு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மோலாலிட்டி (Molality (m)): 1 kg கரைப்பானில் உள்ள கரைபொருளின் மோல்கள்",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/solutions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/term-5",
+      "kind": "vocabulary",
+      "term": "மோலாரிட்டி",
+      "prompt": "“மோலாரிட்டி” என்பதன் பொருள் எது?",
+      "options": [
+        "1 L கரைசலில் உள்ள கரைபொருளின் மோல்கள்",
+        "இரண்டு அல்லது மேற்பட்ட பொருட்களின் ஒருபடித்தான கலவை",
+        "கரைசலில் அதிக அளவில் உள்ள கூறு",
+        "கரைசலில் குறைந்த அளவில் உள்ள கூறு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மோலாரிட்டி (Molarity (M)): 1 L கரைசலில் உள்ள கரைபொருளின் மோல்கள்",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/solutions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/term-6",
+      "kind": "vocabulary",
+      "term": "நார்மாலிட்டி",
+      "prompt": "“நார்மாலிட்டி” என்பதன் பொருள் எது?",
+      "options": [
+        "1 L கரைசலில் உள்ள கிராம் சமான நிறைகளின் எண்ணிக்கை",
+        "இரண்டு அல்லது மேற்பட்ட பொருட்களின் ஒருபடித்தான கலவை",
+        "கரைசலில் அதிக அளவில் உள்ள கூறு",
+        "கரைசலில் குறைந்த அளவில் உள்ள கூறு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நார்மாலிட்டி (Normality (N)): 1 L கரைசலில் உள்ள கிராம் சமான நிறைகளின் எண்ணிக்கை",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/solutions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/term-7",
+      "kind": "vocabulary",
+      "term": "பார்மாலிட்டி",
+      "prompt": "“பார்மாலிட்டி” என்பதன் பொருள் எது?",
+      "options": [
+        "1 L கரைசலில் உள்ள வாய்பாட்டு நிறைகளின் எண்ணிக்கை",
+        "இரண்டு அல்லது மேற்பட்ட பொருட்களின் ஒருபடித்தான கலவை",
+        "கரைசலில் அதிக அளவில் உள்ள கூறு",
+        "கரைசலில் குறைந்த அளவில் உள்ள கூறு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பார்மாலிட்டி (Formality (F)): 1 L கரைசலில் உள்ள வாய்பாட்டு நிறைகளின் எண்ணிக்கை",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/solutions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/chemical-bonding/term-0",
+      "kind": "vocabulary",
+      "term": "வேதிப்பிணைப்பு",
+      "prompt": "“வேதிப்பிணைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "அணுக்கள்/அயனிகளைப் பிணைத்து வைக்கும் கவர்ச்சி விசை",
+        "இணைதிற கூட்டில் 8 எலக்ட்ரான்கள் பெறும் போக்கு",
+        "வெளிக்கூட்டு எலக்ட்ரான்கள்",
+        "இணைதிற எலக்ட்ரான்களைப் புள்ளிகளாகக் காட்டும் அமைப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வேதிப்பிணைப்பு (Chemical bond): அணுக்கள்/அயனிகளைப் பிணைத்து வைக்கும் கவர்ச்சி விசை",
+      "chapter": "chemical-bonding",
+      "chapterTitle": "அலகு 10: வேதிப் பிணைப்புகள் (Chemical Bonding)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/chemical-bonding/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/chemical-bonding/term-1",
+      "kind": "vocabulary",
+      "term": "எண்ம விதி",
+      "prompt": "“எண்ம விதி” என்பதன் பொருள் எது?",
+      "options": [
+        "இணைதிற கூட்டில் 8 எலக்ட்ரான்கள் பெறும் போக்கு",
+        "அணுக்கள்/அயனிகளைப் பிணைத்து வைக்கும் கவர்ச்சி விசை",
+        "வெளிக்கூட்டு எலக்ட்ரான்கள்",
+        "இணைதிற எலக்ட்ரான்களைப் புள்ளிகளாகக் காட்டும் அமைப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எண்ம விதி (Octet rule): இணைதிற கூட்டில் 8 எலக்ட்ரான்கள் பெறும் போக்கு",
+      "chapter": "chemical-bonding",
+      "chapterTitle": "அலகு 10: வேதிப் பிணைப்புகள் (Chemical Bonding)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/chemical-bonding/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/chemical-bonding/term-2",
+      "kind": "vocabulary",
+      "term": "இணைதிற எலக்ட்ரான்கள்",
+      "prompt": "“இணைதிற எலக்ட்ரான்கள்” என்பதன் பொருள் எது?",
+      "options": [
+        "வெளிக்கூட்டு எலக்ட்ரான்கள்",
+        "அணுக்கள்/அயனிகளைப் பிணைத்து வைக்கும் கவர்ச்சி விசை",
+        "இணைதிற கூட்டில் 8 எலக்ட்ரான்கள் பெறும் போக்கு",
+        "இணைதிற எலக்ட்ரான்களைப் புள்ளிகளாகக் காட்டும் அமைப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "இணைதிற எலக்ட்ரான்கள் (Valence electrons): வெளிக்கூட்டு எலக்ட்ரான்கள்",
+      "chapter": "chemical-bonding",
+      "chapterTitle": "அலகு 10: வேதிப் பிணைப்புகள் (Chemical Bonding)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/chemical-bonding/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/chemical-bonding/term-3",
+      "kind": "vocabulary",
+      "term": "லூயிஸ் புள்ளி வடிவமைப்பு",
+      "prompt": "“லூயிஸ் புள்ளி வடிவமைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "இணைதிற எலக்ட்ரான்களைப் புள்ளிகளாகக் காட்டும் அமைப்பு",
+        "அணுக்கள்/அயனிகளைப் பிணைத்து வைக்கும் கவர்ச்சி விசை",
+        "இணைதிற கூட்டில் 8 எலக்ட்ரான்கள் பெறும் போக்கு",
+        "வெளிக்கூட்டு எலக்ட்ரான்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "லூயிஸ் புள்ளி வடிவமைப்பு (Lewis dot structure): இணைதிற எலக்ட்ரான்களைப் புள்ளிகளாகக் காட்டும் அமைப்பு",
+      "chapter": "chemical-bonding",
+      "chapterTitle": "அலகு 10: வேதிப் பிணைப்புகள் (Chemical Bonding)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/chemical-bonding/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/chemical-bonding/term-4",
+      "kind": "vocabulary",
+      "term": "சகப்பிணைப்பு",
+      "prompt": "“சகப்பிணைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "எலக்ட்ரான் இரட்டைப் பங்கீட்டால் உருவாகும் பிணைப்பு",
+        "அணுக்கள்/அயனிகளைப் பிணைத்து வைக்கும் கவர்ச்சி விசை",
+        "இணைதிற கூட்டில் 8 எலக்ட்ரான்கள் பெறும் போக்கு",
+        "வெளிக்கூட்டு எலக்ட்ரான்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சகப்பிணைப்பு (Covalent bond): எலக்ட்ரான் இரட்டைப் பங்கீட்டால் உருவாகும் பிணைப்பு",
+      "chapter": "chemical-bonding",
+      "chapterTitle": "அலகு 10: வேதிப் பிணைப்புகள் (Chemical Bonding)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/chemical-bonding/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/chemical-bonding/term-5",
+      "kind": "vocabulary",
+      "term": "அயனிப்பிணைப்பு",
+      "prompt": "“அயனிப்பிணைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "எலக்ட்ரான் பரிமாற்றத்தால் உருவான அயனிகளிடையே நிலைமின்னியல் கவர்ச்சி",
+        "அணுக்கள்/அயனிகளைப் பிணைத்து வைக்கும் கவர்ச்சி விசை",
+        "இணைதிற கூட்டில் 8 எலக்ட்ரான்கள் பெறும் போக்கு",
+        "வெளிக்கூட்டு எலக்ட்ரான்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அயனிப்பிணைப்பு (Ionic bond): எலக்ட்ரான் பரிமாற்றத்தால் உருவான அயனிகளிடையே நிலைமின்னியல் கவர்ச்சி",
+      "chapter": "chemical-bonding",
+      "chapterTitle": "அலகு 10: வேதிப் பிணைப்புகள் (Chemical Bonding)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/chemical-bonding/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/chemical-bonding/term-6",
+      "kind": "vocabulary",
+      "term": "ஈதல் சகப்பிணைப்பு",
+      "prompt": "“ஈதல் சகப்பிணைப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "இரு எலக்ட்ரான்களையும் ஒரே அணு வழங்கும் சகப்பிணைப்பு",
+        "அணுக்கள்/அயனிகளைப் பிணைத்து வைக்கும் கவர்ச்சி விசை",
+        "இணைதிற கூட்டில் 8 எலக்ட்ரான்கள் பெறும் போக்கு",
+        "வெளிக்கூட்டு எலக்ட்ரான்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "ஈதல் சகப்பிணைப்பு (Coordinate covalent bond): இரு எலக்ட்ரான்களையும் ஒரே அணு வழங்கும் சகப்பிணைப்பு",
+      "chapter": "chemical-bonding",
+      "chapterTitle": "அலகு 10: வேதிப் பிணைப்புகள் (Chemical Bonding)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/chemical-bonding/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/chemical-bonding/term-7",
+      "kind": "vocabulary",
+      "term": "தனித்த இரட்டை",
+      "prompt": "“தனித்த இரட்டை” என்பதன் பொருள் எது?",
+      "options": [
+        "பிணைப்பில் ஈடுபடாத இணைதிற எலக்ட்ரான் இரட்டை",
+        "அணுக்கள்/அயனிகளைப் பிணைத்து வைக்கும் கவர்ச்சி விசை",
+        "இணைதிற கூட்டில் 8 எலக்ட்ரான்கள் பெறும் போக்கு",
+        "வெளிக்கூட்டு எலக்ட்ரான்கள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தனித்த இரட்டை (Lone pair): பிணைப்பில் ஈடுபடாத இணைதிற எலக்ட்ரான் இரட்டை",
+      "chapter": "chemical-bonding",
+      "chapterTitle": "அலகு 10: வேதிப் பிணைப்புகள் (Chemical Bonding)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/chemical-bonding/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/fundamentals-of-organic-chemistry/term-0",
+      "kind": "vocabulary",
+      "term": "சங்கிலித் தொடராக்கம்",
+      "prompt": "“சங்கிலித் தொடராக்கம்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரே தனிம அணுக்கள் சங்கிலியாகப் பிணையும் தன்மை",
+        "சேர்மத்தின் வேதிப் பண்பை நிர்ணயிக்கும் அணு / தொகுதி",
+        "–CH2– ஆல் வேறுபடும் ஒரே வகைச் சேர்மத் தொடர்",
+        "IUPAC பெயரின் முன், பின் பகுதிகள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சங்கிலித் தொடராக்கம் (Catenation): ஒரே தனிம அணுக்கள் சங்கிலியாகப் பிணையும் தன்மை",
+      "chapter": "fundamentals-of-organic-chemistry",
+      "chapterTitle": "அலகு 11: கரிம வேதியியலின் அடிப்படைகள் (Fundamentals of Organic Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/fundamentals-of-organic-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/fundamentals-of-organic-chemistry/term-1",
+      "kind": "vocabulary",
+      "term": "வினைச்செயல் தொகுதி",
+      "prompt": "“வினைச்செயல் தொகுதி” என்பதன் பொருள் எது?",
+      "options": [
+        "சேர்மத்தின் வேதிப் பண்பை நிர்ணயிக்கும் அணு / தொகுதி",
+        "ஒரே தனிம அணுக்கள் சங்கிலியாகப் பிணையும் தன்மை",
+        "–CH2– ஆல் வேறுபடும் ஒரே வகைச் சேர்மத் தொடர்",
+        "IUPAC பெயரின் முன், பின் பகுதிகள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வினைச்செயல் தொகுதி (Functional group): சேர்மத்தின் வேதிப் பண்பை நிர்ணயிக்கும் அணு / தொகுதி",
+      "chapter": "fundamentals-of-organic-chemistry",
+      "chapterTitle": "அலகு 11: கரிம வேதியியலின் அடிப்படைகள் (Fundamentals of Organic Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/fundamentals-of-organic-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/fundamentals-of-organic-chemistry/term-2",
+      "kind": "vocabulary",
+      "term": "படிவரிசை",
+      "prompt": "“படிவரிசை” என்பதன் பொருள் எது?",
+      "options": [
+        "–CH2– ஆல் வேறுபடும் ஒரே வகைச் சேர்மத் தொடர்",
+        "ஒரே தனிம அணுக்கள் சங்கிலியாகப் பிணையும் தன்மை",
+        "சேர்மத்தின் வேதிப் பண்பை நிர்ணயிக்கும் அணு / தொகுதி",
+        "IUPAC பெயரின் முன், பின் பகுதிகள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "படிவரிசை (Homologous series): –CH2– ஆல் வேறுபடும் ஒரே வகைச் சேர்மத் தொடர்",
+      "chapter": "fundamentals-of-organic-chemistry",
+      "chapterTitle": "அலகு 11: கரிம வேதியியலின் அடிப்படைகள் (Fundamentals of Organic Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/fundamentals-of-organic-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/fundamentals-of-organic-chemistry/term-3",
+      "kind": "vocabulary",
+      "term": "முன்னொட்டு / பின்னொட்டு",
+      "prompt": "“முன்னொட்டு / பின்னொட்டு” என்பதன் பொருள் எது?",
+      "options": [
+        "IUPAC பெயரின் முன், பின் பகுதிகள்",
+        "ஒரே தனிம அணுக்கள் சங்கிலியாகப் பிணையும் தன்மை",
+        "சேர்மத்தின் வேதிப் பண்பை நிர்ணயிக்கும் அணு / தொகுதி",
+        "–CH2– ஆல் வேறுபடும் ஒரே வகைச் சேர்மத் தொடர்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "முன்னொட்டு / பின்னொட்டு (Prefix / Suffix): IUPAC பெயரின் முன், பின் பகுதிகள்",
+      "chapter": "fundamentals-of-organic-chemistry",
+      "chapterTitle": "அலகு 11: கரிம வேதியியலின் அடிப்படைகள் (Fundamentals of Organic Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/fundamentals-of-organic-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/fundamentals-of-organic-chemistry/term-4",
+      "kind": "vocabulary",
+      "term": "மூல வார்த்தை",
+      "prompt": "“மூல வார்த்தை” என்பதன் பொருள் எது?",
+      "options": [
+        "நீண்ட சங்கிலியின் கார்பன் எண்ணிக்கையைக் குறிக்கும் சொல்",
+        "ஒரே தனிம அணுக்கள் சங்கிலியாகப் பிணையும் தன்மை",
+        "சேர்மத்தின் வேதிப் பண்பை நிர்ணயிக்கும் அணு / தொகுதி",
+        "–CH2– ஆல் வேறுபடும் ஒரே வகைச் சேர்மத் தொடர்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மூல வார்த்தை (Root word): நீண்ட சங்கிலியின் கார்பன் எண்ணிக்கையைக் குறிக்கும் சொல்",
+      "chapter": "fundamentals-of-organic-chemistry",
+      "chapterTitle": "அலகு 11: கரிம வேதியியலின் அடிப்படைகள் (Fundamentals of Organic Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/fundamentals-of-organic-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/fundamentals-of-organic-chemistry/term-5",
+      "kind": "vocabulary",
+      "term": "பதிலி",
+      "prompt": "“பதிலி” என்பதன் பொருள் எது?",
+      "options": [
+        "சங்கிலியின் H ஐ இடம்பெயர்த்த அணு / தொகுதி",
+        "ஒரே தனிம அணுக்கள் சங்கிலியாகப் பிணையும் தன்மை",
+        "சேர்மத்தின் வேதிப் பண்பை நிர்ணயிக்கும் அணு / தொகுதி",
+        "–CH2– ஆல் வேறுபடும் ஒரே வகைச் சேர்மத் தொடர்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பதிலி (Substituent): சங்கிலியின் H ஐ இடம்பெயர்த்த அணு / தொகுதி",
+      "chapter": "fundamentals-of-organic-chemistry",
+      "chapterTitle": "அலகு 11: கரிம வேதியியலின் அடிப்படைகள் (Fundamentals of Organic Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/fundamentals-of-organic-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/fundamentals-of-organic-chemistry/term-6",
+      "kind": "vocabulary",
+      "term": "உட்கரு, பக்கச் சங்கிலி",
+      "prompt": "“உட்கரு, பக்கச் சங்கிலி” என்பதன் பொருள் எது?",
+      "options": [
+        "பென்சீன் வளையம்; அதனுடன் இணைந்த அலிபாட்டிக் தொகுதி",
+        "ஒரே தனிம அணுக்கள் சங்கிலியாகப் பிணையும் தன்மை",
+        "சேர்மத்தின் வேதிப் பண்பை நிர்ணயிக்கும் அணு / தொகுதி",
+        "–CH2– ஆல் வேறுபடும் ஒரே வகைச் சேர்மத் தொடர்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "உட்கரு, பக்கச் சங்கிலி (Nucleus, side chain): பென்சீன் வளையம்; அதனுடன் இணைந்த அலிபாட்டிக் தொகுதி",
+      "chapter": "fundamentals-of-organic-chemistry",
+      "chapterTitle": "அலகு 11: கரிம வேதியியலின் அடிப்படைகள் (Fundamentals of Organic Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/fundamentals-of-organic-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/fundamentals-of-organic-chemistry/term-7",
+      "kind": "vocabulary",
+      "term": "மாற்றியம்",
+      "prompt": "“மாற்றியம்” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரே மூலக்கூறு வாய்பாடு, வெவ்வேறு அமைப்பு",
+        "ஒரே தனிம அணுக்கள் சங்கிலியாகப் பிணையும் தன்மை",
+        "சேர்மத்தின் வேதிப் பண்பை நிர்ணயிக்கும் அணு / தொகுதி",
+        "–CH2– ஆல் வேறுபடும் ஒரே வகைச் சேர்மத் தொடர்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மாற்றியம் (Isomerism): ஒரே மூலக்கூறு வாய்பாடு, வெவ்வேறு அமைப்பு",
+      "chapter": "fundamentals-of-organic-chemistry",
+      "chapterTitle": "அலகு 11: கரிம வேதியியலின் அடிப்படைகள் (Fundamentals of Organic Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/fundamentals-of-organic-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-organic-reactions/term-0",
+      "kind": "vocabulary",
+      "term": "வினை வழிமுறை",
+      "prompt": "“வினை வழிமுறை” என்பதன் பொருள் எது?",
+      "options": [
+        "வினை நிகழும் படிகளின் தொகுப்பு",
+        "மாற்றமடையும் கரிம மூலக்கூறு",
+        "மாற்றத்தை ஏற்படுத்தும் பொருள்",
+        "குறுகிய ஆயுள் கொண்ட இடைப்பட்ட உறுப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வினை வழிமுறை (Reaction mechanism): வினை நிகழும் படிகளின் தொகுப்பு",
+      "chapter": "basic-concepts-of-organic-reactions",
+      "chapterTitle": "அலகு 12: கரிம வேதி வினைகளின் அடிப்படைக் கருத்துக்கள் (Basic Concepts of Organic Reactions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-organic-reactions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-organic-reactions/term-1",
+      "kind": "vocabulary",
+      "term": "வினைக்கு உட்படும் பொருள்",
+      "prompt": "“வினைக்கு உட்படும் பொருள்” என்பதன் பொருள் எது?",
+      "options": [
+        "மாற்றமடையும் கரிம மூலக்கூறு",
+        "வினை நிகழும் படிகளின் தொகுப்பு",
+        "மாற்றத்தை ஏற்படுத்தும் பொருள்",
+        "குறுகிய ஆயுள் கொண்ட இடைப்பட்ட உறுப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வினைக்கு உட்படும் பொருள் (Substrate): மாற்றமடையும் கரிம மூலக்கூறு",
+      "chapter": "basic-concepts-of-organic-reactions",
+      "chapterTitle": "அலகு 12: கரிம வேதி வினைகளின் அடிப்படைக் கருத்துக்கள் (Basic Concepts of Organic Reactions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-organic-reactions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-organic-reactions/term-2",
+      "kind": "vocabulary",
+      "term": "வினைக்காரணி",
+      "prompt": "“வினைக்காரணி” என்பதன் பொருள் எது?",
+      "options": [
+        "மாற்றத்தை ஏற்படுத்தும் பொருள்",
+        "வினை நிகழும் படிகளின் தொகுப்பு",
+        "மாற்றமடையும் கரிம மூலக்கூறு",
+        "குறுகிய ஆயுள் கொண்ட இடைப்பட்ட உறுப்பு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வினைக்காரணி (Reagent): மாற்றத்தை ஏற்படுத்தும் பொருள்",
+      "chapter": "basic-concepts-of-organic-reactions",
+      "chapterTitle": "அலகு 12: கரிம வேதி வினைகளின் அடிப்படைக் கருத்துக்கள் (Basic Concepts of Organic Reactions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-organic-reactions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-organic-reactions/term-3",
+      "kind": "vocabulary",
+      "term": "வினை இடைநிலை",
+      "prompt": "“வினை இடைநிலை” என்பதன் பொருள் எது?",
+      "options": [
+        "குறுகிய ஆயுள் கொண்ட இடைப்பட்ட உறுப்பு",
+        "வினை நிகழும் படிகளின் தொகுப்பு",
+        "மாற்றமடையும் கரிம மூலக்கூறு",
+        "மாற்றத்தை ஏற்படுத்தும் பொருள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வினை இடைநிலை (Reaction intermediate): குறுகிய ஆயுள் கொண்ட இடைப்பட்ட உறுப்பு",
+      "chapter": "basic-concepts-of-organic-reactions",
+      "chapterTitle": "அலகு 12: கரிம வேதி வினைகளின் அடிப்படைக் கருத்துக்கள் (Basic Concepts of Organic Reactions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-organic-reactions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-organic-reactions/term-4",
+      "kind": "vocabulary",
+      "term": "பரிமாற்ற நிலை",
+      "prompt": "“பரிமாற்ற நிலை” என்பதன் பொருள் எது?",
+      "options": [
+        "ஆற்றல் தடையின் உச்ச நிலை",
+        "வினை நிகழும் படிகளின் தொகுப்பு",
+        "மாற்றமடையும் கரிம மூலக்கூறு",
+        "மாற்றத்தை ஏற்படுத்தும் பொருள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பரிமாற்ற நிலை (Transition state): ஆற்றல் தடையின் உச்ச நிலை",
+      "chapter": "basic-concepts-of-organic-reactions",
+      "chapterTitle": "அலகு 12: கரிம வேதி வினைகளின் அடிப்படைக் கருத்துக்கள் (Basic Concepts of Organic Reactions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-organic-reactions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-organic-reactions/term-5",
+      "kind": "vocabulary",
+      "term": "சீரான பிளவு",
+      "prompt": "“சீரான பிளவு” என்பதன் பொருள் எது?",
+      "options": [
+        "பிணைப்பு எலக்ட்ரான்கள் சமமாகப் பிரிதல்",
+        "வினை நிகழும் படிகளின் தொகுப்பு",
+        "மாற்றமடையும் கரிம மூலக்கூறு",
+        "மாற்றத்தை ஏற்படுத்தும் பொருள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சீரான பிளவு (Homolytic cleavage): பிணைப்பு எலக்ட்ரான்கள் சமமாகப் பிரிதல்",
+      "chapter": "basic-concepts-of-organic-reactions",
+      "chapterTitle": "அலகு 12: கரிம வேதி வினைகளின் அடிப்படைக் கருத்துக்கள் (Basic Concepts of Organic Reactions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-organic-reactions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-organic-reactions/term-6",
+      "kind": "vocabulary",
+      "term": "சீரற்ற பிளவு",
+      "prompt": "“சீரற்ற பிளவு” என்பதன் பொருள் எது?",
+      "options": [
+        "பிணைப்பு இரட்டை ஒரே அணுவுக்குச் செல்லுதல்",
+        "வினை நிகழும் படிகளின் தொகுப்பு",
+        "மாற்றமடையும் கரிம மூலக்கூறு",
+        "மாற்றத்தை ஏற்படுத்தும் பொருள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சீரற்ற பிளவு (Heterolytic cleavage): பிணைப்பு இரட்டை ஒரே அணுவுக்குச் செல்லுதல்",
+      "chapter": "basic-concepts-of-organic-reactions",
+      "chapterTitle": "அலகு 12: கரிம வேதி வினைகளின் அடிப்படைக் கருத்துக்கள் (Basic Concepts of Organic Reactions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-organic-reactions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/basic-concepts-of-organic-reactions/term-7",
+      "kind": "vocabulary",
+      "term": "தனி உறுப்பு",
+      "prompt": "“தனி உறுப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "இணையாகாத ஒற்றை எலக்ட்ரான் கொண்ட உறுப்பு",
+        "வினை நிகழும் படிகளின் தொகுப்பு",
+        "மாற்றமடையும் கரிம மூலக்கூறு",
+        "மாற்றத்தை ஏற்படுத்தும் பொருள்"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "தனி உறுப்பு (Free radical): இணையாகாத ஒற்றை எலக்ட்ரான் கொண்ட உறுப்பு",
+      "chapter": "basic-concepts-of-organic-reactions",
+      "chapterTitle": "அலகு 12: கரிம வேதி வினைகளின் அடிப்படைக் கருத்துக்கள் (Basic Concepts of Organic Reactions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/basic-concepts-of-organic-reactions/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/environmental-chemistry/term-0",
+      "kind": "vocabulary",
+      "term": "சுற்றுச்சூழல் மாசுபாடு",
+      "prompt": "“சுற்றுச்சூழல் மாசுபாடு” என்பதன் பொருள் எது?",
+      "options": [
+        "உயிரினங்களுக்குத் தீங்கு தரும் விரும்பத்தகாத சூழல் மாற்றம்",
+        "சூழலை மாசுபடுத்தும் பொருள்",
+        "உயிரியல் செயல்முறைகளால் சிதைபவை / சிதையாதவை",
+        "0–10 km வளிமண்டல அடிநிலை அடுக்கு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சுற்றுச்சூழல் மாசுபாடு (Environmental pollution): உயிரினங்களுக்குத் தீங்கு தரும் விரும்பத்தகாத சூழல் மாற்றம்",
+      "chapter": "environmental-chemistry",
+      "chapterTitle": "அலகு 15: சுற்றுச்சூழல் வேதியியல் (Environmental Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/environmental-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/environmental-chemistry/term-1",
+      "kind": "vocabulary",
+      "term": "மாசுபடுத்தி",
+      "prompt": "“மாசுபடுத்தி” என்பதன் பொருள் எது?",
+      "options": [
+        "சூழலை மாசுபடுத்தும் பொருள்",
+        "உயிரினங்களுக்குத் தீங்கு தரும் விரும்பத்தகாத சூழல் மாற்றம்",
+        "உயிரியல் செயல்முறைகளால் சிதைபவை / சிதையாதவை",
+        "0–10 km வளிமண்டல அடிநிலை அடுக்கு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மாசுபடுத்தி (Pollutant): சூழலை மாசுபடுத்தும் பொருள்",
+      "chapter": "environmental-chemistry",
+      "chapterTitle": "அலகு 15: சுற்றுச்சூழல் வேதியியல் (Environmental Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/environmental-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/environmental-chemistry/term-2",
+      "kind": "vocabulary",
+      "term": "மக்கும் / மக்காத மாசுபடுத்திகள்",
+      "prompt": "“மக்கும் / மக்காத மாசுபடுத்திகள்” என்பதன் பொருள் எது?",
+      "options": [
+        "உயிரியல் செயல்முறைகளால் சிதைபவை / சிதையாதவை",
+        "உயிரினங்களுக்குத் தீங்கு தரும் விரும்பத்தகாத சூழல் மாற்றம்",
+        "சூழலை மாசுபடுத்தும் பொருள்",
+        "0–10 km வளிமண்டல அடிநிலை அடுக்கு"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "மக்கும் / மக்காத மாசுபடுத்திகள் (Biodegradable / Non-biodegradable pollutants): உயிரியல் செயல்முறைகளால் சிதைபவை / சிதையாதவை",
+      "chapter": "environmental-chemistry",
+      "chapterTitle": "அலகு 15: சுற்றுச்சூழல் வேதியியல் (Environmental Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/environmental-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/environmental-chemistry/term-3",
+      "kind": "vocabulary",
+      "term": "அடிவெளிப்பகுதி",
+      "prompt": "“அடிவெளிப்பகுதி” என்பதன் பொருள் எது?",
+      "options": [
+        "0–10 km வளிமண்டல அடிநிலை அடுக்கு",
+        "உயிரினங்களுக்குத் தீங்கு தரும் விரும்பத்தகாத சூழல் மாற்றம்",
+        "சூழலை மாசுபடுத்தும் பொருள்",
+        "உயிரியல் செயல்முறைகளால் சிதைபவை / சிதையாதவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அடிவெளிப்பகுதி (Troposphere): 0–10 km வளிமண்டல அடிநிலை அடுக்கு",
+      "chapter": "environmental-chemistry",
+      "chapterTitle": "அலகு 15: சுற்றுச்சூழல் வேதியியல் (Environmental Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/environmental-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/environmental-chemistry/term-4",
+      "kind": "vocabulary",
+      "term": "அடுக்குமண்டலம்",
+      "prompt": "“அடுக்குமண்டலம்” என்பதன் பொருள் எது?",
+      "options": [
+        "10–50 km; ஓசோன் படலம் உள்ள அடுக்கு",
+        "உயிரினங்களுக்குத் தீங்கு தரும் விரும்பத்தகாத சூழல் மாற்றம்",
+        "சூழலை மாசுபடுத்தும் பொருள்",
+        "உயிரியல் செயல்முறைகளால் சிதைபவை / சிதையாதவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அடுக்குமண்டலம் (Stratosphere): 10–50 km; ஓசோன் படலம் உள்ள அடுக்கு",
+      "chapter": "environmental-chemistry",
+      "chapterTitle": "அலகு 15: சுற்றுச்சூழல் வேதியியல் (Environmental Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/environmental-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/environmental-chemistry/term-5",
+      "kind": "vocabulary",
+      "term": "நீர்க்கோளம் / கற்கோளம் / உயிர்க்கோளம்",
+      "prompt": "“நீர்க்கோளம் / கற்கோளம் / உயிர்க்கோளம்” என்பதன் பொருள் எது?",
+      "options": [
+        "நீர்ப் பகுதி / திண்மப் பகுதி / உயிர் வாழும் பகுதி",
+        "உயிரினங்களுக்குத் தீங்கு தரும் விரும்பத்தகாத சூழல் மாற்றம்",
+        "சூழலை மாசுபடுத்தும் பொருள்",
+        "உயிரியல் செயல்முறைகளால் சிதைபவை / சிதையாதவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "நீர்க்கோளம் / கற்கோளம் / உயிர்க்கோளம் (Hydrosphere / Lithosphere / Biosphere): நீர்ப் பகுதி / திண்மப் பகுதி / உயிர் வாழும் பகுதி",
+      "chapter": "environmental-chemistry",
+      "chapterTitle": "அலகு 15: சுற்றுச்சூழல் வேதியியல் (Environmental Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/environmental-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/environmental-chemistry/term-6",
+      "kind": "vocabulary",
+      "term": "பசுமைக்குடில் விளைவு",
+      "prompt": "“பசுமைக்குடில் விளைவு” என்பதன் பொருள் எது?",
+      "options": [
+        "அகச்சிவப்புக் கதிர்கள் சிறைப்படுவதால் பூமி வெப்பமடைதல்",
+        "உயிரினங்களுக்குத் தீங்கு தரும் விரும்பத்தகாத சூழல் மாற்றம்",
+        "சூழலை மாசுபடுத்தும் பொருள்",
+        "உயிரியல் செயல்முறைகளால் சிதைபவை / சிதையாதவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பசுமைக்குடில் விளைவு (Greenhouse effect): அகச்சிவப்புக் கதிர்கள் சிறைப்படுவதால் பூமி வெப்பமடைதல்",
+      "chapter": "environmental-chemistry",
+      "chapterTitle": "அலகு 15: சுற்றுச்சூழல் வேதியியல் (Environmental Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/environmental-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/environmental-chemistry/term-7",
+      "kind": "vocabulary",
+      "term": "உலக வெப்பமயமாதல்",
+      "prompt": "“உலக வெப்பமயமாதல்” என்பதன் பொருள் எது?",
+      "options": [
+        "பூமியின் சராசரி வெப்பநிலை உயர்வு",
+        "உயிரினங்களுக்குத் தீங்கு தரும் விரும்பத்தகாத சூழல் மாற்றம்",
+        "சூழலை மாசுபடுத்தும் பொருள்",
+        "உயிரியல் செயல்முறைகளால் சிதைபவை / சிதையாதவை"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "உலக வெப்பமயமாதல் (Global warming): பூமியின் சராசரி வெப்பநிலை உயர்வு",
+      "chapter": "environmental-chemistry",
+      "chapterTitle": "அலகு 15: சுற்றுச்சூழல் வேதியியல் (Environmental Chemistry)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/environmental-chemistry/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/practicals/term-0",
+      "kind": "vocabulary",
+      "term": "பண்பறி பகுப்பாய்வு",
+      "prompt": "“பண்பறி பகுப்பாய்வு” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரு பொருளிலுள்ள அயனிகளை இனங்கண்டறிதல்",
+        "ஒரு நேர் அயனியும் ஒரு எதிர் அயனியும் கொண்ட உப்பு",
+        "உப்பின் எதிர் அயனி",
+        "உப்பின் நேர் அயனி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "பண்பறி பகுப்பாய்வு (Qualitative analysis): ஒரு பொருளிலுள்ள அயனிகளை இனங்கண்டறிதல்",
+      "chapter": "practicals",
+      "chapterTitle": "வேதியியல் செய்முறை: கனிம வேதி பண்பறி பகுப்பாய்வு (Chemistry Practicals: Inorganic Qualitative Analysis)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/practicals/term-1",
+      "kind": "vocabulary",
+      "term": "எளிய உப்பு",
+      "prompt": "“எளிய உப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "ஒரு நேர் அயனியும் ஒரு எதிர் அயனியும் கொண்ட உப்பு",
+        "ஒரு பொருளிலுள்ள அயனிகளை இனங்கண்டறிதல்",
+        "உப்பின் எதிர் அயனி",
+        "உப்பின் நேர் அயனி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "எளிய உப்பு (Simple salt): ஒரு நேர் அயனியும் ஒரு எதிர் அயனியும் கொண்ட உப்பு",
+      "chapter": "practicals",
+      "chapterTitle": "வேதியியல் செய்முறை: கனிம வேதி பண்பறி பகுப்பாய்வு (Chemistry Practicals: Inorganic Qualitative Analysis)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/practicals/term-2",
+      "kind": "vocabulary",
+      "term": "அமில உறுப்பு",
+      "prompt": "“அமில உறுப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "உப்பின் எதிர் அயனி",
+        "ஒரு பொருளிலுள்ள அயனிகளை இனங்கண்டறிதல்",
+        "ஒரு நேர் அயனியும் ஒரு எதிர் அயனியும் கொண்ட உப்பு",
+        "உப்பின் நேர் அயனி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "அமில உறுப்பு (Acid radical (anion)): உப்பின் எதிர் அயனி",
+      "chapter": "practicals",
+      "chapterTitle": "வேதியியல் செய்முறை: கனிம வேதி பண்பறி பகுப்பாய்வு (Chemistry Practicals: Inorganic Qualitative Analysis)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/practicals/term-3",
+      "kind": "vocabulary",
+      "term": "கார உறுப்பு",
+      "prompt": "“கார உறுப்பு” என்பதன் பொருள் எது?",
+      "options": [
+        "உப்பின் நேர் அயனி",
+        "ஒரு பொருளிலுள்ள அயனிகளை இனங்கண்டறிதல்",
+        "ஒரு நேர் அயனியும் ஒரு எதிர் அயனியும் கொண்ட உப்பு",
+        "உப்பின் எதிர் அயனி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "கார உறுப்பு (Basic radical (cation)): உப்பின் நேர் அயனி",
+      "chapter": "practicals",
+      "chapterTitle": "வேதியியல் செய்முறை: கனிம வேதி பண்பறி பகுப்பாய்வு (Chemistry Practicals: Inorganic Qualitative Analysis)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/practicals/term-4",
+      "kind": "vocabulary",
+      "term": "செய்வன / காண்பன / அறிவன",
+      "prompt": "“செய்வன / காண்பன / அறிவன” என்பதன் பொருள் எது?",
+      "options": [
+        "பதிவேட்டின் மூன்று பத்திகள்",
+        "ஒரு பொருளிலுள்ள அயனிகளை இனங்கண்டறிதல்",
+        "ஒரு நேர் அயனியும் ஒரு எதிர் அயனியும் கொண்ட உப்பு",
+        "உப்பின் எதிர் அயனி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "செய்வன / காண்பன / அறிவன (Experiment / Observation / Inference): பதிவேட்டின் மூன்று பத்திகள்",
+      "chapter": "practicals",
+      "chapterTitle": "வேதியியல் செய்முறை: கனிம வேதி பண்பறி பகுப்பாய்வு (Chemistry Practicals: Inorganic Qualitative Analysis)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/practicals/term-5",
+      "kind": "vocabulary",
+      "term": "வெப்பச் சோதனை",
+      "prompt": "“வெப்பச் சோதனை” என்பதன் பொருள் எது?",
+      "options": [
+        "உப்பை உலர்ந்த குழாயில் வெப்பப்படுத்துதல்",
+        "ஒரு பொருளிலுள்ள அயனிகளை இனங்கண்டறிதல்",
+        "ஒரு நேர் அயனியும் ஒரு எதிர் அயனியும் கொண்ட உப்பு",
+        "உப்பின் எதிர் அயனி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "வெப்பச் சோதனை (Dry heating test): உப்பை உலர்ந்த குழாயில் வெப்பப்படுத்துதல்",
+      "chapter": "practicals",
+      "chapterTitle": "வேதியியல் செய்முறை: கனிம வேதி பண்பறி பகுப்பாய்வு (Chemistry Practicals: Inorganic Qualitative Analysis)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/practicals/term-6",
+      "kind": "vocabulary",
+      "term": "சுடர்ச் சோதனை",
+      "prompt": "“சுடர்ச் சோதனை” என்பதன் பொருள் எது?",
+      "options": [
+        "சுடரின் நிறத்தால் உலோக அயனியை அறிதல்",
+        "ஒரு பொருளிலுள்ள அயனிகளை இனங்கண்டறிதல்",
+        "ஒரு நேர் அயனியும் ஒரு எதிர் அயனியும் கொண்ட உப்பு",
+        "உப்பின் எதிர் அயனி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சுடர்ச் சோதனை (Flame test): சுடரின் நிறத்தால் உலோக அயனியை அறிதல்",
+      "chapter": "practicals",
+      "chapterTitle": "வேதியியல் செய்முறை: கனிம வேதி பண்பறி பகுப்பாய்வு (Chemistry Practicals: Inorganic Qualitative Analysis)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/practicals/#sec-6"
+      }
+    },
+    {
+      "id": "11/chemistry/practicals/term-7",
+      "kind": "vocabulary",
+      "term": "சோடியம் கார்பனேட் சாறு",
+      "prompt": "“சோடியம் கார்பனேட் சாறு” என்பதன் பொருள் எது?",
+      "options": [
+        "உப்பை Na2CO3 உடன் கொதிக்க வைத்து வடிகட்டிய வடிநீர்",
+        "ஒரு பொருளிலுள்ள அயனிகளை இனங்கண்டறிதல்",
+        "ஒரு நேர் அயனியும் ஒரு எதிர் அயனியும் கொண்ட உப்பு",
+        "உப்பின் எதிர் அயனி"
+      ],
+      "answer": 0,
+      "hint": "இந்தப் பாடத்தின் கலைச்சொற்களை நினைவில் கொள்.",
+      "explanation": "சோடியம் கார்பனேட் சாறு (Sodium carbonate extract): உப்பை Na2CO3 உடன் கொதிக்க வைத்து வடிகட்டிய வடிநீர்",
+      "chapter": "practicals",
+      "chapterTitle": "வேதியியல் செய்முறை: கனிம வேதி பண்பறி பகுப்பாய்வு (Chemistry Practicals: Inorganic Qualitative Analysis)",
+      "source": {
+        "label": "வெளியிடப்பட்ட பாடக் குறிப்பு · கலைச்சொற்கள்",
+        "url": "/11/chemistry/practicals/#sec-6"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/example-0",
+      "title": "எ.கா 1 (Q, திசை): H2(g) + I2(g) ⇌ 2HI(g); 717 K ல் Kc = 48. ஒரு நேரத்தில் [H2] = 0.2 M, [I2] = 0.2 M, [HI] = 0.6 M. வினையின் திசை?",
+      "steps": [
+        "- Q = [HI]^2/([H2][I2]) = (0.6)^2/(0.2 × 0.2) = 0.36/0.04 = 9.",
+        "- Q (9) < Kc (48); முன்னோக்கு வினை நிகழும்."
+      ],
+      "answer": "",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-3"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/example-1",
+      "title": "எ.கா 2: N2O4(g) ⇌ 2NO2(g); 373 K ல் Kc = 0.21. [N2O4] = 0.125 M, [NO2] = 0.5 M.",
+      "steps": [
+        "- Q = (0.5)^2/0.125 = 2. Q > Kc; பின்னோக்கு வினை நிகழும்."
+      ],
+      "answer": "",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-3"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/example-2",
+      "title": "எ.கா 3 (Kc கணக்கிடல்): 1 மோல் H2, 1 மோல் I2 ஆகியவை 1 L கலனில் சமநிலை அடைந்தபோது 0.4 மோல் HI உள்ளது. Kc?",
+      "steps": [
+        "- 2x = 0.4; x = 0.2. [H2] = [I2] = 1 – 0.2 = 0.8 M.",
+        "- Kc = (0.4)^2/(0.8 × 0.8) = 0.16/0.64 = 0.25."
+      ],
+      "answer": "",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-3"
+      }
+    },
+    {
+      "id": "11/chemistry/physical-and-chemical-equilibrium/example-3",
+      "title": "எ.கா 4: N2 + 3H2 ⇌ 2NH3 சமநிலையில் [NH3] = 1.8 × 10^-2 M, [N2] = 1.2 × 10^-2 M, [H2] = 3 × 10^-2 M. Kc?",
+      "steps": [
+        "- Kc = (1.8 × 10^-2)^2 / {(1.2 × 10^-2)(3 × 10^-2)^3} = 3.24 × 10^-4 / (1.2 × 10^-2 × 2.7 × 10^-5) = 3.24 × 10^-4 / 3.24 × 10^-7 = 1 × 10^3 L^2 mol^-2."
+      ],
+      "answer": "",
+      "chapter": "physical-and-chemical-equilibrium",
+      "chapterTitle": "அலகு 8: இயற் மற்றும் வேதிச்சமநிலை (Physical and Chemical Equilibrium)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/chemistry/physical-and-chemical-equilibrium/#sec-3"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/example-0",
+      "title": "எ.கா 1 (கலத்தல்): 500 mL 2.5 M HCl பெற 4 M HCl, 2 M HCl கரைசல்களை எந்தக் கனஅளவுகளில் கலக்க வேண்டும்?",
+      "steps": [
+        "- 4 M ன் கனஅளவு x mL; 2 M ன் கனஅளவு (500 – x) mL.",
+        "- C1V1 + C2V2 = C3V3: 4x + 2(500 – x) = 2.5 × 500; 2x = 250; x = 125 mL.",
+        "- 4 M HCl 125 mL; 2 M HCl 375 mL."
+      ],
+      "answer": "",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/chemistry/solutions/#sec-3"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/example-1",
+      "title": "எ.கா 2 (ஹென்றி விதி): 0.24 g வாயு 1.5 atm ல் 1 L நீரில் கரைகிறது. மாறாத வெப்பநிலையில் 6 atm ல் கரையும் அளவு?",
+      "steps": [
+        "- p1/p2 = x1/x2; 1.5/6.0 = 0.24/x2; x2 = 0.24 × 6.0/1.5 = 0.96 g/L."
+      ],
+      "answer": "",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/chemistry/solutions/#sec-3"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/example-2",
+      "title": "எ.கா 3 (ஒப்பு ஆவிஅழுத்தக் குறைவு): 2% எளிதில் ஆவியாகாத கரைபொருள் கொண்ட நீர்க்கரைசலின் ஆவிஅழுத்தம், நீரின் கொதிநிலையில், 1.004 bar; P°A = 1.013 bar. கரைபொருளின் மோலார் நிறை?",
+      "steps": [
+        "- wB = 2 g, wA = 98 g; ΔP = 1.013 – 1.004 = 0.009 bar.",
+        "- MB = (P°A × wB × MA)/(ΔP × wA) = (1.013 × 2 × 18)/(0.009 × 98) = 41.3 g mol^-1."
+      ],
+      "answer": "",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/chemistry/solutions/#sec-3"
+      }
+    },
+    {
+      "id": "11/chemistry/solutions/example-3",
+      "title": "எ.கா 4 (கொதிநிலை ஏற்றம்): 0.75 g சேர்மம் 200 g கரைப்பானில்; ΔTb = 0.15 K; Kb = 7.5 K kg mol^-1.",
+      "steps": [
+        "- M2 = (Kb × W2 × 1000)/(ΔTb × W1) = (7.5 × 0.75 × 1000)/(0.15 × 200) = 187.5 g mol^-1."
+      ],
+      "answer": "",
+      "chapter": "solutions",
+      "chapterTitle": "அலகு 9: கரைசல்கள் (Solutions)",
+      "source": {
+        "label": "வெளியிடப்பட்ட தீர்க்கப்பட்ட எடுத்துக்காட்டு",
+        "url": "/11/chemistry/solutions/#sec-3"
+      }
+    }
+  ]
+}

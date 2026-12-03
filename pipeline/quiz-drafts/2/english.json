@@ -1,0 +1,248 @@
+{
+  "id": "2/english",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "2/english/original-1",
+      "prompt": "In the story 'Too Big… Too Small…', what does Mom say Mano is just big enough to do?",
+      "options": [
+        "Go to school",
+        "Make dosa",
+        "Carry the baby to the park",
+        "Sleep in the cradle"
+      ],
+      "answer": 0,
+      "hint": "Look at what Mom tells Mano at the end of the story.",
+      "explanation": "At the end, each family member tells Mano what he is the right size for. Mom says he is just big enough to go to school. Making dosa and carrying the baby were things he was too small for, and the cradle was something he was too big for.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_1_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-2",
+      "prompt": "In the story 'The Fat Dog', whom does the fat dog run to catch?",
+      "options": [
+        "A rat",
+        "A cow",
+        "A cat",
+        "The thin king"
+      ],
+      "answer": 2,
+      "hint": "Think about the animal the dog sees while walking with the king.",
+      "explanation": "During the walk, the fat dog sees a cat and runs after it. The king then runs after the dog, and all that running makes the fat dog thin.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_1_-_2025_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-3",
+      "prompt": "Valli says we use 'an' before words that begin with the sounds of a, e, i, o, u. Which sentence is correct?",
+      "options": [
+        "I can see a apple.",
+        "I can see an apple.",
+        "I can see an dog.",
+        "I can see a egg."
+      ],
+      "answer": 1,
+      "hint": "Say the first sound of the naming word aloud before choosing.",
+      "explanation": "'Apple' begins with the vowel sound 'a', so it takes 'an'. 'Dog' begins with a consonant sound, so it takes 'a', and 'egg' begins with a vowel sound, so it needs 'an'.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_1_-_2025_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-4",
+      "prompt": "According to the song 'How Do I Feel?', what do we say when we are surprised?",
+      "options": [
+        "ha, ha, ha",
+        "boo, hoo, hoo",
+        "chew, chew, chew",
+        "wow, wow, wow"
+      ],
+      "answer": 3,
+      "hint": "Match each feeling in the song with its own sound.",
+      "explanation": "The song gives a different sound for each feeling: laughing for happy, crying for sad, eating sounds for hungry, and 'wow, wow, wow' for surprised.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_1_-_2025_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-5",
+      "prompt": "Which of these words shows the long 'e' sound using the letter cluster 'ea'?",
+      "options": [
+        "feet",
+        "meal",
+        "jeep",
+        "seed"
+      ],
+      "answer": 1,
+      "hint": "Look carefully at the two letters in the middle of each word.",
+      "explanation": "'Meal' is written with 'ea', which the lesson teaches as one way to show the long 'e' sound. The other three words use the 'ee' cluster for the same sound.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_1_-_2025_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-6",
+      "prompt": "In the poem 'Five Little Bells', what does the third bell say?",
+      "options": [
+        "Ring me slow.",
+        "Ring me fast.",
+        "Ring me soft.",
+        "Ring me loud."
+      ],
+      "answer": 2,
+      "hint": "Count the bells in the order they speak in the poem.",
+      "explanation": "The bells speak one after another: the first asks to be rung slow, the second fast, the third soft, the fourth loud, and the fifth asks to be rung all together.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_2_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-7",
+      "prompt": "In the song 'Fun in the Forest', which animals can swim?",
+      "options": [
+        "Monkeys",
+        "Parrots",
+        "Turtles",
+        "Cheetahs"
+      ],
+      "answer": 2,
+      "hint": "Each animal in the song is matched with one special action.",
+      "explanation": "The song pairs animals with what they do: monkeys jump, parrots fly, cheetahs run, and turtles swim.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_2_-_2025_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-8",
+      "prompt": "Valli and Chittu talk about names. Why do we need names?",
+      "options": [
+        "To call people",
+        "To make things bigger",
+        "To count things",
+        "To colour pictures"
+      ],
+      "answer": 0,
+      "hint": "Think about what happens when you want to speak to someone.",
+      "explanation": "In their talk, Valli explains that names are needed so we can call people. She also says people, places, animals and things all have names.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_2_-_2025_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-9",
+      "prompt": "In 'Dona’s Song', how does Dona finally learn to sing well?",
+      "options": [
+        "By listening to his mom bray",
+        "By copying the pig's grunt",
+        "By learning the horse's neigh",
+        "By asking the buffalo to snort"
+      ],
+      "answer": 0,
+      "hint": "Notice where Dona goes when he comes back home.",
+      "explanation": "Dona could not copy the sounds of his friends. At home he listens to his mother bray, practises in front of a mirror, and finds his own voice, which wins the contest.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_3_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_III_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-10",
+      "prompt": "In the story 'The See-Saw', what colour is the ant named Sam?",
+      "options": [
+        "Black",
+        "Red",
+        "Green",
+        "Brown"
+      ],
+      "answer": 1,
+      "hint": "The story gives each ant a different colour.",
+      "explanation": "The story tells us Sam is the red ant and Tom is the black ant, so the two friends are easy to tell apart.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_3_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_III_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-11",
+      "prompt": "Choose the correct word: We ______ happy at the party last night.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "am"
+      ],
+      "answer": 1,
+      "hint": "Check the table that shows which words go with 'was' and which with 'were'.",
+      "explanation": "The lesson shows that 'we' is used with 'were' when talking about the past, as in 'We were happy'. 'Was' is used with I, he, she and it.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_3_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_III_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "2/english/original-12",
+      "prompt": "In 'A Mouse in a House', what does the mouse wear at the end of the story?",
+      "options": [
+        "A crown",
+        "Ear muffs",
+        "A gown",
+        "A cap"
+      ],
+      "answer": 1,
+      "hint": "Think about what could stop the loud 'Moooo' sound from troubling the mouse.",
+      "explanation": "The cow's loud sound follows the mouse even to the new town. In the end the mouse wears ear muffs so it can stay happy in the same house as the cow.",
+      "kind": "concept",
+      "chapter": "Class_2_English_English_English_-_Term_3_-_2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_III_VOL-I.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

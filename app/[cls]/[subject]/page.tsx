@@ -45,6 +45,7 @@ export default async function SubjectPage({ params }: Props) {
       <p className="subject-progress">
         <SubjectProgress ids={chapters.filter((x) => !x.pending).map(chapterHref)} />
       </p>
+      <Link className="button subject-play-link" href={`/play/${c.id}/${s.id}/`}>✦ இப்பாடத்தில் விளையாடு · Practice</Link>
 
       {s.books.map((b) => {
         const list = chapters.filter((ch) => ch.book.key === b.key);

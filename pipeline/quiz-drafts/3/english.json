@@ -1,0 +1,248 @@
+{
+  "id": "3/english",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "3/english/original-1",
+      "prompt": "In the song 'Rooms in our House', what is a kitchen?",
+      "options": [
+        "A place where we cook and sometimes eat",
+        "A place to sleep and sometimes read",
+        "A place to bathe and clean ourselves",
+        "A place to keep our books and bags"
+      ],
+      "answer": 0,
+      "hint": "Think of the room where Amma makes tea and food.",
+      "explanation": "The song says a kitchen is a place where we cook and sometimes eat. Sleeping and reading belong to the bedroom, and bathing belongs to the bathroom.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_1_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/3rd_Tamil & English_Term_1_Text.pdf"
+      }
+    },
+    {
+      "id": "3/english/original-2",
+      "prompt": "We cannot count things like water, sugar and oil. Which question do we ask about them?",
+      "options": [
+        "How much?",
+        "How many?",
+        "How old?",
+        "How tall?"
+      ],
+      "answer": 0,
+      "hint": "The lesson gives one question for countable things and another for things we cannot count.",
+      "explanation": "For things we cannot count, such as water, sugar and oil, we ask 'How much?'. 'How many?' is used only for things we can count, like chairs or balls.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_1_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/3rd_Tamil & English_Term_1_Text.pdf"
+      }
+    },
+    {
+      "id": "3/english/original-3",
+      "prompt": "In the story 'The Black Rat', where does the rat put the bat?",
+      "options": [
+        "In the trunk",
+        "On the hook",
+        "In the bowl",
+        "In the school bag"
+      ],
+      "answer": 0,
+      "hint": "Remember the box that was lying under the shelf.",
+      "explanation": "The story says she puts the basket near the trunk and the bat inside the trunk. The hook is for the belt, the bowl is for the bun and the school bag is for the books.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_1_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/3rd_Tamil & English_Term_1_Text.pdf"
+      }
+    },
+    {
+      "id": "3/english/original-4",
+      "prompt": "Answer the question: Where is the ant?",
+      "options": [
+        "The ant is in the hill.",
+        "The ant is in the lake.",
+        "The ant is on the moon.",
+        "The ant is in the trunk."
+      ],
+      "answer": 0,
+      "hint": "Ants make their home in a small mound of soil.",
+      "explanation": "The lesson gives the model answer 'The ant is in the hill.' This shows how we answer 'Where...?' questions about insects.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_1_-_2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/3rd_Tamil & English_Term_1_Text.pdf"
+      }
+    },
+    {
+      "id": "3/english/original-5",
+      "prompt": "Fill in the blank: This is ____ elephant.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "many"
+      ],
+      "answer": 0,
+      "hint": "Listen to the first sound of the word that comes after the blank.",
+      "explanation": "We use 'an' before a word that begins with a vowel sound, and 'elephant' begins with the vowel sound e. So the sentence is 'This is an elephant.'",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_1_-_2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/3rd_Tamil & English_Term_1_Text.pdf"
+      }
+    },
+    {
+      "id": "3/english/original-6",
+      "prompt": "In 'The Coconut Grove', why did Iniya's father give her a smaller basket?",
+      "options": [
+        "So that they take only as many fish as fit inside it",
+        "So that she could carry her school books",
+        "So that she could store coconut shells",
+        "So that she could carry water from the lake"
+      ],
+      "answer": 0,
+      "hint": "Think about Iniya's worry that one day there would be no fish left.",
+      "explanation": "After the mother's dream, the father decided they would catch only the fish that fit in the small basket, so that fish would be left in the lake for later.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_3_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடநூல் தளம்",
+        "url": "https://www.tntextbooks.in/"
+      }
+    },
+    {
+      "id": "3/english/original-7",
+      "prompt": "What did Iniya's mother make from the coconuts?",
+      "options": [
+        "Soap and oil",
+        "Mats and baskets",
+        "Toys and idols",
+        "Fibre packs for plants"
+      ],
+      "answer": 0,
+      "hint": "Iniya saw this when she came back from school one day.",
+      "explanation": "The story says Iniya was happy to find her mother making soap and oil from coconuts. The toys, idols and fibre packs were made by Iniya herself when she grew older.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_3_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடநூல் தளம்",
+        "url": "https://www.tntextbooks.in/"
+      }
+    },
+    {
+      "id": "3/english/original-8",
+      "prompt": "At the end of the tree story, what did the king decide to build his palace with?",
+      "options": [
+        "Rocks",
+        "Wood from the big tree",
+        "Leaves and branches",
+        "Sand from the river"
+      ],
+      "answer": 0,
+      "hint": "The king changed his mind after his dream and wanted to save the tree.",
+      "explanation": "The king felt bad for the tree and said he would not cut it. Instead, he decided to build his palace with rocks.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_3_-_2025_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடநூல் தளம்",
+        "url": "https://www.tntextbooks.in/"
+      }
+    },
+    {
+      "id": "3/english/original-9",
+      "prompt": "The tree angel asked the king to cut the tree in three parts. Which order did the angel give?",
+      "options": [
+        "First the leaves, then the branches, then the trunk",
+        "First the trunk, then the branches, then the leaves",
+        "First the branches, then the leaves, then the trunk",
+        "First the roots, then the trunk, then the leaves"
+      ],
+      "answer": 0,
+      "hint": "The angel wanted the birds and small trees to stay safe as the tree fell.",
+      "explanation": "The angel said to cut the leaves first, then the branches and finally the trunk, so that the tree would fall in parts and some birds and small trees would survive.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_3_-_2025_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடநூல் தளம்",
+        "url": "https://www.tntextbooks.in/"
+      }
+    },
+    {
+      "id": "3/english/original-10",
+      "prompt": "In the sentence 'The judge is a gem of a person', which word has the letter cluster 'dge'?",
+      "options": [
+        "judge",
+        "gem",
+        "person",
+        "the"
+      ],
+      "answer": 0,
+      "hint": "Look for the word where the g sound is spelled with three letters together.",
+      "explanation": "The word 'judge' contains the cluster 'dge', which gives the same sound as 'g' in 'gem'. The lesson lists bridge and judge as examples of the 'dge' sound.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_3_-_2025_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடநூல் தளம்",
+        "url": "https://www.tntextbooks.in/"
+      }
+    },
+    {
+      "id": "3/english/original-11",
+      "prompt": "In the poem 'Breezy Beach', what does the boy use to decorate his sand castle?",
+      "options": [
+        "Shells",
+        "Dark clouds",
+        "Small fish",
+        "Blue waves"
+      ],
+      "answer": 0,
+      "hint": "He picks up things lying on the sand near the sea.",
+      "explanation": "The poem says he builds a castle on the sand and decorates it with the shells in his hand.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_3_-_2025_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடநூல் தளம்",
+        "url": "https://www.tntextbooks.in/"
+      }
+    },
+    {
+      "id": "3/english/original-12",
+      "prompt": "Choose the correct past form of the action word 'sing'.",
+      "options": [
+        "sang",
+        "sings",
+        "sung",
+        "singing"
+      ],
+      "answer": 0,
+      "hint": "Use the table of action word forms and look at the 'Past' column.",
+      "explanation": "The table shows sing, sings, sang, sung, singing. The past form is 'sang', so we say 'I sang a song in the morning.' 'Sung' is the past participle form.",
+      "kind": "concept",
+      "chapter": "Class_3_English_English_English_-_Term_3_-_2025_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடநூல் தளம்",
+        "url": "https://www.tntextbooks.in/"
+      }
+    }
+  ],
+  "examples": []
+}

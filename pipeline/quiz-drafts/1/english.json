@@ -1,0 +1,248 @@
+{
+  "id": "1/english",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "1/english/original-1",
+      "prompt": "Valli introduces her pet in the lesson 'My Pet'. What is the name of her pet?",
+      "options": [
+        "Daisy",
+        "Chittu",
+        "Butterfly",
+        "Meenu"
+      ],
+      "answer": 1,
+      "hint": "Look at the very first lines where Valli points to her pet and names it.",
+      "explanation": "Valli says her own name first and then shows her pet, calling it Chittu. Daisy is the flower she talks to, and Butterfly is another thing she meets on her way.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_1_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-2",
+      "prompt": "In the lesson, the letter I is taught with a word. Which word is used for I?",
+      "options": [
+        "Hen",
+        "Goat",
+        "Ink pot",
+        "Fan"
+      ],
+      "answer": 2,
+      "hint": "Say the letter I aloud and think of the thing you write with that starts with that sound.",
+      "explanation": "The book teaches each letter with a picture word. For I it uses 'ink pot', which begins with the letter I. Hen, goat and fan are used for H, G and F.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_1_-_2025_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-3",
+      "prompt": "During circle time, the children stand in a circle. What do they pass to one another?",
+      "options": [
+        "A ball",
+        "A book",
+        "A kite",
+        "A bat"
+      ],
+      "answer": 0,
+      "hint": "After the passing stops, the teacher asks who has that thing.",
+      "explanation": "In the circle time activity children pass a ball around. When the passing stops, the class says that the child holding the ball 'has the ball'.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_1_-_2025_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-4",
+      "prompt": "Nila talks about her family. What does Nila call her father?",
+      "options": [
+        "Amma",
+        "Appa",
+        "Meenu",
+        "Mary"
+      ],
+      "answer": 1,
+      "hint": "Nila uses a Tamil word at home for her father, and a different one for her mother.",
+      "explanation": "Nila says she calls her father Appa and her mother Amma. Meenu is her sister's name and Mary is her friend.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_1_-_2025_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-5",
+      "prompt": "A baby hen has a special name in the lesson. What is the young one of a hen called?",
+      "options": [
+        "Calf",
+        "Kid",
+        "Chick",
+        "Foal"
+      ],
+      "answer": 2,
+      "hint": "Think of the fluffy little baby that follows the hen.",
+      "explanation": "The lesson pairs each animal with its young one. The hen's baby is a chick. A calf belongs to the elephant, a kid to the goat and a foal to the zebra.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_1_-_2025_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-6",
+      "prompt": "Which small letter matches the capital letter G?",
+      "options": [
+        "h",
+        "g",
+        "b",
+        "o"
+      ],
+      "answer": 1,
+      "hint": "Capital and small letters of the same letter look alike in shape for this one.",
+      "explanation": "Every capital letter has one matching small letter. The small letter for capital G is g. The letters h, b and o match H, B and O.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_2_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-7",
+      "prompt": "At the feast in the jungle, what is made using lemons?",
+      "options": [
+        "Juice",
+        "Halwa",
+        "Sambar",
+        "Payasam"
+      ],
+      "answer": 0,
+      "hint": "Lemons are sour and are squeezed to make something you drink.",
+      "explanation": "The animal with lemons says it will make juice. Halwa is made from carrots, sambar from brinjals and payasam from mangoes.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_2_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-8",
+      "prompt": "What did Kavya's aunt give her?",
+      "options": [
+        "A bicycle",
+        "A boat",
+        "A train",
+        "An aeroplane"
+      ],
+      "answer": 3,
+      "hint": "It is the toy that later takes her flying over the city in her dream.",
+      "explanation": "Kavya's aunt gifted her an aeroplane, and she loved playing with it all the time. In her dream it flew with her over trains and boats.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_2_-_2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-9",
+      "prompt": "According to the road safety rules, what should we do before crossing the road?",
+      "options": [
+        "Look right and left",
+        "Run across quickly",
+        "Play on the road",
+        "Board a moving train"
+      ],
+      "answer": 0,
+      "hint": "You must check both sides for vehicles first.",
+      "explanation": "The lesson says we should look right and left before crossing so that we can see any vehicles coming. Playing on the road or getting into a moving train is unsafe.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_2_-_2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-10",
+      "prompt": "At the baby eagle's get-together, which bird says 'Hoot… Hoot… Hoot'?",
+      "options": [
+        "Crow",
+        "Owl",
+        "Duck",
+        "Hen"
+      ],
+      "answer": 1,
+      "hint": "This bird is awake at night and makes a long, deep call.",
+      "explanation": "Each bird comes with its own sound. The owl says 'Hoot'. The crow says 'Caw', the duck says 'Quack' and the hen says 'Cluck'.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_3_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_III_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-11",
+      "prompt": "In the daily routine sentences, when do you have lunch?",
+      "options": [
+        "In the morning",
+        "In the afternoon",
+        "In the evening",
+        "At night"
+      ],
+      "answer": 1,
+      "hint": "Lunch is the meal eaten in the middle part of the day.",
+      "explanation": "The lesson says 'I have lunch in the afternoon.' Morning is for waking up and brushing teeth, evening is for playing and night is for sleeping.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_3_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_III_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "1/english/original-12",
+      "prompt": "On a rainy day, what do the children make to sail in the puddle?",
+      "options": [
+        "Paper boats",
+        "Kites",
+        "Tops",
+        "Balloons"
+      ],
+      "answer": 0,
+      "hint": "It is folded from paper and floats on water.",
+      "explanation": "In the story 'A Rainy Day', the children sit outside and make paper boats to sail in the puddles formed by the rain.",
+      "kind": "concept",
+      "chapter": "Class_1_English_English_English_-_Term_3_-_2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_III_VOL-I.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

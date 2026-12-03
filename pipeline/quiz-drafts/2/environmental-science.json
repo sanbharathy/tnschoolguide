@@ -1,0 +1,228 @@
+{
+  "id": "2/environmental-science",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "2/environmental-science/original-1",
+      "prompt": "பாலைவனத்தில் பயணம் செய்ய உதவுவதால் 'பாலைவனக் கப்பல்' என்று அழைக்கப்படும் விலங்கு எது?",
+      "options": [
+        "யானை",
+        "ஒட்டகம்",
+        "குதிரை",
+        "கழுதை"
+      ],
+      "answer": 1,
+      "hint": "மணல் நிறைந்த வெப்பமான பகுதியில் மக்கள் எந்த விலங்கின் மீது பயணம் செய்வார்கள் என்று பாடத்தில் படித்தோம்?",
+      "explanation": "பாலைவனத்தில் மணல் மேடுகளுக்கு இடையே பயணம் செய்ய ஒட்டகமே பயன்படுகிறது. நீரும் உணவும் குறைவாகக் கிடைக்கும் அந்த இடத்தில் அது உதவுவதால், கப்பல் போல சுமை தாங்கிச் செல்வதைக் குறிக்கும் வகையில் அது 'பாலைவனக் கப்பல்' எனப்படுகிறது.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_1_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/environmental-science/original-2",
+      "prompt": "கீழே கொடுக்கப்பட்டுள்ள நீர்நிலைகளில் எதன் நீர் உவர்ப்பாக (உப்புச் சுவையுடன்) இருக்கும்?",
+      "options": [
+        "ஆற்று நீர்",
+        "குளத்து நீர்",
+        "கடல் நீர்",
+        "மழை நீர்"
+      ],
+      "answer": 2,
+      "hint": "எந்த நீர்நிலையிலிருந்து நாம் உப்பைப் பெறுகிறோம் என்று நினைவுகூர்ந்து பார்.",
+      "explanation": "கடல் மிக அதிக அளவு நீரைக் கொண்ட பெரிய நீர்நிலை; அதன் நீர் உவர்ப்பானது. அந்த உப்புச் சுவையுள்ள நீரிலிருந்தே நாம் உப்பைப் பெறுகிறோம். ஆறு, குளம், மழை நீர் ஆகியவை உப்புச் சுவையற்றவை.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_1_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/environmental-science/original-3",
+      "prompt": "நமது உடலின் மிகப் பெரிய புலன் உறுப்பு எது?",
+      "options": [
+        "கண்",
+        "நாக்கு",
+        "காது",
+        "தோல்"
+      ],
+      "answer": 3,
+      "hint": "உடல் முழுவதும் பரவி, தொடுதல் மூலம் உணர உதவும் உறுப்பை எண்ணிப் பார்.",
+      "explanation": "தோல் உடல் முழுவதும் பரவியிருப்பதால் அதுவே மிகப் பெரிய புலன் உறுப்பு ஆகும். இது சொரசொரப்பு, மென்மை, சூடு, குளிர்ச்சி போன்றவற்றைத் தொட்டு உணர உதவுகிறது.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_1_-_2025_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/environmental-science/original-4",
+      "prompt": "மல்லிகைப் பூவின் நறுமணத்தை உணர நாம் எந்தப் புலன் உறுப்பைப் பயன்படுத்துகிறோம்?",
+      "options": [
+        "காது",
+        "நாக்கு",
+        "மூக்கு",
+        "தோல்"
+      ],
+      "answer": 2,
+      "hint": "வாசனையை உணரும் வேலையை எந்த உறுப்பு செய்கிறது என்று புலன் உறுப்புகளின் பட்டியலை நினைவுகூர்க.",
+      "explanation": "விரும்பத்தக்க மற்றும் விரும்பத்தகாத வாசனைகளை உணரும் பணி நுகர்தல் ஆகும்; அதை மூக்கு செய்கிறது. எனவே பூவின் மணத்தை அறிய மூக்கைப் பயன்படுத்துகிறோம்.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_1_-_2025_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/environmental-science/original-5",
+      "prompt": "தாவரத்திற்குத் தேவையான உணவைத் தயாரிக்கும் தாவரப் பகுதி எது?",
+      "options": [
+        "வேர்",
+        "இலை",
+        "மலர்",
+        "கனி"
+      ],
+      "answer": 1,
+      "hint": "பெரும்பாலும் பச்சை நிறத்தில், தண்டிலிருந்து வளரும் பகுதி எது?",
+      "explanation": "இலைகள் தண்டிலிருந்து வளர்பவை, பெரும்பாலும் பச்சை நிறத்தில் இருப்பவை. அவைதாம் தாவரத்திற்குத் தேவையான உணவைத் தயாரிக்கின்றன. வேர் தாவரத்தை மண்ணில் ஊன்றி நிற்க உதவுகிறது; மலர் பூச்சிகளைக் கவர்கிறது; கனி விதைகளைக் கொண்டிருக்கும்.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_1_-_2025_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/environmental-science/original-6",
+      "prompt": "பசுவின் இளம் உயிரி எவ்வாறு அழைக்கப்படுகிறது?",
+      "options": [
+        "ஆட்டுக்குட்டி",
+        "குதிரைக்குட்டி",
+        "கழுதைக் குட்டி",
+        "கன்றுக்குட்டி"
+      ],
+      "answer": 3,
+      "hint": "மாட்டுத் தொழுவத்தில் பசுவுடன் இருக்கும் அதன் குட்டியின் பெயரை நினைவுகூர்க.",
+      "explanation": "பசு பால் தருகிறது; அதன் சாணம் உரமாகவும் எரிபொருளாகவும் பயன்படுகிறது. பசுவின் இளம் உயிரி கன்றுக்குட்டி என அழைக்கப்படுகிறது. மற்ற பெயர்கள் வெள்ளாடு, குதிரை, கழுதை ஆகியவற்றின் குட்டிகளைக் குறிக்கும்.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_1_-_2025_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "2/environmental-science/original-8",
+      "prompt": "நம் பார்வைத்திறனை அதிகரிக்க உதவும் உணவுப் பொருள் எது?",
+      "options": [
+        "பீட்சா",
+        "மிட்டாய்",
+        "நொறுக்குத் தீனி",
+        "கேரட்"
+      ],
+      "answer": 3,
+      "hint": "சத்தான உணவு வகைகளுள் ஒன்றான இந்தக் காய்கறி மாலைக்கண் நோயைத் தடுக்கும்.",
+      "explanation": "கேரட்டை உண்பதால் பார்வைத்திறன் அதிகரிக்கிறது, மாலைக்கண் நோய் வராமலும் தடுக்கலாம். பீட்சா, மிட்டாய் போன்ற நொறுக்குத் தீனிகள் சுவையாக இருந்தாலும் உடல் எடையைக் கூட்டி தீங்கு விளைவிக்கும்.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_2_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "2/environmental-science/original-9",
+      "prompt": "மழைநீர் நிலத்திற்குள் உறிஞ்சப்பட்டு நிலத்தடி நீராக மாறுகிறது. அந்த நீரைப் பயன்படுத்த மக்கள் எதைத் தோண்டுகிறார்கள்?",
+      "options": [
+        "குளம்",
+        "கிணறு",
+        "ஏரி",
+        "அருவி"
+      ],
+      "answer": 1,
+      "hint": "நிலத்திற்கு அடியில் உள்ள நீரை மேலே கொண்டு வர உதவும் அமைப்பை நினைவுகூர்க.",
+      "explanation": "நிலத்தின் மீது விழும் மழைநீர் உறிஞ்சப்பட்டு நிலத்தடி நீராகிறது. அதை எடுக்க மக்கள் கிணறு, ஆழ்துளைக் கிணறு ஆகியவற்றைத் தோண்டுகிறார்கள்; அடிகுழாய் மூலமும் நீரை மேலே எடுக்கிறார்கள். குளமும் ஏரியும் தேங்கி நிற்கும் மேற்பரப்பு நீர்நிலைகள்.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_2_-_2025_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "2/environmental-science/original-10",
+      "prompt": "இந்தியா விடுதலை பெற்ற நாள் எது?",
+      "options": [
+        "ஜனவரி 26",
+        "அக்டோபர் 2",
+        "ஆகஸ்ட் 15",
+        "நவம்பர் 14"
+      ],
+      "answer": 2,
+      "hint": "சுதந்திர தினம் என்று கொண்டாடப்படும் தேசிய விழாவின் தேதியை நினைவுகூர்க.",
+      "explanation": "ஆகஸ்ட் 15 அன்று இந்தியா விடுதலை பெற்றது; அந்நாள் சுதந்திர தினமாகக் கொண்டாடப்படுகிறது. ஜனவரி 26 குடியரசு தினம், அக்டோபர் 2 காந்தி ஜெயந்தி. இவை அனைத்தும் தேசிய விழாக்கள்.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_2_-_2025_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "2/environmental-science/original-11",
+      "prompt": "இரவு வானத்தில் நிலா எவ்வாறு ஒளிர்கிறது?",
+      "options": [
+        "தானாகவே ஒளிர்கிறது",
+        "சூரியனிடமிருந்து ஒளியைப் பெற்று ஒளிர்கிறது",
+        "மேகங்களின் ஒளியால் ஒளிர்கிறது",
+        "நட்சத்திரங்களின் ஒளியால் ஒளிர்கிறது"
+      ],
+      "answer": 1,
+      "hint": "நமக்கு மிக அருகில் உள்ள நட்சத்திரத்திடமிருந்து நிலா எதைப் பெறுகிறது என்று யோசி.",
+      "explanation": "நிலாவுக்குச் சொந்தமாக ஒளி இல்லை. அது சூரியனிடமிருந்து ஒளியைப் பெற்று ஒளிர்கிறது. சூரியன் தான் நமக்கு அருகில் உள்ள, தானாக ஒளிரும் நட்சத்திரம்.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_3_-_2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_III_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "2/environmental-science/original-12",
+      "prompt": "சிலந்தி பூச்சி வகையைச் சார்ந்தது அல்ல. அதற்குக் காரணம் என்ன?",
+      "options": [
+        "அதற்கு ஆறு கால்கள் உள்ளன",
+        "அதற்கு எட்டு கால்கள் உள்ளன",
+        "அதற்குக் கால்களே இல்லை",
+        "அதற்கு இரண்டு கால்கள் உள்ளன"
+      ],
+      "answer": 1,
+      "hint": "பூச்சிகளுக்கு இருக்கும் கால்களின் எண்ணிக்கையை ஒப்பிட்டுப் பார்.",
+      "explanation": "பூச்சிகளுக்கு ஆறு கால்கள் மட்டுமே உண்டு. சிலந்திக்கோ எட்டு கால்கள் இருப்பதால் அது பூச்சி வகையைச் சேர்ந்ததல்ல. அது ஒட்டும் தன்மையுள்ள வலையைப் பின்னி பூச்சிகளைப் பிடித்து உண்கிறது.",
+      "kind": "concept",
+      "chapter": "Class_2_Environmental_Science_Tamil_Environmental_Science_-_Term_3_-_2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_III_VOL-II_TM.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

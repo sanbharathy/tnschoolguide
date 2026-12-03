@@ -16,6 +16,7 @@ export function Header() {
         </Link>
         <nav aria-label="முதன்மை (main)" className="main-nav">
           <Link href="/11/">வகுப்பு 11</Link>
+          <Link href="/play/">விளையாடு ✦</Link>
           <Link href="/about/">பற்றி</Link>
           <Link href="/donate/" className="nav-give" aria-label="உதவுங்கள் (Donate)"><span>உதவுங்கள் </span>♥</Link>
           <FontSize />

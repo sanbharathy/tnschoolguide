@@ -1,0 +1,248 @@
+{
+  "id": "1/environmental-science",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "1/environmental-science/original-1",
+      "prompt": "நம் உடல் நலமாக இருக்க, ஒரு நாளைக்கு எத்தனை குவளை நீர் கட்டாயமாகப் பருக வேண்டும்?",
+      "options": [
+        "ஒன்று முதல் இரண்டு குவளை",
+        "ஆறு முதல் எட்டு குவளை",
+        "பதினைந்து முதல் இருபது குவளை",
+        "இருபது முதல் முப்பது குவளை"
+      ],
+      "answer": 1,
+      "hint": "பாடத்தில் நீர் பருகுவதற்கான அளவு சொல்லப்பட்டுள்ளது; அதை நினைவுபடுத்து.",
+      "explanation": "உடல் நலத்துக்கு நீர் அவசியம். ஒரு நாளைக்கு ஆறு முதல் எட்டு குவளை நீர் பருக வேண்டும் என்று பாடம் கூறுகிறது.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_2_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-2",
+      "prompt": "உணவின் சுவையை அதிகரிக்க உதவுபவை எவை?",
+      "options": [
+        "அரிசி, கோதுமை, பருப்பு",
+        "பால், தயிர், வெண்ணெய்",
+        "உப்பு, சர்க்கரை, நறுமணப் பொருள்கள்",
+        "பழங்கள், காய்கறிகள், பூக்கள்"
+      ],
+      "answer": 2,
+      "hint": "சமையலில் சுவை கூட்ட சிறிதளவு சேர்க்கப்படும் பொருள்களை எண்ணிப் பார்.",
+      "explanation": "உப்பு, சர்க்கரை மற்றும் நறுமணப் பொருள்கள் சேர்ப்பதால் உணவின் சுவை கூடுகிறது என்று பாடப்பகுதி கூறுகிறது.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_2_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-3",
+      "prompt": "அரிசியின் பயணம் எதிலிருந்து தொடங்குகிறது?",
+      "options": [
+        "விவசாயி நிலத்தை உழுவதிலிருந்து",
+        "கடைக்காரர் அரிசியை விற்பதிலிருந்து",
+        "அம்மா சமையலறையில் சமைப்பதிலிருந்து",
+        "நாம் தட்டில் உணவை உண்பதிலிருந்து"
+      ],
+      "answer": 0,
+      "hint": "உணவு நம் தட்டுக்கு வருவதற்கு முன் வயலில் நடக்கும் முதல் வேலையை நினை.",
+      "explanation": "அரிசி உற்பத்தியின் முதல் படி விவசாயி நிலத்தை உழுது பயிரிடுவது. அங்கிருந்தே அரிசியின் பயணம் ஆரம்பமாகிறது.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_2_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-4",
+      "prompt": "ஏரி, குளம், கிணறு, ஆறு ஆகியவற்றிற்கு முக்கிய ஆதார வளம் எது?",
+      "options": [
+        "காற்று",
+        "மணல்",
+        "வெயில்",
+        "மழை"
+      ],
+      "answer": 3,
+      "hint": "வானிலிருந்து பொழிந்து நீர்நிலைகளை நிரப்புவது எது?",
+      "explanation": "மழையே ஏரி, குளம், கிணறு, ஆறு போன்ற நீர்நிலைகளின் முக்கிய ஆதாரம். மழை பெய்வதால் இவை நீரால் நிரம்புகின்றன.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_2_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-5",
+      "prompt": "ஒரு கிண்ணத்தில் பனிக்கட்டியை எடுத்து பத்து நிமிடம் அப்படியே வைத்திருந்தால் என்ன மாற்றம் நிகழும்?",
+      "options": [
+        "பனிக்கட்டி கல்லாக மாறும்",
+        "பனிக்கட்டி மெதுவாக உருகி நீராக மாறும்",
+        "பனிக்கட்டி மணலாக மாறும்",
+        "பனிக்கட்டி இரட்டிப்பு அளவாக பெரிதாகும்"
+      ],
+      "answer": 1,
+      "hint": "குளிர்ந்த கட்டி சாதாரண அறையில் வைத்தால் அதன் நிலை எப்படி மாறும் என்று யோசி.",
+      "explanation": "சிறிது நேரம் வெளியே வைத்தால் பனிக்கட்டி உருகி நீராக மாறுகிறது. இதைத் தொட்டுப் பார்த்தும் உணரலாம்.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_2_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-6",
+      "prompt": "பொங்கல் திருநாளை நாம் எத்தனை நாள்கள் கொண்டாடுகிறோம்?",
+      "options": [
+        "இரண்டு நாள்கள்",
+        "மூன்று நாள்கள்",
+        "நான்கு நாள்கள்",
+        "ஆறு நாள்கள்"
+      ],
+      "answer": 2,
+      "hint": "போகி முதல் காணும் பொங்கல் வரை ஒவ்வொரு நாளாக எண்ணிப் பார்.",
+      "explanation": "பொங்கல் நான்கு நாள்கள் கொண்டாடப்படுகிறது - போகி, தைப்பொங்கல், மாட்டுப்பொங்கல், காணும் பொங்கல்.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_2_-_2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-7",
+      "prompt": "போகி நாளில் வீட்டைச் சுத்தம் செய்யும்போது, எவற்றை எரிப்பதைத் தவிர்க்க வேண்டும்?",
+      "options": [
+        "டயர் மற்றும் நெகிழிப் பொருட்கள்",
+        "காய்ந்த இலைகள்",
+        "பழைய துணிகள்",
+        "பழைய காகிதங்கள்"
+      ],
+      "answer": 0,
+      "hint": "எரிக்கும்போது புகையால் காற்று அழுக்காகும் பொருள்களை தேர்வு செய்.",
+      "explanation": "டயர், நெகிழி (பிளாஸ்டிக்) பொருட்களை எரித்தால் காற்று மாசடைகிறது. எனவே அவற்றை எரிக்காமல் இருப்பதே நல்லது.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_2_-_2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-8",
+      "prompt": "மணல் எதிலிருந்து உருவாகிறது?",
+      "options": [
+        "மரங்கள் வெட்டப்படுவதால்",
+        "நீர் உறைவதால்",
+        "இலைகள் காய்வதால்",
+        "பாறைகள் சிதைவதால்"
+      ],
+      "answer": 3,
+      "hint": "பெரிய கடினமான கற்கள் நீண்ட காலமாக உடைந்து சிறிதாகும் செயலை நினை.",
+      "explanation": "பாறைகள் சிதைந்து உடைந்து, பல ஆண்டுகளுக்குப் பிறகு மணலாக மாறுகின்றன.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_3_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_III_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-9",
+      "prompt": "உலோகம் எப்படிப்பட்ட பொருள்?",
+      "options": [
+        "மென்மையான, மங்கலான பொருள்",
+        "கடினமான, பளபளப்பான பொருள்",
+        "நுரை போன்ற, இலேசான பொருள்",
+        "திரவமான, ஒட்டும் பொருள்"
+      ],
+      "answer": 1,
+      "hint": "மிதிவண்டியின் உடலைத் தொட்டுப் பார்த்தால் எப்படி இருக்கும்?",
+      "explanation": "உலோகம் கடினமாகவும் பளபளப்பாகவும் இருக்கும். மிதிவண்டி போன்ற பல அன்றாடப் பொருள்கள் உலோகத்தால் ஆனவை.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_3_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_III_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-10",
+      "prompt": "சக்கரம் கண்டுபிடிக்கப்பட்ட பிறகு, மனிதன் சக்கரத்தைப் பயன்படுத்தி உருவாக்கியது எது?",
+      "options": [
+        "மகிழுந்து",
+        "தொடர்வண்டி",
+        "வண்டி",
+        "பேருந்து"
+      ],
+      "answer": 2,
+      "hint": "விலங்குகளைப் பூட்டி இழுக்கப்பட்ட முதல் ஊர்தியை நினைவுபடுத்து.",
+      "explanation": "சக்கரம் கண்டுபிடிக்கப்பட்ட பிறகு மனிதன் வண்டியை உருவாக்கினான்; பின்னர் குதிரை, காளை, கழுதை போன்ற விலங்குகளை வண்டிகளில் பூட்டிப் பயன்படுத்தினர்.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_3_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_III_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-11",
+      "prompt": "நிலவு (சந்திரன்) எப்படி ஒளி பெறுகிறது?",
+      "options": [
+        "சூரியனிடமிருந்து ஒளியைப் பெறுகிறது",
+        "தனக்கே சொந்த ஒளி உள்ளது",
+        "மின்விளக்கின் ஒளியைப் பெறுகிறது",
+        "மேகங்களிடமிருந்து ஒளியைப் பெறுகிறது"
+      ],
+      "answer": 0,
+      "hint": "நிலவுக்கு சொந்த வெளிச்சம் உண்டா என்று பாடத்தில் பேசப்படுகிறது.",
+      "explanation": "நிலவுக்கு சுய ஒளி இல்லை. அது சூரியனிடமிருந்து ஒளியைப் பெறுவதால் மட்டும் வெளிச்சமாகத் தெரிகிறது.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_3_-_2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_III_VOL-II_TM.pdf"
+      }
+    },
+    {
+      "id": "1/environmental-science/original-12",
+      "prompt": "குளிர்காலத்தில் உடலைக் கதகதப்பாக வைத்துக்கொள்ள எந்த ஆடையை அணிகிறோம்?",
+      "options": [
+        "பருத்தி ஆடை",
+        "நீர்புகா மேலாடை",
+        "பள்ளி சீருடை",
+        "கம்பளி ஆடை"
+      ],
+      "answer": 3,
+      "hint": "குளிர் அதிகமாக இருக்கும்போது உடலை வெப்பமாக வைக்கும் ஆடை எது?",
+      "explanation": "குளிர்காலத்தில் குளிர் அதிகமாக இருப்பதால், உடலை கதகதப்பாக வைக்க கம்பளி ஆடைகளை அணிகிறோம்.",
+      "kind": "concept",
+      "chapter": "Class_1_Environmental_Science_Tamil_Environmental_Science_-_Term_3_-_2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "சூழ்நிலையியல் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_III_VOL-II_TM.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

@@ -1,0 +1,248 @@
+{
+  "id": "12/computer-applications",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "12/computer-applications/original-1",
+      "prompt": "பல்லூடகம் (Multimedia) என்பது எந்தக் கூறுகள் அடங்கிய கணினி தழுவிய வழங்குமுறை?",
+      "options": [
+        "உரை மற்றும் எண்கள் மட்டும்",
+        "ஒலி மற்றும் ஒளி மட்டும்",
+        "உரை, நிழற்படம், அசைவுப்படம், ஒலி, ஒளி காட்சிகள்",
+        "நிழற்படம் மற்றும் அட்டவணைகள் மட்டும்"
+      ],
+      "answer": 2,
+      "hint": "‘பல’ + ‘ஊடகம்’ என்ற சொற்பிரிவை நினைவில் கொள்ளுங்கள்; பல வகை ஊடகங்கள் இணைவதே இதன் அடிப்படை.",
+      "explanation": "பல்லூடகம் என்பது ஒற்றை ஊடகம் அல்ல; உரை, படம், அசைவுப்படம், ஒலி, ஒளி ஆகிய பல ஊடகக் கூறுகளை ஒருங்கிணைத்து கணினி வழியாக வழங்கும் முறையாகும். எனவே அனைத்து கூறுகளையும் உள்ளடக்கிய தேர்வே சரியானது.",
+      "kind": "concept",
+      "chapter": "multimedia",
+      "chapterTitle": "பல்லூடகம்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · பல்லூடகம்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-2",
+      "prompt": "GIF வடிவம், அதன் வண்ண மதிப்பை அடையாளம் காண எத்தனை பிட் வண்ண தேடல் அட்டவணையைப் பயன்படுத்துகிறது?",
+      "options": [
+        "4 பிட்",
+        "8 பிட்",
+        "16 பிட்",
+        "24 பிட்"
+      ],
+      "answer": 1,
+      "hint": "குறைந்த எண்ணிக்கையிலான வண்ணங்களைக் கொண்ட வரைகலைக்கு ஏற்ற வடிவம் என்பதை நினைவுபடுத்துங்கள்.",
+      "explanation": "GIF குறுக்கப்பட்ட நிழற்பட வடிவம்; அது 8 பிட் வண்ண தேடல் அட்டவணையைப் பயன்படுத்துகிறது. இதனால்தான் குறைவான வண்ணங்கள் கொண்ட வரைகலைக்கும் பின்னணிகளுக்கும் இது பொருத்தமாக உள்ளது.",
+      "kind": "concept",
+      "chapter": "multimedia",
+      "chapterTitle": "பல்லூடகம்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · பல்லூடகம்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-3",
+      "prompt": "இழப்புடைய குறுக்க நுட்பத்தைப் (lossy compression) பயன்படுத்தும் நிழற்பட வடிவம் எது?",
+      "options": [
+        "TIFF",
+        "BMP",
+        "DIB",
+        "JPEG"
+      ],
+      "answer": 3,
+      "hint": "குறுக்கம் இல்லாத வடிவங்களை நீக்கிவிட்டு, தரவு இழப்புடன் அளவைக் குறைக்கும் பொதுவான வடிவத்தைத் தேர்வு செய்யுங்கள்.",
+      "explanation": "JPEG பொதுவாகப் பயன்படுத்தப்படும் வடிவம்; அது இழப்புடைய குறுக்க நுட்பத்தைப் பயன்படுத்துகிறது. BMP குறுக்கமற்றது, DIB என்பது BMP போன்றது, TIFF உயர்தர வெளியீட்டுக்கு உரியது.",
+      "kind": "concept",
+      "chapter": "multimedia",
+      "chapterTitle": "பல்லூடகம்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · பல்லூடகம்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-4",
+      "prompt": "PHP இல் ஒரு செயற்கூறின் பெயர் எதனுடன் தொடங்க வேண்டும்?",
+      "options": [
+        "ஒரு எழுத்து அல்லது அடிக்கீறு (underscore)",
+        "ஒரு எண்",
+        "டாலர் குறி",
+        "ஒரு காற்புளி"
+      ],
+      "answer": 0,
+      "hint": "செயற்கூறின் பெயர் எழுத்துவடிவுணர்வு அற்றது என்ற குறிப்பையும் சேர்த்து நினைவில் கொள்ளுங்கள்.",
+      "explanation": "PHP செயற்கூறின் பெயர் ஒரு எழுத்திலோ அல்லது அடிக்கீற்றிலோ (underscore) தொடங்க வேண்டும்; எண்ணில் தொடங்கக் கூடாது. மேலும் பெயர் எழுத்துவடிவுணர்வு அற்றது (not case sensitive).",
+      "kind": "concept",
+      "chapter": "functions-and-arrays-in-php",
+      "chapterTitle": "PHP செயற்கூறுகள் மற்றும் அணிகள்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · PHP செயற்கூறுகள் மற்றும் அணிகள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-5",
+      "prompt": "PHP இல் ஒவ்வொரு செயற்கூறையும் தனித்தனியாகச் சோதிக்க முடிவதால் முழு நிரலையும் எளிதாகப் பிழை திருத்த முடிகிறது. இது செயற்கூறு பயன்பாட்டின் எந்த நன்மை?",
+      "options": [
+        "குறிமுறை மறுபயனாக்கம்",
+        "தொகுதிகளாகப் பிரித்தல்",
+        "சோதித்தல் மற்றும் பிழை திருத்துதல்",
+        "கோப்பு அளவைக் குறைத்தல்"
+      ],
+      "answer": 2,
+      "hint": "கேள்வியில் உள்ள ‘சோதித்தல்’, ‘பிழை திருத்தல்’ சொற்களுடன் பொருந்தும் நன்மையைத் தேடுங்கள்.",
+      "explanation": "செயற்கூறுகள் தனித்தனி அலகுகளாக இருப்பதால் ஒவ்வொன்றையும் தனித்துச் சோதிக்க முடிகிறது; இதனால் முழு நிரலையும் சோதிப்பதும் பிழை நீக்குவதும் எளிதாகிறது. இது Testing and Debugging என்ற நன்மையாகும்.",
+      "kind": "concept",
+      "chapter": "functions-and-arrays-in-php",
+      "chapterTitle": "PHP செயற்கூறுகள் மற்றும் அணிகள்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · PHP செயற்கூறுகள் மற்றும் அணிகள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-6",
+      "prompt": "PHP இல் பயனர் வரையறுக்கும் செயற்கூறின் அறிவிப்பு எந்தச் சிறப்புச் சொல்லுடன் தொடங்க வேண்டும்?",
+      "options": [
+        "define",
+        "function",
+        "procedure",
+        "sub"
+      ],
+      "answer": 1,
+      "hint": "அந்தச் சிறப்புச் சொல்லுக்குப் பிறகு செயற்கூறின் பெயரும் பிறை அடைப்புக்குறிகளும் இடம்பெறும்.",
+      "explanation": "பயனர் வரையறுக்கும் செயற்கூறு ‘function’ என்ற சிறப்புச் சொல்லால் தொடங்கி, பின்னர் செயற்கூறின் பெயரும் பிறை அடைப்புக்குறைகளும் வரும்; செயல்படுத்த வேண்டிய குறிமுறை நெளிவு அடைப்புக்குறிகளுக்குள் இருக்கும்.",
+      "kind": "concept",
+      "chapter": "functions-and-arrays-in-php",
+      "chapterTitle": "PHP செயற்கூறுகள் மற்றும் அணிகள்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · PHP செயற்கூறுகள் மற்றும் அணிகள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-7",
+      "prompt": "mysqli_connect() செயற்கூறு தரவுத்தள சேவையகத்துடன் இணைப்பை ஏற்படுத்த எத்தனை அளபுருக்களைக் கொண்டுள்ளது?",
+      "options": [
+        "இரண்டு",
+        "மூன்று",
+        "ஐந்து",
+        "நான்கு"
+      ],
+      "answer": 3,
+      "hint": "சேவையகப் பெயர், பயனர் பெயர், கடவுச்சொல், தரவுத்தளப் பெயர் ஆகியவற்றை எண்ணிப் பாருங்கள்.",
+      "explanation": "இணைப்பை ஏற்படுத்த சேவையகப் பெயர், பயனர் பெயர், கடவுச்சொல், தரவுத்தளப் பெயர் என நான்கு அளபுருக்கள் தேவைப்படுகின்றன. எனவே சரியான எண்ணிக்கை நான்கு.",
+      "kind": "concept",
+      "chapter": "connecting-mysql-with-php",
+      "chapterTitle": "PHP உடன் மை எஸ் கியூ எல் ஐ இணைத்தல்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · PHP உடன் மை எஸ் கியூ எல் ஐ இணைத்தல்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-8",
+      "prompt": "PHP–MySQL இணைப்பு நிரல் துணுக்கில் பயன்படுத்தப்படும் servername என்ற மாறி எதைக் குறிக்கிறது?",
+      "options": [
+        "தரவுத்தள சேவையகத்தின் IP முகவரி",
+        "தரவுத்தள சேவையகத்தின் பயனர் பெயர்",
+        "தரவுத்தள சேவையகத்தின் கடவுச்சொல்",
+        "தரவுத்தளத்தின் பெயர்"
+      ],
+      "answer": 0,
+      "hint": "இணைப்பில் ‘எந்தக் கணினி’ என்பதைக் குறிக்கும் மாறி எது என்று சிந்தியுங்கள்.",
+      "explanation": "servername மாறி சேவையகக் கணினியின் IP முகவரியைக் குறிக்கிறது (எ.கா. localhost). பயனர் பெயர், கடவுச்சொல், தரவுத்தளப் பெயர் ஆகியவை தனித்தனி மாறிகளில் கொடுக்கப்படுகின்றன.",
+      "kind": "concept",
+      "chapter": "connecting-mysql-with-php",
+      "chapterTitle": "PHP உடன் மை எஸ் கியூ எல் ஐ இணைத்தல்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · PHP உடன் மை எஸ் கியூ எல் ஐ இணைத்தல்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-9",
+      "prompt": "தனியுரிம மென்பொருள் (Proprietary Software) பற்றிய சரியான கூற்று எது?",
+      "options": [
+        "இதன் மூலக்குறிமுறை அனைவருக்கும் இலவசமாகக் கிடைக்கும்",
+        "யார் வேண்டுமானாலும் இதில் மாற்றம் செய்து விநியோகிக்கலாம்",
+        "மூலக்குறிமுறையை பயனர் பார்க்கவோ மாற்றவோ உருவாக்குபவர்கள் அனுமதிப்பதில்லை",
+        "இது எப்போதும் பலரது கூட்டு முயற்சியால் மட்டுமே உருவாக்கப்படுகிறது"
+      ],
+      "answer": 2,
+      "hint": "தனிநபர் அல்லது நிறுவனத்திற்குச் சொந்தமான மென்பொருளில் குறிமுறை யாருக்குத் தெரியும் என்பதை எண்ணிப் பாருங்கள்.",
+      "explanation": "தனியுரிம மென்பொருள் ஒரு தனிநபர் அல்லது நிறுவனத்திற்குச் சொந்தமானது; அதன் மூலக்குறிமுறையைப் பார்க்கவோ மாற்றவோ பயனருக்கு அனுமதி இல்லை. மூலக்குறிமுறையைப் பகிர்ந்து மாற்ற அனுமதிப்பது திறந்த மூல மென்பொருளின் பண்பு.",
+      "kind": "concept",
+      "chapter": "open-source-concepts",
+      "chapterTitle": "திறந்த மூல கருத்துருக்கள்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · திறந்த மூல கருத்துருக்கள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-10",
+      "prompt": "பல இந்திய மொழிகளில் வேலை செய்வதை ஆதரிக்கும் BOSS (Bharat Operating System Solutions) இயக்க அமைப்பை உருவாக்கிய இந்திய அரசமைப்பு எது?",
+      "options": [
+        "NRCFOSS",
+        "C-DAC",
+        "Apache Software Foundation",
+        "Free Software Foundation"
+      ],
+      "answer": 1,
+      "hint": "மேம்பட்ட கணினி வளர்ச்சிக்கான இந்திய மையம் என்ற அமைப்பை நினைவுபடுத்துங்கள்.",
+      "explanation": "BOSS இயக்க அமைப்பு Centre for Development of Advanced Computing (C-DAC) என்ற இந்திய அரசமைப்பால் உருவாக்கப்பட்டது; இது இந்தியாவில் திறந்த மூல மென்பொருள் பயன்பாட்டை அதிகரிக்க உதவுகிறது.",
+      "kind": "concept",
+      "chapter": "open-source-concepts",
+      "chapterTitle": "திறந்த மூல கருத்துருக்கள்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · திறந்த மூல கருத்துருக்கள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-11",
+      "prompt": "வணிக ஆவணங்களை EDI மூலம் பரிமாற்றுவதால் ஏற்படும் முக்கிய நன்மை எது?",
+      "options": [
+        "ஆவணங்கள் அனைத்தும் காகித வடிவில் அச்சிடப்படுதல்",
+        "தரவுகளை மீண்டும் தட்டச்சு செய்ய வேண்டியிருத்தல்",
+        "மனித தலையீடு மேலும் அதிகரித்தல்",
+        "பிழைகள் தவிர்க்கப்பட்டு நேரமும் பொருட் செலவும் குறைதல்"
+      ],
+      "answer": 3,
+      "hint": "முன் வரையறுக்கப்பட்ட வடிவத்தில், மனித தலையீடு குறைவாக நடைபெறும் பரிமாற்றத்தின் விளைவை எண்ணுங்கள்.",
+      "explanation": "EDI ஆவணங்கள் வழங்கல் நிறுவனத்தின் கணினியிலிருந்து நேரடியாக அனுப்பப்படுவதால், காகித தொடர்பில் ஏற்படும் பிழைகள் தவிர்க்கப்படுகின்றன; மீண்டும் தட்டச்சு செய்ய வேண்டியதில்லை என்பதால் நேரமும் செலவும் குறைகிறது.",
+      "kind": "concept",
+      "chapter": "electronic-data-interchange",
+      "chapterTitle": "மின்னணு தரவு பரிமாற்றம்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · மின்னணு தரவு பரிமாற்றம்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/computer-applications/original-12",
+      "prompt": "1968ல் அமெரிக்கப் போக்குவரத்து நிறுவனங்கள் ஒன்றாக இணைந்து EDI தரநிலைகளை உருவாக்க அமைத்த குழு எது?",
+      "options": [
+        "TDCC (Transportation Data Coordinating Committee)",
+        "EDIA (Electronic Data Interchange Association)",
+        "ANSI ASC X12",
+        "UN/EDIFACT"
+      ],
+      "answer": 0,
+      "hint": "போக்குவரத்துத் தரவுகளை ஒருங்கிணைக்கும் குழு என்ற பெயரின் பொருளைக் கவனியுங்கள்.",
+      "explanation": "1968ல் கப்பல், இரயில், விமான, சரக்குந்து நிறுவனங்கள் இணைந்து Transportation Data Coordinating Committee (TDCC) என்ற குழுவை அமைத்தன. EDIA என்ற பெயர் 1978லும், ANSI ASC X12 அதன் பின்னரும் தோன்றின.",
+      "kind": "concept",
+      "chapter": "electronic-data-interchange",
+      "chapterTitle": "மின்னணு தரவு பரிமாற்றம்",
+      "source": {
+        "label": "கணினிப் பயன்பாடுகள் · மின்னணு தரவு பரிமாற்றம்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

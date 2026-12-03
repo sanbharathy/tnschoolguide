@@ -1,0 +1,1928 @@
+[
+  {
+    "id": "10/english",
+    "cls": "10",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "English · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_English_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "10/maths",
+    "cls": "10",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "Mathematics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_Mathametics Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "10/science",
+    "cls": "10",
+    "subject": "science",
+    "ta": "அறிவியல்",
+    "en": "Science",
+    "officialBooks": [
+      {
+        "label": "Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_Science_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "10/social-science",
+    "cls": "10",
+    "subject": "social-science",
+    "ta": "சமூக அறிவியல்",
+    "en": "Social Science",
+    "officialBooks": [
+      {
+        "label": "Social Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_Social Science_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "10/tamil",
+    "cls": "10",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "Tamil · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/10th_Tamil_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/english",
+    "cls": "11",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "General English · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_General English_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/accountancy",
+    "cls": "11",
+    "subject": "accountancy",
+    "ta": "கணக்குப்பதிவியல்",
+    "en": "Accountancy",
+    "officialBooks": [
+      {
+        "label": "Accountancy · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Accountancy_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/advanced-tamil",
+    "cls": "11",
+    "subject": "advanced-tamil",
+    "ta": "சிறப்புத் தமிழ்",
+    "en": "Advanced Tamil",
+    "officialBooks": [
+      {
+        "label": "Advanced Tamil · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Advance Tamil_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/agricultural-science",
+    "cls": "11",
+    "subject": "agricultural-science",
+    "ta": "வேளாண் அறிவியல்",
+    "en": "Agricultural Science",
+    "officialBooks": [
+      {
+        "label": "Agricultural Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Agriculture_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/auditing",
+    "cls": "11",
+    "subject": "auditing",
+    "ta": "தணிக்கையியல்",
+    "en": "Auditing",
+    "officialBooks": [
+      {
+        "label": "Auditing Practical · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Auditing_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/basic-automobile-engineering",
+    "cls": "11",
+    "subject": "basic-automobile-engineering",
+    "ta": "அடிப்படை வாகனப் பொறியியல்",
+    "en": "Basic Automobile Engineering",
+    "officialBooks": [
+      {
+        "label": "Basic Automobile Engineering · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Basic Automobile Engineering_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/basic-civil-engineering",
+    "cls": "11",
+    "subject": "basic-civil-engineering",
+    "ta": "அடிப்படை கட்டடப் பொறியியல்",
+    "en": "Basic Civil Engineering",
+    "officialBooks": [
+      {
+        "label": "Basic Civil Engineering · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Basic Civil Engineering_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/basic-electrical-engineering",
+    "cls": "11",
+    "subject": "basic-electrical-engineering",
+    "ta": "அடிப்படை மின் பொறியியல்",
+    "en": "Basic Electrical Engineering",
+    "officialBooks": [
+      {
+        "label": "Basic Electrical Engineering · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Basic Electrical Engineering_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/basic-electronics-engineering",
+    "cls": "11",
+    "subject": "basic-electronics-engineering",
+    "ta": "அடிப்படை மின்னணுப் பொறியியல்",
+    "en": "Basic Electronics Engineering",
+    "officialBooks": [
+      {
+        "label": "Basic Electronic Engineering · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Basic Electronics Engineering_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/basic-mechanical-engineering",
+    "cls": "11",
+    "subject": "basic-mechanical-engineering",
+    "ta": "அடிப்படை இயந்திரப் பொறியியல்",
+    "en": "Basic Mechanical Engineering",
+    "officialBooks": [
+      {
+        "label": "Basic Mechanical Engineering · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Basic Mechanical Engineering_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/bio-botany",
+    "cls": "11",
+    "subject": "bio-botany",
+    "ta": "உயிரி தாவரவியல்",
+    "en": "Bio Botany",
+    "officialBooks": [
+      {
+        "label": "Bio-Botany · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th Bio-Botany_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/bio-chemistry",
+    "cls": "11",
+    "subject": "bio-chemistry",
+    "ta": "உயிர் வேதியியல்",
+    "en": "Bio Chemistry",
+    "officialBooks": [
+      {
+        "label": "Bio-Chemistry · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Bio-Chemistry_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/bio-zoology",
+    "cls": "11",
+    "subject": "bio-zoology",
+    "ta": "உயிரி விலங்கியல்",
+    "en": "Bio Zoology",
+    "officialBooks": [
+      {
+        "label": "Bio-Zoology · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Bio-Zoology_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/botany",
+    "cls": "11",
+    "subject": "botany",
+    "ta": "தாவரவியல்",
+    "en": "Botany",
+    "officialBooks": [
+      {
+        "label": "Botany · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Botany_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/business-mathematics-and-statistics",
+    "cls": "11",
+    "subject": "business-mathematics-and-statistics",
+    "ta": "வணிகக் கணிதம் மற்றும் புள்ளியியல்",
+    "en": "Business Mathematics and Statistics",
+    "officialBooks": [
+      {
+        "label": "Business Mathematics and Statistics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Bussiness Maths_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/chemistry",
+    "cls": "11",
+    "subject": "chemistry",
+    "ta": "வேதியியல்",
+    "en": "Chemistry",
+    "officialBooks": [
+      {
+        "label": "Chemistry (Vol I) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Chemistry_Vol-1_Tamil Medium_Text.pdf"
+      },
+      {
+        "label": "Chemistry (Vol II) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th Chemistry_Vol-2 TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/commerce",
+    "cls": "11",
+    "subject": "commerce",
+    "ta": "வணிகவியல்",
+    "en": "Commerce",
+    "officialBooks": [
+      {
+        "label": "Commerce · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Commerce_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/computer-applications",
+    "cls": "11",
+    "subject": "computer-applications",
+    "ta": "கணினிப் பயன்பாடுகள்",
+    "en": "Computer Applications",
+    "officialBooks": [
+      {
+        "label": "Computer Application · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Computer Application_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/computer-science",
+    "cls": "11",
+    "subject": "computer-science",
+    "ta": "கணினி அறிவியல்",
+    "en": "Computer Science",
+    "officialBooks": [
+      {
+        "label": "Computer Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Computer Science_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/economics",
+    "cls": "11",
+    "subject": "economics",
+    "ta": "பொருளியல்",
+    "en": "Economics",
+    "officialBooks": [
+      {
+        "label": "Economics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Economics_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/employability-skills",
+    "cls": "11",
+    "subject": "employability-skills",
+    "ta": "வேலைவாய்ப்புத் திறன்கள்",
+    "en": "Employability Skills",
+    "officialBooks": [
+      {
+        "label": "Employability Skills · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_ Employability Skill_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/food-service-management",
+    "cls": "11",
+    "subject": "food-service-management",
+    "ta": "உணவு சேவை மேலாண்மை",
+    "en": "Food Service Management",
+    "officialBooks": [
+      {
+        "label": "Food Service Management · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Food Service Management_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/general-nursing",
+    "cls": "11",
+    "subject": "general-nursing",
+    "ta": "செவிலியம்",
+    "en": "General Nursing",
+    "officialBooks": [
+      {
+        "label": "Nursing General · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_General Nursing_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/geography",
+    "cls": "11",
+    "subject": "geography",
+    "ta": "புவியியல்",
+    "en": "Geography",
+    "officialBooks": [
+      {
+        "label": "Geography · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Geography_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/history",
+    "cls": "11",
+    "subject": "history",
+    "ta": "வரலாறு",
+    "en": "History",
+    "officialBooks": [
+      {
+        "label": "History · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_History_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/home-science",
+    "cls": "11",
+    "subject": "home-science",
+    "ta": "மனையியல்",
+    "en": "Home Science",
+    "officialBooks": [
+      {
+        "label": "Home Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Home Science _TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/maths",
+    "cls": "11",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "Mathematics (Vol I) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Maths_Vol-1_Tamil Medium_Text.pdf"
+      },
+      {
+        "label": "Mathematics (Vol II) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/XIth_Maths_Vol-2_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/micro-biology",
+    "cls": "11",
+    "subject": "micro-biology",
+    "ta": "நுண்ணுயிரியல்",
+    "en": "Micro Biology",
+    "officialBooks": [
+      {
+        "label": "Micro Biology · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Micro_Biology_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/nutrition-and-dietetics",
+    "cls": "11",
+    "subject": "nutrition-and-dietetics",
+    "ta": "சத்துணவியல்",
+    "en": "Nutrition and Dietetics",
+    "officialBooks": [
+      {
+        "label": "Nutrition and Dietics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Nutrition and Dietetics_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/office-management-and-secretaryship-typography-and-computer-applications",
+    "cls": "11",
+    "subject": "office-management-and-secretaryship-typography-and-computer-applications",
+    "ta": "அலுவலக மேலாண்மை",
+    "en": "Office Management and Secretaryship & Typography and Computer Applications",
+    "officialBooks": [
+      {
+        "label": "Office Mangement and Secretaryship · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Offic Management and Secretaryship_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/physics",
+    "cls": "11",
+    "subject": "physics",
+    "ta": "இயற்பியல்",
+    "en": "Physics",
+    "officialBooks": [
+      {
+        "label": "Physics (Vol I) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Physics_Vol-1_Tamil Medium_Text.pdf"
+      },
+      {
+        "label": "Physics (Vol II) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Physics_Vol-2_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/political-science",
+    "cls": "11",
+    "subject": "political-science",
+    "ta": "அரசியல் அறிவியல்",
+    "en": "Political Science",
+    "officialBooks": [
+      {
+        "label": "Political Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Political Science TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/statistics",
+    "cls": "11",
+    "subject": "statistics",
+    "ta": "புள்ளியியல்",
+    "en": "Statistics",
+    "officialBooks": [
+      {
+        "label": "Statistics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Statistic_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/tamil",
+    "cls": "11",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "General Tamil · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Genreal Tamil.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/textiles-and-dress-designing",
+    "cls": "11",
+    "subject": "textiles-and-dress-designing",
+    "ta": "ஆடை வடிவமைப்பு",
+    "en": "Textiles and Dress Designing",
+    "officialBooks": [
+      {
+        "label": "Textile and Dress Designing · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Textiles & Dress Designing_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/english",
+    "cls": "12",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "General English · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_General English_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/accountancy",
+    "cls": "12",
+    "subject": "accountancy",
+    "ta": "கணக்குப்பதிவியல்",
+    "en": "Accountancy",
+    "officialBooks": [
+      {
+        "label": "Accountancy · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Accountancy_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/advanced-tamil",
+    "cls": "12",
+    "subject": "advanced-tamil",
+    "ta": "சிறப்புத் தமிழ்",
+    "en": "Advanced Tamil",
+    "officialBooks": [
+      {
+        "label": "Advanced Tamil · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Advance Tamil_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/agricultural-science",
+    "cls": "12",
+    "subject": "agricultural-science",
+    "ta": "வேளாண் அறிவியல்",
+    "en": "Agricultural Science",
+    "officialBooks": [
+      {
+        "label": "Agricultural Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Agriculture_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/auditing",
+    "cls": "12",
+    "subject": "auditing",
+    "ta": "தணிக்கையியல்",
+    "en": "Auditing",
+    "officialBooks": [
+      {
+        "label": "Auditing Practical · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Auditing_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/basic-automobile-engineering",
+    "cls": "12",
+    "subject": "basic-automobile-engineering",
+    "ta": "அடிப்படை வாகனப் பொறியியல்",
+    "en": "Basic Automobile Engineering",
+    "officialBooks": [
+      {
+        "label": "Basic Automobile Engineering · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Basic Automobile Engineering_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/basic-civil-engineering",
+    "cls": "12",
+    "subject": "basic-civil-engineering",
+    "ta": "அடிப்படை கட்டடப் பொறியியல்",
+    "en": "Basic Civil Engineering",
+    "officialBooks": [
+      {
+        "label": "Basic Civil Engineering · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Basic Civil Engineering_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/basic-electrical-engineering",
+    "cls": "12",
+    "subject": "basic-electrical-engineering",
+    "ta": "அடிப்படை மின் பொறியியல்",
+    "en": "Basic Electrical Engineering",
+    "officialBooks": [
+      {
+        "label": "Basic Electrical Engineering · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Basic Electrical Engineering_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/basic-electronics-engineering",
+    "cls": "12",
+    "subject": "basic-electronics-engineering",
+    "ta": "அடிப்படை மின்னணுப் பொறியியல்",
+    "en": "Basic Electronics Engineering",
+    "officialBooks": [
+      {
+        "label": "Basic Electronic Engineering · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Basic Electronics Engineering_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/basic-mechanical-engineering",
+    "cls": "12",
+    "subject": "basic-mechanical-engineering",
+    "ta": "அடிப்படை இயந்திரப் பொறியியல்",
+    "en": "Basic Mechanical Engineering",
+    "officialBooks": [
+      {
+        "label": "Basic Mechanical Engineering · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Basic Mechanical Engineering_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/bio-botany",
+    "cls": "12",
+    "subject": "bio-botany",
+    "ta": "உயிரி தாவரவியல்",
+    "en": "Bio Botany",
+    "officialBooks": [
+      {
+        "label": "Bio-Botany · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th Bio-Botany_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/bio-chemistry",
+    "cls": "12",
+    "subject": "bio-chemistry",
+    "ta": "உயிர் வேதியியல்",
+    "en": "Bio Chemistry",
+    "officialBooks": [
+      {
+        "label": "Bio-Chemistry · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bio-Chemistry_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/bio-zoology",
+    "cls": "12",
+    "subject": "bio-zoology",
+    "ta": "உயிரி விலங்கியல்",
+    "en": "Bio Zoology",
+    "officialBooks": [
+      {
+        "label": "Bio-Zoology · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bio-Zoology_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/botany",
+    "cls": "12",
+    "subject": "botany",
+    "ta": "தாவரவியல்",
+    "en": "Botany",
+    "officialBooks": [
+      {
+        "label": "Botany · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Botany_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/business-mathematics-and-statistics",
+    "cls": "12",
+    "subject": "business-mathematics-and-statistics",
+    "ta": "வணிகக் கணிதம் மற்றும் புள்ளியியல்",
+    "en": "Business Mathematics and Statistics",
+    "officialBooks": [
+      {
+        "label": "Business Mathematics and Statistics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/chemistry",
+    "cls": "12",
+    "subject": "chemistry",
+    "ta": "வேதியியல்",
+    "en": "Chemistry",
+    "officialBooks": [
+      {
+        "label": "Chemistry (Vol I) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Chemistry-Vol-1_Tamil Medium_Text.pdf"
+      },
+      {
+        "label": "Chemistry (Vol II) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Chemistry-Vol-2_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/commerce",
+    "cls": "12",
+    "subject": "commerce",
+    "ta": "வணிகவியல்",
+    "en": "Commerce",
+    "officialBooks": [
+      {
+        "label": "Commerce · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Commerce_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/computer-applications",
+    "cls": "12",
+    "subject": "computer-applications",
+    "ta": "கணினிப் பயன்பாடுகள்",
+    "en": "Computer Applications",
+    "officialBooks": [
+      {
+        "label": "Computer Application · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Application_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/computer-science",
+    "cls": "12",
+    "subject": "computer-science",
+    "ta": "கணினி அறிவியல்",
+    "en": "Computer Science",
+    "officialBooks": [
+      {
+        "label": "Computer Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Computer Science_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/economics",
+    "cls": "12",
+    "subject": "economics",
+    "ta": "பொருளியல்",
+    "en": "Economics",
+    "officialBooks": [
+      {
+        "label": "Economics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Economics_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/employability-skills",
+    "cls": "12",
+    "subject": "employability-skills",
+    "ta": "வேலைவாய்ப்புத் திறன்கள்",
+    "en": "Employability Skills",
+    "officialBooks": [
+      {
+        "label": "Employability Skills · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_ Employability Skill_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/food-service-management",
+    "cls": "12",
+    "subject": "food-service-management",
+    "ta": "உணவு சேவை மேலாண்மை",
+    "en": "Food Service Management",
+    "officialBooks": [
+      {
+        "label": "Food Service Management · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Food Service Management_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/general-nursing",
+    "cls": "12",
+    "subject": "general-nursing",
+    "ta": "செவிலியம்",
+    "en": "General Nursing",
+    "officialBooks": [
+      {
+        "label": "Nursing General · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_General Nursing_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/geography",
+    "cls": "12",
+    "subject": "geography",
+    "ta": "புவியியல்",
+    "en": "Geography",
+    "officialBooks": [
+      {
+        "label": "Geography · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Geography_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/history",
+    "cls": "12",
+    "subject": "history",
+    "ta": "வரலாறு",
+    "en": "History",
+    "officialBooks": [
+      {
+        "label": "History · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_History_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/home-science",
+    "cls": "12",
+    "subject": "home-science",
+    "ta": "மனையியல்",
+    "en": "Home Science",
+    "officialBooks": [
+      {
+        "label": "Home Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Home Science_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/maths",
+    "cls": "12",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "Mathematics (Vol I) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Maths_Vol-1_Tamil Medium_Text.pdf"
+      },
+      {
+        "label": "Mathematics (Vol II) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Maths_Vol-2_Tamil Meduim_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/micro-biology",
+    "cls": "12",
+    "subject": "micro-biology",
+    "ta": "நுண்ணுயிரியல்",
+    "en": "Micro Biology",
+    "officialBooks": [
+      {
+        "label": "Micro Biology · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Micro_Biology_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/nutrition-and-dietetics",
+    "cls": "12",
+    "subject": "nutrition-and-dietetics",
+    "ta": "சத்துணவியல்",
+    "en": "Nutrition and Dietetics",
+    "officialBooks": [
+      {
+        "label": "Nutrition and Dietics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Nutrition and Dietetics_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/office-management-and-secretaryship-typography-and-computer-applications",
+    "cls": "12",
+    "subject": "office-management-and-secretaryship-typography-and-computer-applications",
+    "ta": "அலுவலக மேலாண்மை",
+    "en": "Office Management and Secretaryship & Typography and Computer Applications",
+    "officialBooks": [
+      {
+        "label": "Office Mangement and Secretaryship · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_OFFICE_MANAGEMENT_PACKAGE_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/physics",
+    "cls": "12",
+    "subject": "physics",
+    "ta": "இயற்பியல்",
+    "en": "Physics",
+    "officialBooks": [
+      {
+        "label": "Physics (Vol I) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Physics_Vol-1_Tamil Medium_Text.pdf"
+      },
+      {
+        "label": "Physics (Vol II) · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Physics_Vol-2_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/political-science",
+    "cls": "12",
+    "subject": "political-science",
+    "ta": "அரசியல் அறிவியல்",
+    "en": "Political Science",
+    "officialBooks": [
+      {
+        "label": "Political Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Political Science TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/statistics",
+    "cls": "12",
+    "subject": "statistics",
+    "ta": "புள்ளியியல்",
+    "en": "Statistics",
+    "officialBooks": [
+      {
+        "label": "Statistics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Statistic_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/tamil",
+    "cls": "12",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "General Tamil · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Genreal Tamil.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/textiles-and-dress-designing",
+    "cls": "12",
+    "subject": "textiles-and-dress-designing",
+    "ta": "ஆடை வடிவமைப்பு",
+    "en": "Textiles and Dress Designing",
+    "officialBooks": [
+      {
+        "label": "Textile and Dress Designing · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Textiles & Dress Designing_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/zoology",
+    "cls": "12",
+    "subject": "zoology",
+    "ta": "விலங்கியல்",
+    "en": "Zoology",
+    "officialBooks": [
+      {
+        "label": "Zoology · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Zoology_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "1/english",
+    "cls": "1",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "1/environmental-science",
+    "cls": "1",
+    "subject": "environmental-science",
+    "ta": "சூழ்நிலையியல்",
+    "en": "Environmental Science",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Maths & EVS_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "1/maths",
+    "cls": "1",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Maths & EVS_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_1_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "1/tamil",
+    "cls": "1",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/1st_Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_1_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2/english",
+    "cls": "2",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2/environmental-science",
+    "cls": "2",
+    "subject": "environmental-science",
+    "ta": "சூழ்நிலையியல்",
+    "en": "Environmental Science",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2/maths",
+    "cls": "2",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd_Maths & EVS_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS & EVS) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS & EVS_2_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "2/tamil",
+    "cls": "2",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/2nd Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_2_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "3/english",
+    "cls": "3",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/3rd_Tamil & English_Term_1_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "3/maths",
+    "cls": "3",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/3rd_Maths, Science & Social Science_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_3_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_3_III_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-I (MATHS, SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_3_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL-I (MATHS, SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_3_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "3/science-and-social-science",
+    "cls": "3",
+    "subject": "science-and-social-science",
+    "ta": "அறிவியலும் சமூக அறிவியலும்",
+    "en": "Science and Social Science",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/3rd_Maths, Science & Social Science_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_3_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_3_III_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-I (MATHS, SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_3_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL-I (MATHS, SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_3_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "3/tamil",
+    "cls": "3",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/3rd_Tamil & English_Term_1_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "4/english",
+    "cls": "4",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/4th_Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_4_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_4_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "4/maths",
+    "cls": "4",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/4th_Maths, Science & Social Science_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_4_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_4_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "4/science",
+    "cls": "4",
+    "subject": "science",
+    "ta": "அறிவியல்",
+    "en": "Science",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/4th_Maths, Science & Social Science_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_4_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_4_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "4/social-science",
+    "cls": "4",
+    "subject": "social-science",
+    "ta": "சமூக அறிவியல்",
+    "en": "Social Science",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/4th_Maths, Science & Social Science_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_4_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_4_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "4/tamil",
+    "cls": "4",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/4th_Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_4_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_4_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "5/english",
+    "cls": "5",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/5th Std Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_5_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_5_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "5/maths",
+    "cls": "5",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/5th_Maths, Science & Social Science_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_5_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_5_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "5/science",
+    "cls": "5",
+    "subject": "science",
+    "ta": "அறிவியல்",
+    "en": "Science",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/5th_Maths, Science & Social Science_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_5_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_5_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "5/social-science",
+    "cls": "5",
+    "subject": "social-science",
+    "ta": "சமூக அறிவியல்",
+    "en": "Social Science",
+    "officialBooks": [
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/5th_Maths, Science & Social Science_TM_Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_5_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL-II (MATHS, SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS, SCIENCE & SOCIAL_5_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "5/tamil",
+    "cls": "5",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/5th Std Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_5_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL-I (TAMIL& ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_5_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "6/english",
+    "cls": "6",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/6th_Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_6_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_6_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "6/maths",
+    "cls": "6",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "VOL - II (MATHS) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/6th_Maths_TM_Term1_Text.pdf"
+      },
+      {
+        "label": "VOL - II (MATHS) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS_6_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL - II (MATHS) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS_6_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "6/science",
+    "cls": "6",
+    "subject": "science",
+    "ta": "அறிவியல்",
+    "en": "Science",
+    "officialBooks": [
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/6th_Science & Social Science_TM_Term_1_Text.pdf"
+      },
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/SCIENCE & SOCIAL_6_II_VOL-III_TM.pdf"
+      },
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/SCIENCE & SOCIAL_6_III_VOL-III_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "6/science-and-social-science",
+    "cls": "6",
+    "subject": "science-and-social-science",
+    "ta": "அறிவியலும் சமூக அறிவியலும்",
+    "en": "Science and Social Science",
+    "officialBooks": [
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/6th_Science & Social Science_TM_Term_1_Text.pdf"
+      },
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/SCIENCE & SOCIAL_6_II_VOL-III_TM.pdf"
+      },
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/SCIENCE & SOCIAL_6_III_VOL-III_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "6/social-science",
+    "cls": "6",
+    "subject": "social-science",
+    "ta": "சமூக அறிவியல்",
+    "en": "Social Science",
+    "officialBooks": [
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/6th_Science & Social Science_TM_Term_1_Text.pdf"
+      },
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/SCIENCE & SOCIAL_6_II_VOL-III_TM.pdf"
+      },
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/SCIENCE & SOCIAL_6_III_VOL-III_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "6/tamil",
+    "cls": "6",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/6th_Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_6_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_6_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "7/english",
+    "cls": "7",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_7_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_7_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "7/maths",
+    "cls": "7",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "VOL - II (MATHS) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Maths_TM_Term1_Text.pdf"
+      },
+      {
+        "label": "VOL - II (MATHS) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS_7_II_VOL-II_TM.pdf"
+      },
+      {
+        "label": "VOL - II (MATHS) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/MATHS_7_III_VOL-II_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "7/science",
+    "cls": "7",
+    "subject": "science",
+    "ta": "அறிவியல்",
+    "en": "Science",
+    "officialBooks": [
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Science & Social Science_TM_Term_1_Text.pdf"
+      },
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/SCIENCE & SOCIAL_7_II_VOL-III_TM.pdf"
+      },
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/SCIENCE & SOCIAL_7_III_VOL-III_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "7/social-science",
+    "cls": "7",
+    "subject": "social-science",
+    "ta": "சமூக அறிவியல்",
+    "en": "Social Science",
+    "officialBooks": [
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Science & Social Science_TM_Term_1_Text.pdf"
+      },
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/SCIENCE & SOCIAL_7_II_VOL-III_TM.pdf"
+      },
+      {
+        "label": "VOL - III ( SCIENCE & SOCIAL) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/SCIENCE & SOCIAL_7_III_VOL-III_TM.pdf"
+      }
+    ]
+  },
+  {
+    "id": "7/tamil",
+    "cls": "7",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-I",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Tamil & English Term 1_Text.pdf"
+      },
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_7_II_VOL-I.pdf"
+      },
+      {
+        "label": "VOL - I (TAMIL & ENGLISH) · Term-III",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_7_III_VOL-I.pdf"
+      }
+    ]
+  },
+  {
+    "id": "8/english",
+    "cls": "8",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "English · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_English_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "8/maths",
+    "cls": "8",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "Mathematics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_Maths_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "8/science",
+    "cls": "8",
+    "subject": "science",
+    "ta": "அறிவியல்",
+    "en": "Science",
+    "officialBooks": [
+      {
+        "label": "Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_Science_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "8/social-science",
+    "cls": "8",
+    "subject": "social-science",
+    "ta": "சமூக அறிவியல்",
+    "en": "Social Science",
+    "officialBooks": [
+      {
+        "label": "Social Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th_Social Science_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "8/tamil",
+    "cls": "8",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "Tamil · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/8th Std Tamil_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "9/english",
+    "cls": "9",
+    "subject": "english",
+    "ta": "ஆங்கிலம்",
+    "en": "English",
+    "officialBooks": [
+      {
+        "label": "English · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th English_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "9/maths",
+    "cls": "9",
+    "subject": "maths",
+    "ta": "கணிதவியல்",
+    "en": "Maths",
+    "officialBooks": [
+      {
+        "label": "Mathematics · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th_Maths_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "9/science",
+    "cls": "9",
+    "subject": "science",
+    "ta": "அறிவியல்",
+    "en": "Science",
+    "officialBooks": [
+      {
+        "label": "Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th_Science_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "9/social-science",
+    "cls": "9",
+    "subject": "social-science",
+    "ta": "சமூக அறிவியல்",
+    "en": "Social Science",
+    "officialBooks": [
+      {
+        "label": "Social Science · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th_Social Science_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "9/tamil",
+    "cls": "9",
+    "subject": "tamil",
+    "ta": "தமிழ்",
+    "en": "Tamil",
+    "officialBooks": [
+      {
+        "label": "Tamil · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/9th_Tamil_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/zoology",
+    "cls": "11",
+    "subject": "zoology",
+    "ta": "விலங்கியல்",
+    "en": "Zoology",
+    "officialBooks": [
+      {
+        "label": "Zoology · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Zoology_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/ethics-and-indian-culture",
+    "cls": "11",
+    "subject": "ethics-and-indian-culture",
+    "ta": "அறவியலும் இந்தியப் பண்பாடும்",
+    "en": "Ethics and Indian Culture",
+    "officialBooks": [
+      {
+        "label": "Ethics and Indian Culture · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11thth_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/nursing-vocational",
+    "cls": "11",
+    "subject": "nursing-vocational",
+    "ta": "தொழிற்கல்வி செவிலியம்",
+    "en": "Nursing Vocational",
+    "officialBooks": [
+      {
+        "label": "Nursing Vocational · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Nursing_Vocational_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "11/textile-technology",
+    "cls": "11",
+    "subject": "textile-technology",
+    "ta": "நெசவுத் தொழில்நுட்பம்",
+    "en": "Textile Technology",
+    "officialBooks": [
+      {
+        "label": "Textile Technology · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/11th_Textile Technology_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/ethics-and-indian-culture",
+    "cls": "12",
+    "subject": "ethics-and-indian-culture",
+    "ta": "அறவியலும் இந்தியப் பண்பாடும்",
+    "en": "Ethics and Indian Culture",
+    "officialBooks": [
+      {
+        "label": "Ethics and Indian Culture · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Ethics and Indian Culture_TM_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/nursing-vocational",
+    "cls": "12",
+    "subject": "nursing-vocational",
+    "ta": "தொழிற்கல்வி செவிலியம்",
+    "en": "Nursing Vocational",
+    "officialBooks": [
+      {
+        "label": "Nursing Vocational · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Nursing_Vocational_Tamil Medium_Text.pdf"
+      }
+    ]
+  },
+  {
+    "id": "12/textile-technology",
+    "cls": "12",
+    "subject": "textile-technology",
+    "ta": "நெசவுத் தொழில்நுட்பம்",
+    "en": "Textile Technology",
+    "officialBooks": [
+      {
+        "label": "Textile Technology · Term-Full",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Textile Technology_Tamil Medium_Text.pdf"
+      }
+    ]
+  }
+]

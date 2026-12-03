@@ -1,0 +1,248 @@
+{
+  "id": "7/english",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "7/english/original-1",
+      "prompt": "In the fair story, why did Hamid choose to buy a pair of tongs instead of a toy?",
+      "options": [
+        "He wanted to carry them on his shoulder like a gun and show off to his friends.",
+        "The shopkeeper refused to sell him any toy for three paisa.",
+        "He wanted to save his grandmother's fingers from getting burnt while cooking.",
+        "He planned to exchange the tongs later for Sammi's tambourine."
+      ],
+      "answer": 2,
+      "hint": "Think about who at home made chappatis and what hurt her hands each time.",
+      "explanation": "Hamid remembered that his granny had no tongs and the hot iron pan burned her hands when she cooked chappatis, so he bought a useful thing for her rather than a toy for himself.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_1_-_2024_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-2",
+      "prompt": "What did Aunt Polly use to pull out Tom's loose tooth?",
+      "options": [
+        "A pair of pliers",
+        "A piece of silk thread",
+        "Her fingers",
+        "A red-hot chunk of fire"
+      ],
+      "answer": 1,
+      "hint": "One end was fastened to the tooth and the other end to the bedpost.",
+      "explanation": "Aunt Polly tied a silk thread in a loop around the tooth and fixed the other end to the bedpost; the sudden movement with the burning chunk of fire only startled Tom, and the tooth came out with the thread.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_1_-_2024_Edition-part-2",
+      "chapterTitle": "பாடப்பகுதி 2",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 2",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-3",
+      "prompt": "According to the news report about Gollamudi, what explanation did environmentalists give for the 'rain of fish'?",
+      "options": [
+        "Villagers had spread fish on the roads during a local festival.",
+        "Fish swam out of the waterlogged fields once the rain stopped.",
+        "A river changed its course and flowed through the village streets.",
+        "Very strong winds carried fish along with water from rivers and canals, and they fell with the rain miles away."
+      ],
+      "answer": 3,
+      "hint": "Look at what the report says about gales and the water they lift.",
+      "explanation": "The report says powerful winds and gales can lift fish and sea creatures along with river or canal water; these then fall with the rain far from the original place, which is what happened at Gollamudi.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_1_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-4",
+      "prompt": "Based on the Language Check rules, which sentence is correct?",
+      "options": [
+        "My mom has called me yesterday.",
+        "My mom called me yesterday.",
+        "My mom has call me yesterday.",
+        "My mom have called me yesterday."
+      ],
+      "answer": 1,
+      "hint": "'Yesterday' points to a finished time in the past, so check which tense can go with it.",
+      "explanation": "The present perfect cannot be combined with a past time expression like 'yesterday'. A completed action at a stated past time takes the simple past, so 'called me yesterday' is right.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_1_-_2024_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-5",
+      "prompt": "In Subroto Bagchi's speech, why does he say he cleans his house but empties his garbage on the road?",
+      "options": [
+        "Because there is no garbage bin inside his house.",
+        "Because the road is swept by someone else every day.",
+        "Because he does not feel the road is part of what belongs to him.",
+        "Because he wants his neighbours to share the cleaning work."
+      ],
+      "answer": 2,
+      "hint": "He uses this example to explain one value he asks teachers to teach him.",
+      "explanation": "The example shows a lack of inclusion: he keeps clean only what he considers his own, and the road lies outside that feeling of ownership, so he treats it carelessly.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_1_-_2024_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-6",
+      "prompt": "According to the poem 'Speak Gently', it is far better to rule by ______ than by fear.",
+      "options": [
+        "love",
+        "wealth",
+        "force",
+        "silence"
+      ],
+      "answer": 0,
+      "hint": "The poet keeps asking us to use soft, kind words; think of the feeling that gentle speech creates.",
+      "explanation": "The opening lines say that gentle speech and love win people more effectively than frightening them, so love is set against fear as the better way to guide others.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_1_-_2024_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/7th_Tamil & English Term 1_Text.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-7",
+      "prompt": "When Don Quixote claimed he could hear neighing steeds, trumpets and drums, what did Sancho Panza actually hear?",
+      "options": [
+        "The clatter of a windmill's sails",
+        "Shepherds singing songs",
+        "Soldiers marching into battle",
+        "The bleating of many sheep and lambs"
+      ],
+      "answer": 3,
+      "hint": "Sancho keeps telling his master what the creatures in front of them really are.",
+      "explanation": "Sancho, who sees things as they are, says he hears only sheep and lambs bleating, while Don Quixote's imagination turns them into an army with horses and war music.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_2_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_7_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-8",
+      "prompt": "In Alice's dream, why had the gardener painted the white roses red?",
+      "options": [
+        "Red roses were needed to decorate the croquet ground.",
+        "He had planted white roses by mistake, and the Queen hated white roses.",
+        "The white roses had dried up in the hot sun.",
+        "The Queen wanted a red garden to welcome her guests."
+      ],
+      "answer": 1,
+      "hint": "Recall which colour the Queen shouted about in anger.",
+      "explanation": "The gardener had planted white roses in error, and since the Queen loudly declared that she hated white roses, he painted them red to hide his mistake.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_2_-_2025_Edition-part-3",
+      "chapterTitle": "பாடப்பகுதி 3",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 3",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_7_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-9",
+      "prompt": "How long had Salim been practising stone carving in secret before he asked his master to teach him?",
+      "options": [
+        "About six months",
+        "Nearly ten years",
+        "Almost two years",
+        "Just a few weeks"
+      ],
+      "answer": 2,
+      "hint": "Salim mentions the place and the period while pleading to be taught.",
+      "explanation": "When the old man discovers Salim carving the statue, the boy confesses that he had been quietly practising in the quarry for nearly two years because he longed to become a stone carver.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_2_-_2025_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_7_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-10",
+      "prompt": "In the making of a patachitra scroll at Naya, what is mixed with the colours to act as glue?",
+      "options": [
+        "The sap of the bael (wood apple) tree",
+        "Coconut water",
+        "Jute fibre paste",
+        "Lamp black"
+      ],
+      "answer": 0,
+      "hint": "The coconut shells are only the containers; look for the plant juice that binds the colour.",
+      "explanation": "The artists mix plant-based colours in coconut shells along with bael tree sap, and it is this sap that works as the glue holding the colour together.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_2_-_2025_Edition-part-5",
+      "chapterTitle": "பாடப்பகுதி 5",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 5",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_7_II_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-11",
+      "prompt": "At what price did the owner finally agree to sell the elephant Kiouni to Mr. Fogg?",
+      "options": [
+        "One thousand pounds",
+        "Eighteen hundred pounds",
+        "Forty pounds an hour",
+        "Two thousand pounds"
+      ],
+      "answer": 3,
+      "hint": "Fogg kept raising his offer step by step until the owner accepted.",
+      "explanation": "Hiring offers and lower purchase offers were all refused; only when Fogg reached two thousand pounds did the owner yield, which shocked Passepartout.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_3_-_2025_Edition-part-1",
+      "chapterTitle": "பாடப்பகுதி 1",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 1",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_7_III_VOL-I.pdf"
+      }
+    },
+    {
+      "id": "7/english/original-12",
+      "prompt": "According to the ship's doctor, how would the water be got out of the rescued man?",
+      "options": [
+        "By giving him hot milk and wrapping him in blankets",
+        "By laying him on his stomach and massaging him until he brought the water up",
+        "By making him walk on the deck until he coughed",
+        "By pressing his chest with a heavy stretcher"
+      ],
+      "answer": 1,
+      "hint": "The doctor describes a simple hands-on method, not medicines or machines.",
+      "explanation": "The doctor explains that the man would be placed face down and massaged so that he vomited out the swallowed water; he would also be given artificial respiration and kept warm.",
+      "kind": "concept",
+      "chapter": "Class_7_English_English_English_-_Term_3_-_2025_Edition-part-4",
+      "chapterTitle": "பாடப்பகுதி 4",
+      "source": {
+        "label": "ஆங்கிலம் · பாடப்பகுதி 4",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/TAMIL & ENGLISH_7_III_VOL-I.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

@@ -1,0 +1,248 @@
+{
+  "id": "12/business-mathematics-and-statistics",
+  "reviewStatus": "ai-checked",
+  "coverage": "starter",
+  "questions": [
+    {
+      "id": "12/business-mathematics-and-statistics/original-1",
+      "prompt": "அனைத்து உறுப்புகளும் பூச்சியமாக உள்ள ஒரு அணியின் (பூச்சிய அணியின்) தரம் என்ன?",
+      "options": [
+        "0",
+        "1",
+        "அணியின் வரிசைக்குச் சமம்",
+        "வரையறுக்கப்படவில்லை"
+      ],
+      "answer": 0,
+      "hint": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றுகூட கிடைக்குமா என்று சிந்தியுங்கள்.",
+      "explanation": "தரம் என்பது பூச்சியமற்ற சிற்றணிக்கோவையின் மிக உயர்ந்த வரிசை. பூச்சிய அணியில் எந்த வரிசை சிற்றணிக்கோவையும் பூச்சியமற்றதாக இருக்காது. எனவே பாடக் குறிப்பின்படி அதன் தரம் 0 ஆகும்.",
+      "kind": "concept",
+      "chapter": "applications-of-matrices-and-determinants",
+      "chapterTitle": "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-2",
+      "prompt": "3 நிரைகளும் 5 நிரல்களும் கொண்ட ஒரு அணியின் தரம் அதிகபட்சம் எந்த மதிப்பை விட அதிகமாக இருக்க முடியாது?",
+      "options": [
+        "5",
+        "3",
+        "8",
+        "15"
+      ],
+      "answer": 1,
+      "hint": "நிரை, நிரல் எண்ணிக்கைகளில் எது சிறியது என்பதை ஒப்பிடுங்கள்.",
+      "explanation": "m × n வரிசை அணியின் தரம், m மற்றும் n ஆகியவற்றின் மீச்சிறு மதிப்புக்குச் சமமாகவோ அல்லது அதற்குக் குறைவாகவோ இருக்கும். இங்கு min(3, 5) = 3 என்பதால் தரம் 3-க்கு மேல் இருக்க முடியாது.",
+      "kind": "concept",
+      "chapter": "applications-of-matrices-and-determinants",
+      "chapterTitle": "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-3",
+      "prompt": "அணி A-ன் முதல் நிரை (−5, −7) மற்றும் இரண்டாம் நிரை (5, 7) எனக் கொடுக்கப்பட்டுள்ளது. இதன் தரம் என்ன?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "hint": "முதலில் இரண்டாம் வரிசை அணிக்கோவையின் மதிப்பைச் சோதித்து, பின் சிறிய சிற்றணிக்கோவையைப் பாருங்கள்.",
+      "explanation": "இரண்டாம் வரிசை அணிக்கோவை (−5)(7) − (−7)(5) = −35 + 35 = 0 ஆகிறது, எனவே தரம் 2 அல்ல. ஆனால் −5 போன்ற ஒன்றாம் வரிசை சிற்றணிக்கோவை பூச்சியமற்றது. எனவே பூச்சியமற்ற சிற்றணிக்கோவையின் உயர்ந்த வரிசை 1; தரம் 1.",
+      "kind": "concept",
+      "chapter": "applications-of-matrices-and-determinants",
+      "chapterTitle": "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-4",
+      "prompt": "முழுமையாக்கும் முறையைப் பயன்படுத்தி பரவளையத்தால் சூழப்பட்ட பரப்பைக் கண்டறிந்த கணிதவியலார் யார்?",
+      "options": [
+        "ஆர்க்கிமிடிஸ்",
+        "யூக்ளிட்",
+        "ஆண்டிஃபான்",
+        "யுடாக்சஸ்"
+      ],
+      "answer": 0,
+      "hint": "வட்டத்தின் பரப்பைக் கண்டவர் வேறு; பரவளையப் பரப்பைக் கண்டவர் வேறு.",
+      "explanation": "ஆண்டிஃபான் முழுமையாக்கும் முறையை அறிமுகப்படுத்தினார், யுடாக்சஸ் அதைத் தர்க்கரீதியாக மேம்படுத்தினார், யூக்ளிட் வட்டத்தின் பரப்புக்குப் பயன்படுத்தினார். ஆர்க்கிமிடிஸ் அதே முறையால் பரவளையத்தால் சூழப்பட்ட பரப்பைக் கண்டறிந்தார்.",
+      "kind": "concept",
+      "chapter": "integral-calculus-ii",
+      "chapterTitle": "தொகை நுண்கணிதம் – II",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · தொகை நுண்கணிதம் – II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-5",
+      "prompt": "y = f(x) என்ற வளைவரை, x-அச்சு மற்றும் x = a, x = b எல்லைகளுக்குள் உருவாக்கும் அரங்கம் முழுவதும் x-அச்சின் கீழ் அமைந்தால், அதன் பரப்பு எவ்வாறு கணக்கிடப்படும்?",
+      "options": [
+        "a முதல் b வரை f(x) dx இன் தொகையீடு",
+        "a முதல் b வரை f(x) dx இன் தொகையீட்டின் எதிர்மதிப்பு (மைனஸ்)",
+        "a முதல் b வரை f(x) இன் வர்க்கத்தின் தொகையீடு",
+        "a முதல் b வரை f(x) dx இன் தொகையீட்டின் இருமடங்கு"
+      ],
+      "answer": 1,
+      "hint": "x-அச்சின் கீழ் y மதிப்புகள் எக்குறியுடன் இருக்கும் என்பதை நினைவில் கொள்ளுங்கள்; பரப்பு நேர்மமாக இருக்க வேண்டும்.",
+      "explanation": "x-அச்சின் கீழ் f(x) எதிர்மமாக இருப்பதால் தொகையீடும் எதிர்மமாக வரும். பரப்பு நேர்மமாக இருக்க வேண்டும் என்பதால், பாடக் குறிப்பின்படி தொகையீட்டின் எதிர்மதிப்பு (−தொகையீடு) எடுத்துக்கொள்ளப்படுகிறது.",
+      "kind": "concept",
+      "chapter": "integral-calculus-ii",
+      "chapterTitle": "தொகை நுண்கணிதம் – II",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · தொகை நுண்கணிதம் – II",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-6",
+      "prompt": "h என்ற சம இடைவெளியுடன், முன்நோக்கி வேறுபாட்டுச் செயலி டெல்டா எவ்வாறு வரையறுக்கப்படுகிறது?",
+      "options": [
+        "delta f(x) = f(x + h) − f(x)",
+        "delta f(x) = f(x) − f(x − h)",
+        "delta f(x) = f(x + h) + f(x)",
+        "delta f(x) = f(x + h) − f(x − h)"
+      ],
+      "answer": 0,
+      "hint": "‘முன்நோக்கி’ என்ற சொல் அடுத்த புள்ளியை நோக்கி நகர்வதைக் குறிக்கிறது.",
+      "explanation": "முன்நோக்கு வேறுபாடு என்பது அடுத்த புள்ளியின் சார்பலனிலிருந்து தற்போதைய புள்ளியின் சார்பலனைக் கழிப்பது. எனவே delta f(x) = f(x + h) − f(x) ஆகும்.",
+      "kind": "concept",
+      "chapter": "numerical-methods",
+      "chapterTitle": "எண்ணியல்முறைகள்",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · எண்ணியல்முறைகள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-7",
+      "prompt": "c என்பது ஒரு மாறிலி எனில், delta c இன் மதிப்பு என்ன?",
+      "options": [
+        "0",
+        "c",
+        "c + h",
+        "c மடங்கு h"
+      ],
+      "answer": 0,
+      "hint": "மாறிலி சார்பில் x மாறினாலும் சார்பலன் மாறுமா?",
+      "explanation": "f(x) = c எனில் f(x + h) = c ஆகவே இருக்கும். எனவே delta c = c − c = 0. மாறிலியின் முன்நோக்கு வேறுபாடு எப்போதும் பூச்சியம்.",
+      "kind": "concept",
+      "chapter": "numerical-methods",
+      "chapterTitle": "எண்ணியல்முறைகள்",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · எண்ணியல்முறைகள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-8",
+      "prompt": "x = 1, 2, 3, 4 என்ற சம இடைவெளிப் புள்ளிகளில் y-ன் மதிப்புகள் முறையே y0 = 2, y1 = 5, y2 = 10, y3 = 17 ஆகும். முதல் முன்நோக்கு வேறுபாடு delta y1 இன் மதிப்பு என்ன?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "12"
+      ],
+      "answer": 1,
+      "hint": "delta y1 என்பது y1-க்கு அடுத்தடுத்த இரண்டு சார்பலன்களின் வேறுபாடு; எந்தெந்த உறுப்புகள் என்பதை கவனியுங்கள்.",
+      "explanation": "வரையறைப்படி delta y1 = y2 − y1. இங்கு y2 = 10, y1 = 5 என்பதால் delta y1 = 10 − 5 = 5 ஆகும்.",
+      "kind": "concept",
+      "chapter": "numerical-methods",
+      "chapterTitle": "எண்ணியல்முறைகள்",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · எண்ணியல்முறைகள்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-9",
+      "prompt": "ஒரு குழுவில் உள்ள உறுப்பினர்களின் எண்ணிக்கை எண்ணிடத்தக்கதாக இருந்தால், அத்தொகுதி எவ்வாறு அழைக்கப்படும்?",
+      "options": [
+        "முடிவுறா முழுமை தொகுதி",
+        "முடிவுறு முழுமை தொகுதி",
+        "கூறின் அளவு",
+        "முழுமைக் கணக்கிடல்"
+      ],
+      "answer": 1,
+      "hint": "எண்ணி முடிக்க முடியுமா இல்லையா என்பதே வேறுபாட்டின் அடிப்படை.",
+      "explanation": "உறுப்புகளின் எண்ணிக்கை எண்ணிடத்தக்கதாக இருந்தால் அது முடிவுறு முழுமை தொகுதி (எ.கா. ஒரு பள்ளியில் பயிலும் 12ஆம் வகுப்பு மாணவர்களின் உயரங்கள்). எண்ணற்ற உறுப்புகள் இருந்தால் அது முடிவுறா முழுமை தொகுதி.",
+      "kind": "concept",
+      "chapter": "sampling-techniques-and-statistical-inference",
+      "chapterTitle": "கூறெடுப்பு முறைகளும் புள்ளியியல் அனுமானித்தலும்",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · கூறெடுப்பு முறைகளும் புள்ளியியல் அனுமானித்தலும்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-10",
+      "prompt": "முழுமை தொகுதியின் சராசரி Mu மற்றும் பரவற்படி sigMa square ஆகிய அளவுகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+      "options": [
+        "கூறு பண்பளவைகள் (Statistic)",
+        "தொகுதி பண்பளவைகள் (Parameter)",
+        "கூறின் அளவுகள்",
+        "கூறெடுப்பு பரவல்கள்"
+      ],
+      "answer": 1,
+      "hint": "இந்த அளவுகள் முழுத் தொகுதியிலிருந்து வருகின்றனவா அல்லது தேர்ந்தெடுத்த சிறிய பகுதியிலிருந்தா?",
+      "explanation": "முழுமை தொகுதியின் புள்ளியியல் மாறிகளான சராசரி Mu, பரவற்படி sigMa square ஆகியன தொகுதி பண்பளவைகள் (Parameter) எனப்படும். கூறுகளிலிருந்து கணக்கிடப்படும் அளவுகளே கூறு பண்பளவைகள் (Statistic).",
+      "kind": "concept",
+      "chapter": "sampling-techniques-and-statistical-inference",
+      "chapterTitle": "கூறெடுப்பு முறைகளும் புள்ளியியல் அனுமானித்தலும்",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · கூறெடுப்பு முறைகளும் புள்ளியியல் அனுமானித்தலும்",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-11",
+      "prompt": "3 நிரைகளும் 4 நிரல்களும் கொண்ட ஒரு போக்குவரத்து கணக்கில், சிதைவற்ற அடிப்படை ஏற்புடையத் தீர்வில் இருக்க வேண்டிய ஒதுக்கீடுகளின் எண்ணிக்கை எத்தனை?",
+      "options": [
+        "6",
+        "7",
+        "12",
+        "5"
+      ],
+      "answer": 0,
+      "hint": "நிரை, நிரல் எண்ணிக்கைகளைக் கூட்டி ஒன்றைக் கழிக்கும் விதியைப் பயன்படுத்துங்கள்.",
+      "explanation": "சிதைவற்ற அடிப்படை ஏற்புடையத் தீர்வில் சரியாக m + n − 1 ஒதுக்கீடுகள் ஒன்றை ஒன்று சாரா நிலையில் இருக்கும். இங்கு m = 3, n = 4 என்பதால் 3 + 4 − 1 = 6 ஒதுக்கீடுகள் இருக்க வேண்டும்.",
+      "kind": "concept",
+      "chapter": "operations-research",
+      "chapterTitle": "செயல்முறைகள் ஆராய்ச்சி",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · செயல்முறைகள் ஆராய்ச்சி",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    },
+    {
+      "id": "12/business-mathematics-and-statistics/original-12",
+      "prompt": "போக்குவரத்து கணக்கில் ‘உகந்த தீர்வு’ என்பது எதைக் குறிக்கிறது?",
+      "options": [
+        "அதிகபட்ச அலகுகளை அனுப்பும் ஏற்புடையத் தீர்வு",
+        "மொத்த போக்குவரத்து செலவினைக் குறைக்கும் ஏற்புடையத் தீர்வு",
+        "அளிப்புகளை மட்டும் பூர்த்தி செய்யும் தீர்வு",
+        "ஒதுக்கீடுகளின் எண்ணிக்கை m + n − 1 ஆக உள்ள தீர்வு"
+      ],
+      "answer": 1,
+      "hint": "இக்கணக்கின் குறிக்கோள் சார்பு எதைச் சிறுமமாக்குகிறது என்பதை நினைவுபடுத்துங்கள்.",
+      "explanation": "கட்டுப்பாடுகளைப் பூர்த்தி செய்யும் தீர்வுகள் ஏற்புடையத் தீர்வுகள். அவற்றுள் மொத்த போக்குவரத்துச் செலவை மிகக் குறைவாக்கும் தீர்வே உகந்த தீர்வு எனப்படும்.",
+      "kind": "concept",
+      "chapter": "operations-research",
+      "chapterTitle": "செயல்முறைகள் ஆராய்ச்சி",
+      "source": {
+        "label": "வணிகக் கணிதம் மற்றும் புள்ளியியல் · செயல்முறைகள் ஆராய்ச்சி",
+        "url": "https://d21mc000xink7q.cloudfront.net/scert/textbook/syllabuspdf/12th_Bussiness Maths_TM_Text.pdf"
+      }
+    }
+  ],
+  "examples": []
+}

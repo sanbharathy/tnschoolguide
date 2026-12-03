@@ -1,0 +1,6 @@
+[
+  { "cls": "11", "medium": "ta", "subject": "maths", "number": 12, "slug": "introduction-to-probability-theory", "label": "அத்தியாயம் 12", "titleTa": "நிகழ்தகவு கோட்பாடு – ஓர் அறிமுகம்", "titleEn": "Introduction to Probability Theory", "pdfPage": 248 },
+  { "cls": "11", "medium": "ta", "subject": "botany", "number": 15, "slug": "plant-growth-and-development", "label": "பாடம் 15", "titleTa": "தாவர வளர்ச்சியும் படிம வளர்ச்சியும்", "titleEn": "Plant Growth and Development", "pdfPage": 328 },
+  { "cls": "11", "medium": "ta", "subject": "zoology", "number": 13, "slug": "trends-in-economic-zoology", "label": "பாடம் 13", "titleTa": "வணிக விலங்கியலின் போக்குகள்", "titleEn": "Trends in Economic Zoology", "pdfPage": 278 },
+  { "cls": "11", "medium": "ta", "subject": "zoology", "number": 14, "slug": "practicals", "label": "செய்முறை", "titleTa": "விலங்கியல் செய்முறைக் கையேடு", "titleEn": "Zoology Practicals", "pdfPage": 325 }
+]

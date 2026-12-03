@@ -57,3 +57,7 @@ site's format, a checker lists where the notes disagree with the page text.
 Drafts and their review lists go to `pipeline/drafts/`. Nothing reaches the site until a person has read the
 draft against the textbook and moved the file into `content/`. Needs a Mac (page pictures are made with the
 system's own PDF reader) and Node.
+
+To watch and steer the tool in a browser instead of typing commands: `node pipeline/ui.mjs`, then open
+http://127.0.0.1:4180. It shows the live log and money spent, puts each textbook page beside what every reader
+model typed, starts chapter jobs, and lists drafts with their review lists. It runs only on this computer.

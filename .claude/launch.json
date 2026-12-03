@@ -6,6 +6,12 @@
       "runtimeExecutable": "python3",
       "runtimeArgs": ["-m", "http.server", "4173", "--directory", "out"],
       "port": 4173
+    },
+    {
+      "name": "notes-control-room",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["pipeline/ui.mjs"],
+      "port": 4180
     }
   ]
 }

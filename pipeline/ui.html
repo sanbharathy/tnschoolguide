@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notes control room</title>
+<style>
+  :root { --bg:#f6f4ee; --card:#fff; --ink:#1f1a3d; --muted:#676280; --line:#dcd7c8; --accent:#2f6fed; --good:#1f9d55; --bad:#c7361f; --warn:#fff1c2; --sun:#ffd23f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14122a; --card:#1e1b3a; --ink:#f1eefc; --muted:#a9a4c4; --line:#373261; --warn:#4a3d10; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 -apple-system, "Noto Sans Tamil", "Tamil Sangam MN", sans-serif; }
+  header { display:flex; flex-wrap:wrap; gap:.75rem 1.5rem; align-items:center; padding:.9rem 1.25rem; border-bottom:1px solid var(--line); background:var(--card); position:sticky; top:0; z-index:2; }
+  h1 { font-size:1.1rem; margin:0; }
+  h2 { font-size:1.05rem; margin:0 0 .6rem; }
+  .pill { padding:.2rem .7rem; border-radius:99px; font-size:.85rem; font-weight:600; border:1px solid var(--line); }
+  .pill.run { background:var(--sun); color:#1f1a3d; border-color:transparent; }
+  .pill.ok { color:var(--good); } .pill.bad { color:var(--bad); }
+  nav { display:flex; gap:.25rem; margin-left:auto; flex-wrap:wrap; }
+  nav button { background:none; border:0; color:var(--muted); padding:.4rem .8rem; border-radius:.5rem; font:inherit; font-weight:600; cursor:pointer; }
+  nav button.on { background:var(--ink); color:var(--card); }
+  main { padding:1.25rem; max-width:1300px; margin:0 auto; }
+  section { display:none; } section.on { display:block; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:.8rem; padding:1rem 1.1rem; margin-bottom:1rem; }
+  .row { display:flex; flex-wrap:wrap; gap:.75rem; align-items:end; }
+  label { display:flex; flex-direction:column; gap:.2rem; font-size:.8rem; color:var(--muted); font-weight:600; }
+  input, select { font:inherit; padding:.45rem .6rem; border:1px solid var(--line); border-radius:.5rem; background:var(--bg); color:var(--ink); min-width:6rem; }
+  button.go { font:inherit; font-weight:700; padding:.5rem 1rem; border-radius:.5rem; border:0; background:var(--accent); color:#fff; cursor:pointer; }
+  button.plain { font:inherit; padding:.5rem 1rem; border-radius:.5rem; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  .log { background:#12101f; color:#d9f5df; font:12.5px/1.5 ui-monospace, Menlo, monospace; padding:.8rem 1rem; border-radius:.6rem; height:22rem; overflow:auto; white-space:pre-wrap; }
+  table { border-collapse:collapse; width:100%; } th, td { text-align:left; padding:.45rem .6rem; border-bottom:1px solid var(--line); vertical-align:top; } th { font-size:.8rem; color:var(--muted); }
+  .muted { color:var(--muted); font-size:.85rem; }
+  .warn { background:var(--warn); padding:.6rem .8rem; border-radius:.5rem; margin-bottom:1rem; }
+  .split { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1rem; align-items:start; }
+  @media (max-width: 900px) { .split { grid-template-columns:1fr; } }
+  .split img { width:100%; border:1px solid var(--line); border-radius:.5rem; background:#fff; }
+  .text { white-space:pre-wrap; font-size:15px; line-height:1.75; max-height:80vh; overflow:auto; background:var(--bg); border:1px solid var(--line); border-radius:.5rem; padding:.8rem 1rem; }
+  .tabs { display:flex; flex-wrap:wrap; gap:.3rem; margin-bottom:.6rem; }
+  .tabs button { font:inherit; font-size:.85rem; padding:.3rem .7rem; border-radius:99px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+  .tabs button.on { background:var(--ink); color:var(--card); }
+  .big { font-size:1.5rem; font-weight:700; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(9rem,1fr)); gap:.75rem; margin-bottom:1rem; }
+  .stats > div { background:var(--card); border:1px solid var(--line); border-radius:.8rem; padding:.7rem .9rem; }
+  a { color:var(--accent); cursor:pointer; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Notes control room</h1>
+  <span id="status" class="pill">loading</span>
+  <span id="spent" class="muted"></span>
+  <nav>
+    <button data-tab="now" class="on">Now</button>
+    <button data-tab="compare">Compare readers</button>
+    <button data-tab="chapter">Make a chapter</button>
+    <button data-tab="drafts">Drafts</button>
+    <button data-tab="models">Models</button>
+  </nav>
+</header>
+<main>
+  <div id="nokey" class="warn" hidden>No OpenRouter key found. Put a line <b>OPENROUTER_API_KEY=...</b> in the file <b>.env.local</b> in the project folder.</div>
+
+  <section id="now" class="on">
+    <div class="stats">
+      <div><div class="muted">Job</div><div id="jobTitle">nothing yet</div></div>
+      <div><div class="muted">Running for</div><div class="big" id="jobTime">-</div></div>
+      <div><div class="muted">Spent in this job</div><div class="big" id="jobSpent">-</div></div>
+      <div><div class="muted">Drafts made</div><div class="big" id="draftCount">0</div></div>
+    </div>
+    <div class="card">
+      <div class="row" style="justify-content:space-between; margin-bottom:.6rem"><h2 style="margin:0">Live log</h2><button class="plain" id="stop" disabled>Stop job</button></div>
+      <div class="log" id="log">Nothing is running. Start a job from "Compare readers" or "Make a chapter".</div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="card">
+      <h2>Try every reader model on the same pages</h2>
+      <p class="muted">Costs a few cents. Then look at the page beside what each model typed, and judge the Tamil.</p>
+      <div class="row">
+        <label>Textbook<select id="cPdf"></select></label>
+        <label>PDF page numbers (up to 6)<input id="cPages" placeholder="60, 75, 110"></label>
+        <label>Stop at (US $)<input id="cMax" value="1" size="4"></label>
+        <button class="go" id="cRun">Run comparison</button>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Results</h2>
+      <div class="row" style="margin-bottom:.8rem">
+        <label>Textbook<select id="rPdf"></select></label>
+        <label>Page<select id="rPage"></select></label>
+      </div>
+      <div class="split">
+        <div><div class="muted" style="margin-bottom:.4rem">Textbook page</div><img id="rImg" alt="textbook page" hidden></div>
+        <div><div class="tabs" id="rModels"></div><div class="text" id="rText">No readings yet.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapter">
+    <div class="card">
+      <h2>Make a draft of one chapter</h2>
+      <p class="muted">Reads the pages, writes notes, checks them. The draft goes to "Drafts"; it does not go to the website.</p>
+      <div class="row">
+        <label>Textbook<select id="hPdf"></select></label>
+        <label>From PDF page<input id="hFrom" size="5"></label>
+        <label>To PDF page<input id="hTo" size="5"></label>
+        <label>Class<input id="hCls" value="11" size="3"></label>
+        <label>Medium<select id="hMedium"><option value="ta">Tamil</option><option value="en">English</option></select></label>
+        <label>Subject<input id="hSubject" placeholder="physics" size="10"></label>
+        <label>Chapter no.<input id="hNumber" size="3"></label>
+        <label>Short English name<input id="hSlug" placeholder="kinematics" size="14"></label>
+        <label>Stop at (US $)<input id="hMax" value="2" size="4"></label>
+      </div>
+      <div class="row" style="margin-top:.8rem">
+        <button class="plain" id="hDry">Guess the cost first</button>
+        <button class="go" id="hRun">Make the chapter</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="drafts">
+    <div class="card">
+      <h2>Drafts waiting for a person to check</h2>
+      <table><thead><tr><th>Draft</th><th>Lines</th><th>Cost</th><th>Mismatches found</th><th>Made</th></tr></thead><tbody id="dList"></tbody></table>
+    </div>
+    <div class="split" id="dView" hidden>
+      <div><div class="muted" style="margin-bottom:.4rem">Notes draft</div><div class="text" id="dNotes"></div></div>
+      <div><div class="muted" style="margin-bottom:.4rem">Review list (check these first)</div><div class="text" id="dReview"></div></div>
+    </div>
+  </section>
+
+  <section id="models">
+    <div class="card">
+      <h2>Which model does which job</h2>
+      <table><thead><tr><th>Job</th><th>Model</th><th>Price in, per million tokens</th><th>Price out</th><th>Sees pictures</th></tr></thead><tbody id="mList"></tbody></table>
+      <p class="muted">To change a model, edit <b>pipeline/models.json</b>. Prices come live from OpenRouter.</p>
+    </div>
+    <div class="card">
+      <h2>Textbook folder</h2>
+      <div class="row"><label style="flex:1">Folder holding the textbook PDFs<input id="folder" style="width:100%"></label><button class="plain" id="folderSave">Use this folder</button></div>
+    </div>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+let state = null, picked = { model: null }, shown = "";
+
+document.querySelectorAll("nav button").forEach((b) => b.onclick = () => {
+  document.querySelectorAll("nav button, section").forEach((e) => e.classList.remove("on"));
+  b.classList.add("on"); $(b.dataset.tab).classList.add("on");
+});
+
+async function post(url, data) {
+  const res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data || {}) });
+  const out = await res.json();
+  if (!res.ok) alert(out.error || "Could not do that");
+  return res.ok;
+}
+
+function fill(select, values, keep) {
+  const before = keep ? select.value : "";
+  if (select.dataset.sig === values.join("|")) return;
+  select.dataset.sig = values.join("|");
+  select.replaceChildren(...values.map((v) => new Option(v, v)));
+  if (values.includes(before)) select.value = before;
+}
+
+function money(n) { return "$" + (n < 1 ? n.toFixed(4) : n.toFixed(2)); }
+
+function draw() {
+  const s = state, j = s.job;
+  $("nokey").hidden = s.hasKey;
+  const st = $("status");
+  st.className = "pill" + (j.running ? " run" : j.code === 0 ? " ok" : j.code ? " bad" : "");
+  st.textContent = j.running ? "Running" : j.code === 0 ? "Last job finished" : j.code ? "Last job stopped with a problem" : "Idle";
+  $("jobTitle").textContent = j.title || "nothing yet";
+  const secs = j.started ? Math.round(((j.running ? Date.now() : j.ended) - j.started) / 1000) : 0;
+  $("jobTime").textContent = j.started ? Math.floor(secs / 60) + "m " + (secs % 60) + "s" : "-";
+  let spent = "-";
+  for (const line of j.lines) { const m = line.match(/[Ss]pent(?: so far)? (\$[\d.]+)|Total (\$[\d.]+)/); if (m) spent = m[1] || m[2]; }
+  $("jobSpent").textContent = spent;
+  $("spent").textContent = j.running ? "spent so far " + spent : "";
+  $("draftCount").textContent = s.drafts.length;
+  $("stop").disabled = !j.running;
+  for (const id of ["cRun", "hRun", "hDry"]) $(id).disabled = j.running || !s.hasKey && id !== "hDry";
+  const log = $("log"), atEnd = log.scrollTop + log.clientHeight >= log.scrollHeight - 30;
+  if (j.lines.length) { log.textContent = j.lines.join("\n"); if (atEnd) log.scrollTop = log.scrollHeight; }
+
+  for (const id of ["cPdf", "hPdf"]) fill($(id), s.books, true);
+  fill($("rPdf"), Object.keys(s.readings), true);
+  const pages = Object.keys(s.readings[$("rPdf").value] || {}).sort((a, b) => a - b);
+  fill($("rPage"), pages, true);
+  drawReading();
+
+  $("dList").replaceChildren(...s.drafts.map((d) => {
+    const tr = document.createElement("tr");
+    const a = document.createElement("a"); a.textContent = d.file; a.onclick = () => openDraft(d.file);
+    const first = document.createElement("td"); first.append(a);
+    tr.append(first, ...[d.lines, d.cost, d.mismatches, new Date(d.when).toLocaleString()].map((v) => { const td = document.createElement("td"); td.textContent = v; return td; }));
+    return tr;
+  }));
+  if (!s.drafts.length) $("dList").innerHTML = '<tr><td colspan="5" class="muted">No drafts yet.</td></tr>';
+
+  const rows = [["Reader", s.models.reader], ["Writer", s.models.writer], ["Checker", s.models.checker], ...s.models.readerCandidates.map((m) => ["Reader candidate", m])];
+  $("mList").replaceChildren(...rows.map(([jobName, id]) => {
+    const p = s.prices[id], tr = document.createElement("tr");
+    for (const v of [jobName, id, p ? money(p.inPerM) : "not found", p ? money(p.outPerM) : "", p ? (p.vision ? "yes" : "no") : ""]) { const td = document.createElement("td"); td.textContent = v; tr.append(td); }
+    return tr;
+  }));
+  if (document.activeElement !== $("folder")) $("folder").value = s.bookFolder;
+}
+
+async function drawReading() {
+  const pdf = $("rPdf").value, page = $("rPage").value;
+  const list = (state.readings[pdf] || {})[page] || [];
+  if (!list.includes(picked.model)) picked.model = list[0] || null;
+  $("rModels").replaceChildren(...list.map((m) => { const b = document.createElement("button"); b.textContent = m.replace("_", "/"); b.className = m === picked.model ? "on" : ""; b.onclick = () => { picked.model = m; drawReading(); }; return b; }));
+  const key = pdf + "|" + page + "|" + picked.model;
+  if (key === shown || !picked.model) return;
+  shown = key;
+  const img = "/api/page.jpg?pdf=" + encodeURIComponent(pdf) + "&page=" + page;
+  if ($("rImg").dataset.src !== img) { $("rImg").dataset.src = img; $("rImg").src = img; $("rImg").hidden = false; }
+  $("rText").textContent = await (await fetch("/api/text?pdf=" + encodeURIComponent(pdf) + "&model=" + encodeURIComponent(picked.model) + "&page=" + page)).text();
+}
+$("rPdf").onchange = $("rPage").onchange = () => { shown = ""; draw(); };
+
+async function openDraft(file) {
+  const d = await (await fetch("/api/draft?file=" + encodeURIComponent(file))).json();
+  $("dView").hidden = false; $("dNotes").textContent = d.notes; $("dReview").textContent = d.review || "No review list.";
+}
+
+function showNow() { document.querySelector('nav button[data-tab="now"]').click(); }
+$("cRun").onclick = async () => { if (await post("/api/run", { type: "compare", pdf: $("cPdf").value, pages: $("cPages").value, maxUsd: $("cMax").value })) showNow(); };
+const chapter = (dryRun) => ({ type: "chapter", dryRun, pdf: $("hPdf").value, from: $("hFrom").value, to: $("hTo").value, cls: $("hCls").value, medium: $("hMedium").value, subject: $("hSubject").value, number: $("hNumber").value, slug: $("hSlug").value, maxUsd: $("hMax").value });
+$("hDry").onclick = async () => { if (await post("/api/run", chapter(true))) showNow(); };
+$("hRun").onclick = async () => { if (confirm("This spends money on OpenRouter, up to $" + $("hMax").value + ". Start?") && await post("/api/run", chapter(false))) showNow(); };
+$("stop").onclick = () => post("/api/stop");
+$("folderSave").onclick = () => post("/api/folder", { folder: $("folder").value });
+
+async function tick() {
+  try { state = await (await fetch("/api/state")).json(); draw(); } catch { $("status").textContent = "control room not running"; }
+  setTimeout(tick, state && state.job.running ? 1500 : 4000);
+}
+tick();
+</script>
+</body>
+</html>

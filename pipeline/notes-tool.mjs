@@ -69,7 +69,12 @@ async function pool(items, size, work) {
     Array.from({ length: Math.min(size, items.length) }, async () => {
       while (next < items.length) {
         const i = next++;
-        results[i] = await work(items[i], i);
+        try {
+          results[i] = await work(items[i], i);
+        } catch (e) {
+          next = items.length;
+          throw e;
+        }
       }
     }),
   );
@@ -102,7 +107,7 @@ async function ask(model, messages, { maxTokens = 8000, json = false } = {}) {
   const body = { model, messages, max_tokens: maxTokens, temperature: 0.1, usage: { include: true } };
   if (json) body.response_format = { type: "json_object" };
   let lastError = "";
-  for (let attempt = 0; attempt < 4; attempt++) {
+  for (let attempt = 0; attempt < 3; attempt++) {
     if (attempt) await new Promise((r) => setTimeout(r, 2000 * 2 ** attempt));
     let res;
     try {
@@ -110,6 +115,7 @@ async function ask(model, messages, { maxTokens = 8000, json = false } = {}) {
         method: "POST",
         headers: { Authorization: "Bearer " + apiKey(), "Content-Type": "application/json" },
         body: JSON.stringify(body),
+        signal: AbortSignal.timeout(150000),
       });
     } catch (e) {
       lastError = String(e);
@@ -126,7 +132,7 @@ async function ask(model, messages, { maxTokens = 8000, json = false } = {}) {
     const choice = data.choices?.[0];
     const text = choice?.message?.content;
     if (!text) {
-      lastError = "empty answer: " + JSON.stringify(data).slice(0, 200);
+      lastError = `empty answer (finish: ${choice?.finish_reason}, error: ${JSON.stringify(data.error || choice?.error || null)})`;
       continue;
     }
     let cost = Number(data.usage?.cost);
@@ -138,7 +144,7 @@ async function ask(model, messages, { maxTokens = 8000, json = false } = {}) {
     spend.byModel[model] = (spend.byModel[model] || 0) + cost;
     return { text: typeof text === "string" ? text : JSON.stringify(text), cut: choice.finish_reason === "length", cost };
   }
-  fail(`model ${model} kept failing: ${lastError}`);
+  throw new Error(`model ${model} kept failing: ${lastError}`);
 }
 
 // ---------- pages ----------
@@ -158,7 +164,9 @@ Type out everything the page says, exactly, in reading order.
 - Keep headings and their numbers (1.1, 1.2 ...) on their own lines.
 - Equations: plain text or simple LaTeX-style that reads well as raw text.
 - Tables: Markdown tables.
-- Each figure: one or two lines inside [படம்: ...] saying what it shows and its labels.
+- Every figure, without exception: one or two lines in Tamil inside [படம்: ...] saying what it shows and its labels.
+- Leave out the running page header and footer (page number, unit name at the foot of the page).
+- Use only Tamil and English letters; no other script.
 - A word you cannot read: write [தெளிவில்லை]. Never guess a number, name or formula.
 Output only the page text.`;
 
@@ -181,6 +189,7 @@ async function readPage(model, pdf, page, imageFolder) {
   );
   fs.mkdirSync(path.dirname(cacheFile), { recursive: true });
   fs.writeFileSync(cacheFile, answer.text);
+  console.log(`  read page ${page} with ${model}  (spent so far ${usd(spend.total)})`);
   return answer.text;
 }
 
@@ -264,7 +273,13 @@ async function cmdCompare(a) {
   spend.limit = Number(a["max-usd"] || 1);
   for (const model of candidates) {
     const before = spend.total;
-    const texts = await pool(pages, 3, (p) => readPage(model, a.pdf, p, imageFolder));
+    let texts;
+    try {
+      texts = await pool(pages, 3, (p) => readPage(model, a.pdf, p, imageFolder));
+    } catch (e) {
+      console.log(`${model.padEnd(34)} FAILED, skipped: ${String(e.message).slice(0, 160)}`);
+      continue;
+    }
     const file = path.join(outFolder, safe(model) + ".md");
     fs.writeFileSync(file, pages.map((p, i) => `# page ${p}\n\n${texts[i]}\n`).join("\n"));
     console.log(`${model.padEnd(34)} ${usd(spend.total - before)} for ${pages.length} page(s)  ->  ${path.relative(ROOT, file)}`);
@@ -328,6 +343,7 @@ async function cmdChapter(a) {
     );
     if (part.cut) cutParts.push(i + 1);
     bodies.push(part.text.trim());
+    console.log(`  wrote part ${i + 1} of ${groups.length}  (spent so far ${usd(spend.total)})`);
   }
   const body = bodies.join("\n\n");
   const rest = await ask(
@@ -364,6 +380,7 @@ async function cmdChapter(a) {
       ],
       { maxTokens: 4000, json: true },
     );
+    console.log(`  checked part ${i + 1} of ${groups.length}  (spent so far ${usd(spend.total)})`);
     try {
       const found = JSON.parse(answer.text.replace(/^```(?:json)?|```$/gm, "")).problems || [];
       for (const f of found) problems.push({ part: i + 1, ...f });
@@ -396,9 +413,10 @@ async function cmdChapter(a) {
 
 const args = parseArgs(process.argv.slice(2));
 const command = args._[0];
+process.on("uncaughtException", (e) => fail(e.message));
 if (command === "models") await cmdModels();
 else if (command === "compare") await cmdCompare(args);
-else if (command === "chapter") await cmdChapter(args);
+else if (command === "chapter") await cmdChapter(args).catch((e) => fail(e.message));
 else {
   console.log("Commands: models | compare --pdf <file> --pages 23,24 | chapter --pdf <file> --from N --to N --class 11 --medium ta --subject physics --number 2 --slug kinematics [--book \"...\"] [--max-usd 2] [--dry-run]");
 }

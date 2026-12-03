@@ -5,61 +5,58 @@ import { donate, site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: "உதவுங்கள் (Donate)",
-  description: "விளம்பரம் இல்லாத, இலவசக் கல்வித் தளத்தை நடத்த உதவுங்கள். வரவு செலவு இங்கேயே வெளியிடப்படும்.",
+  description: "விளம்பரம் இல்லாத, இலவசக் கல்வித் தளம். அரசுப் பள்ளி மாணவர்களின் படிப்புக்குத் துணை நில்லுங்கள்.",
 };
-
-const rupees = (n: number) => "₹" + n.toLocaleString("en-IN");
-const sum = (rows: { amount: number }[]) => rows.reduce((t, r) => t + r.amount, 0);
-
-function Rows({ rows, empty }: { rows: { when: string; what: string; amount: number }[]; empty: string }) {
-  if (rows.length === 0) return <p className="ledger-empty">{empty}</p>;
-  return (
-    <div className="table-wrap">
-      <table>
-        <thead>
-          <tr><th>மாதம்</th><th>விவரம்</th><th>தொகை</th></tr>
-        </thead>
-        <tbody>
-          {rows.map((r, i) => (
-            <tr key={i}><td>{r.when}</td><td>{r.what}</td><td>{rupees(r.amount)}</td></tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
 
 export default function Donate() {
   const qr = donate.qrImage ? `${process.env.BASE_PATH || ""}${donate.qrImage}` : "";
-  const got = sum(donate.received);
-  const used = sum(donate.spent);
   return (
     <>
       <Crumbs items={[{ href: "/", text: "முகப்பு" }, { text: "உதவுங்கள்" }]} />
       <div className="prose page donate">
         <span className="eyebrow">விளம்பரம் இல்லை · கட்டணம் இல்லை</span>
-        <h1>இந்தத் தளத்தை நடத்த உதவுங்கள் <span className="en" lang="en">Donate</span></h1>
+        <h1>ஒரு மாணவரின் படிப்புக்குத் துணை நில்லுங்கள் <span className="en" lang="en">Donate</span></h1>
 
         <p className="lead">
-          அரசுப் பள்ளியில் படிக்கும் ஒரு மாணவருக்கு, வழிகாட்டி நூல் வாங்குவதே ஒரு செலவு. அந்தச் செலவு இல்லாமல்,
-          கைப்பேசியிலேயே தன் பாடத்தைத் தமிழில் திருப்பிப் பார்க்க முடிய வேண்டும். அதற்காகவே இந்தத் தளம்.
+          தேர்வுக்கு முந்தைய இரவு. கையில் ஒரு கைப்பேசி மட்டும். வழிகாட்டி நூல் வாங்க வீட்டில் பணம் இல்லை; தனிப்பயிற்சிக்கு
+          வழியே இல்லை. தமிழ்நாட்டு அரசுப் பள்ளிகளில் இப்படிப் படிக்கும் பிள்ளைகள் ஏராளம்.
+        </p>
+        <p className="lead">
+          அந்தப் பிள்ளை தன் பாடத்தைத் தன் மொழியில், இலவசமாக, எந்தத் தடையும் இல்லாமல் திருப்பிப் பார்க்க முடிய
+          வேண்டும். அதற்காகவே இந்தத் தளம். <strong>அதைத் தொடர்ந்து நடத்த உங்கள் உதவி தேவை.</strong>
+        </p>
+        <p><a className="button" href="#give">நன்கொடை அளிக்க ♥</a></p>
+
+        <h2>இதுவரை செய்தது</h2>
+        <div className="ledger-totals four">
+          <div><span>வெளியான பாடங்கள்</span><strong>65</strong></div>
+          <div><span>சொல் அட்டைகள்</span><strong>2,104</strong></div>
+          <div><span>உழைக்கும் குழு</span><strong>6 பேர்</strong></div>
+          <div><span>மாணவர் செலுத்தும் கட்டணம்</span><strong>₹0</strong></div>
+        </div>
+        <p>
+          11-ஆம் வகுப்பு இயற்பியல், வேதியியல், கணிதவியல், தாவரவியல், விலங்கியல்: ஐந்து பாடங்களும் தமிழில், அரசுப்
+          பாடநூலை அடிப்படையாகக் கொண்டு, இன்றே <Link href="/11/">படிக்கக் கிடைக்கின்றன</Link>. நீங்களே திறந்து
+          பாருங்கள்; எங்கள் வேலையே எங்கள் சான்று.
         </p>
 
-        <h2>ஏன் உதவி கேட்கிறோம்?</h2>
+        <h2>ஏன் உங்கள் உதவி?</h2>
         <ul>
-          <li><strong>விளம்பரம் இல்லை.</strong> படிக்கும் பிள்ளையின் கவனத்தை விற்று வருமானம் பார்க்க விரும்பவில்லை.</li>
-          <li><strong>கட்டணம் இல்லை, பதிவு இல்லை.</strong> மாணவர்களிடம் ஒரு ரூபாயும் கேட்பதில்லை; இனியும் கேட்க மாட்டோம்.</li>
           <li>
-            <strong>ஆனால் செலவு உண்டு.</strong> ஒவ்வொரு பாடத்தையும் அரசுப் பாடநூலிலிருந்து படித்து, குறிப்பாக எழுதி,
-            பாடநூலோடு ஒப்பிட்டுச் சரிபார்க்க வேண்டும்.
+            <strong>விளம்பரம் வைக்க மாட்டோம்.</strong> படிக்கும் பிள்ளையின் கவனம் விற்பனைப் பொருள் அல்ல. விளம்பரம்
+            வைத்தால் வருமானம் வரும்; ஆனால் பாடத்தின் நடுவே விளையாட்டு விளம்பரம் வரும். அது வேண்டாம்.
+          </li>
+          <li>
+            <strong>மாணவரிடம் கட்டணம் கேட்க மாட்டோம்.</strong> பணம் இல்லாத பிள்ளைக்காகவே இந்தத் தளம். அவரிடமே பணம்
+            கேட்டால் நோக்கமே தோற்றுவிடும்.
+          </li>
+          <li>
+            <strong>அப்படியென்றால் மீதமிருக்கும் ஒரே வழி நீங்கள்தான்.</strong> படித்து முன்னேறியவர்கள், படிப்பின்
+            மதிப்பை அறிந்தவர்கள்.
           </li>
         </ul>
 
         <h2>பின்னால் நடக்கும் வேலை <span className="en" lang="en">The work behind</span></h2>
-        <div className="ledger-totals">
-          <div><span>இந்தப் பணியில் உழைப்பவர்கள்</span><strong>6 பேர்</strong></div>
-          <div><span>இதுவரை வெளியான பாடங்கள்</span><strong>65</strong></div>
-        </div>
         <ul>
           <li>
             <strong>மனித உழைப்பு.</strong> ஆறு பேர் கொண்ட குழு இந்தப் பணியில் உழைக்கிறது: பாடங்களைத் திட்டமிடுதல்,
@@ -68,44 +65,31 @@ export default function Donate() {
           <li>
             <strong>செயற்கை நுண்ணறிவுக் (AI) கருவிகள்.</strong> பாடநூலைப் படித்து முதல் வரைவை எழுத Claude என்ற AI
             கருவியைப் பயன்படுத்துகிறோம். அது இலவசம் அல்ல; படிக்கும் ஒவ்வொரு பக்கத்துக்கும், எழுதும் ஒவ்வொரு
-            பாடத்துக்கும் கட்டணம் உண்டு. வகுப்புகள் கூடக்கூட இந்தச் செலவும் கூடும்.
+            பாடத்துக்கும் கட்டணம் உண்டு.
           </li>
-          <li>AI தவறு செய்யலாம். அதனால் ஐயமுள்ள இடங்கள் பாடத்திலேயே குறிக்கப்படுகின்றன; பிழை தெரிந்தால் திருத்துகிறோம்.</li>
+          <li>
+            <strong>இன்னும் நிறைய மீதம்.</strong> 1 முதல் 12 வரை மற்ற எல்லா வகுப்புகளும், தமிழ் மற்றும் ஆங்கில வழியும்
+            காத்திருக்கின்றன. எவ்வளவு விரைவில் அவை வரும் என்பதை உங்கள் உதவியே தீர்மானிக்கும்.
+          </li>
         </ul>
 
-        <h2>இதுவரை செய்தது, இனி செய்ய வேண்டியது</h2>
+        <h2>உங்கள் நன்கொடை என்ன செய்யும்?</h2>
         <ul>
-          <li>முடிந்தது: 11-ஆம் வகுப்பு இயற்பியல், வேதியியல், கணிதவியல், தாவரவியல், விலங்கியல் (தமிழ் வழி), 65 பாடங்கள்.</li>
-          <li>மீதம்: 1 முதல் 12 வரை மற்ற எல்லா வகுப்புகளும், தமிழ் மற்றும் ஆங்கில வழியும்.</li>
-          <li>ஒவ்வொரு பாடமும் சரிபார்த்த பிறகே வெளியிடப்படும்; அதனால் வேகத்தைச் செலவே தீர்மானிக்கிறது.</li>
+          <li>இன்னொரு வகுப்பின் பாடங்கள் தமிழில் வெளிவரும்.</li>
+          <li>இன்னொரு பாடம் பாடநூலோடு ஒப்பிட்டுச் சரிபார்க்கப்படும்.</li>
+          <li>தளம் விளம்பரம் இல்லாமல், எல்லோருக்கும் இலவசமாகவே தொடரும்.</li>
         </ul>
+        <p>
+          ஒரு வழிகாட்டி நூல் ஒரு மாணவருக்கு மட்டும் பயன்படும். இங்கே தயாராகும் ஒரு பாடம், அதைத் திறக்கும் ஒவ்வொரு
+          மாணவருக்கும், ஆண்டுதோறும் பயன்படும்.
+        </p>
 
         <h2>நாங்கள் யார்?</h2>
         <p>
           இந்தத் தளத்தை <strong>{site.trustName}</strong> என்ற கல்வி அறக்கட்டளை நடத்துகிறது. அறக்கட்டளை புதிதாகத்
-          தொடங்கப்பட்டது; பெரிய அமைப்போ, பெரிய நிதியோ இல்லை. அதனால்தான் மறைக்காமல் சொல்கிறோம்: எங்களை நம்ப
-          வேண்டுமென்றால், கணக்கைப் பார்த்து நம்புங்கள்.
+          தொடங்கப்பட்டது; பெரிய அமைப்போ, பெரிய நிதியோ இல்லை. இருப்பது ஒரு தெளிவான நோக்கம் மட்டும்: பணம் இல்லை
+          என்பதற்காக எந்தப் பிள்ளையின் படிப்பும் நின்றுவிடக் கூடாது.
         </p>
-
-        <h2>உங்கள் பணம் எங்கே போகும்?</h2>
-        <ul>
-          <li>புதிய வகுப்புகளுக்கும் பாடங்களுக்கும் குறிப்புகள் தயாரிக்க, சரிபார்க்க.</li>
-          <li>AI கருவிக் கட்டணம், இணைய முகவரி போன்ற தொழில்நுட்பச் செலவுகளுக்கு.</li>
-          <li>இந்தப் பணியில் உழைக்கும் குழுவின் உழைப்புக்கு.</li>
-          <li>விளம்பரத்துக்கோ, மாணவர் தகவல் சேகரிப்புக்கோ ஒரு ரூபாயும் செலவாகாது.</li>
-        </ul>
-
-        <h2>வரவு செலவுக் கணக்கு <span className="en" lang="en">Open accounts</span></h2>
-        <p>வந்த ஒவ்வொரு ரூபாயும், செலவான ஒவ்வொரு ரூபாயும் இந்தப் பக்கத்திலேயே வெளியிடப்படும்.</p>
-        <div className="ledger-totals">
-          <div><span>இதுவரை வந்த நன்கொடை</span><strong>{rupees(got)}</strong></div>
-          <div><span>இதுவரை ஆன செலவு</span><strong>{rupees(used)}</strong></div>
-        </div>
-        <h3>செலவு</h3>
-        <Rows rows={donate.spent} empty="இதுவரை செலவு இல்லை." />
-        <h3>வரவு</h3>
-        <Rows rows={donate.received} empty="இதுவரை நன்கொடை எதுவும் வரவில்லை. முதல் நன்கொடை உங்களுடையதாக இருக்கலாம்." />
-        <p className="ledger-date">கணக்கு கடைசியாகப் புதுப்பிக்கப்பட்ட நாள்: {donate.updated}</p>
 
         <h2 id="give">நன்கொடை அளிக்க <span className="en" lang="en">Give</span></h2>
         <div className="give">
@@ -133,10 +117,11 @@ export default function Donate() {
         <p><strong>மாணவர்களே:</strong> நீங்கள் பணம் தர வேண்டாம். படியுங்கள்; அதுவே போதும்.</p>
 
         <p lang="en">
-          This site is free for every government school student, with no ads and no sign-up. It is run by{" "}
-          {site.trustName}, a newly started educational trust. A team of six people works on it, and the AI tool (Claude) used to read the textbooks and draft the notes is
-          paid for by usage. Most classes are still to be done. Every rupee received and spent is
-          published on this page. Before paying, check that your UPI app shows the payee as {donate.payeeName}.
+          Many government school students in Tamil Nadu study with only a phone, without money for guide books or
+          tuition. This site gives them their lessons in Tamil, free, with no ads and no sign-up. It is run by{" "}
+          {site.trustName}, a newly started educational trust, with a team of six and a paid AI tool (Claude) that
+          drafts notes from the official textbooks. We will not show ads and will not charge students, so the site
+          depends on people like you. Before paying, check that your UPI app shows the payee as {donate.payeeName}.
         </p>
       </div>
     </>

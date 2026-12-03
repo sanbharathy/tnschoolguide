@@ -130,6 +130,7 @@ section > h2, .section-head { margin-bottom: 0.85rem; }
 }
 .donate .lead { font-size: 1.1em; }
 .ledger-totals { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin: 1rem 0; }
+@media (min-width: 40rem) { .ledger-totals.four { grid-template-columns: repeat(4, 1fr); } }
 .ledger-totals div { border: 2px solid var(--edge); border-radius: 1rem; padding: 0.75rem 0.9rem; background: var(--bg); box-shadow: 3px 3px 0 var(--shadow); }
 .ledger-totals span { display: block; font-size: 0.8rem; color: var(--muted); }
 .ledger-totals strong { font-family: var(--font-display), sans-serif; font-size: 1.6rem; line-height: 1.3; }

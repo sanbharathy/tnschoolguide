@@ -22,12 +22,4 @@ export const donate = {
   upiId: "",
   // Name people should see in their UPI app before paying.
   payeeName: "Aazhli Trust",
-  // Date the account below was last brought up to date.
-  updated: "2026-12-03",
-  // Money received, in rupees. Add a line for every month.
-  received: [] as { when: string; what: string; amount: number }[],
-  // Money spent, in rupees. Every spend goes here.
-  spent: [
-    { when: "2026-12", what: "tnschoolguide.com இணைய முகவரி, 3 ஆண்டுகள் (domain name, 3 years)", amount: 2999 },
-  ] as { when: string; what: string; amount: number }[],
 };

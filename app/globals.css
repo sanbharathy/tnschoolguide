@@ -120,6 +120,10 @@ section > h2, .section-head { margin-bottom: 0.85rem; }
 .site-footer { border-top: 2px solid var(--edge); background: var(--surface); color: var(--muted); font-size: 0.875rem; padding: 1.5rem 0 2rem; }
 .site-footer p { margin: 0 0 0.5rem; max-width: 60rem; }
 .site-footer strong { color: var(--ink); }
+.powered { display: flex; align-items: center; gap: 0.9rem; margin: 1rem 0 0.25rem; }
+.powered img { flex: none; width: 7.5rem; height: auto; background: #fff; border: 2px solid var(--edge); border-radius: 0.8rem; box-shadow: 3px 3px 0 var(--shadow); padding: 0.25rem; }
+.powered p { margin: 0; }
+.powered span { display: block; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-top: 0.75rem; }
 .footer-nav a { padding: 0.35rem 0; }
 

@@ -36,6 +36,20 @@ export function Footer() {
         <p lang="en">
           Based on Tamil Nadu State Board textbooks. Free for students, no ads. Not an official government site.
         </p>
+        <div className="powered">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={`${process.env.BASE_PATH || ""}/aazhli-trust.png`}
+            alt="Aazhli Trust Educational"
+            width={150}
+            height={100}
+            loading="lazy"
+          />
+          <p>
+            <strong>Aazhli Trust</strong> ஆதரவில் இயங்கும் இணையதளம்.
+            <span lang="en">This website is powered by Aazhli Trust.</span>
+          </p>
+        </div>
         <nav aria-label="அடிக்குறிப்பு (footer)" className="footer-nav">
           <Link href="/">முகப்பு</Link>
           <Link href="/about/">எங்களைப் பற்றி (About)</Link>

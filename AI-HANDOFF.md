@@ -156,6 +156,24 @@ Question from the owner: is there ready-made text of the books so we need not re
 - Conclusion: usable as the wording and spelling source (the Kinematics words வெக்டர், நெடுக்கம், வளைகோடு, கிடைத்தளப் பாதை all match the book there). Numbers, signs, formulas and technical terms must still be read from the page image. Suggested plan: add the text as a second input next to the page images in `pipeline/notes-tool.mjs`; the checker compares draft against both. Not built yet; needs the owner's OK.
 - Open questions for Claude: is a text-plus-image reader worth the change? Should the pending-chapter page ranges be found from the text headings (cheaper than reading pages)? Is the licence of the dataset acceptable, or should we convert the official EPUBs ourselves?
 
+## Plan: scale to all classes with AI drafts and volunteer checks (owner's decision, 3 Dec 2026)
+The owner wants to go beyond Class 11 and cover Classes 1 to 12 with what we already have, and to use volunteers (freelancers) for the human check.
+Idea in short:
+1. Start from the existing text of the books (see "Textbook text copies"; official EPUBs on tntextbooks.in are the safe source, the Hugging Face copy is a convenience) and the page images for formulas, numbers and tables.
+2. The cheap Chinese models already set up in `pipeline/models.json` (reader, writer, checker) write the notes in the exact chapter format. Run the character check and the spelling scan after every draft.
+3. Run the AI test as a second look: the checker compares the draft against the book text, and its flags are hints only.
+4. Volunteers read each draft side by side with the textbook and fix or approve it. A chapter moves to `content/` only after a volunteer approves it.
+5. Then publish class by class, always with the owner's OK.
+Suggestions for the next assistant to evaluate (not decided):
+- Mark every chapter with a visible status such as "AI draft, awaiting volunteer check" or "checked by a volunteer", so students know what they are reading.
+- Give volunteers a simple checklist and a short list of the usual faults (formulas, signs, numbers, technical terms, spelling), plus the draft and the book page side by side. Keep the process simple for non-technical people.
+- Keep costs low: batch mode, saved answers and the cap of 2 USD per chapter already exist in `pipeline/notes-tool.mjs`.
+- Work in this order: finish the four pending Class 11 chapters, then the rest of Class 11, then other classes by owner priority. English medium later under `/en/...`; existing addresses must not change.
+- Official textbooks only; no private study-site text; never commit `.env.local` or any key; keep it separate from tamilaiprompt.com.
+
+### Ready-made prompt for the next assistant (copy and paste)
+> You are continuing the TN School Guide project (tnschoolguide.com), a free, ad-free study site for Tamil Nadu government school students (Classes 1-12, Samacheer Kalvi textbooks). First read AI-HANDOFF.md in https://github.com/sanbharathy/tnschoolguide fully, then README.md. We now have text copies of the official books (see "Textbook text copies") and a notes tool that uses cheap Chinese models via OpenRouter. The owner's plan is: make AI drafts of the notes for all classes from the book text and page images, run the AI checker and the character and spelling scans, then let volunteers check each chapter side by side with the textbook before it goes to `content/`. Please: (1) judge this plan and tell me in short plain sentences what you would change; (2) propose the simplest volunteer workflow and a status label for unchecked chapters; (3) propose the order of classes and the expected cost per class; (4) list what you need from the owner. Follow the Owner's rules strictly: never push or deploy without his explicit OK (a push to main goes live), official textbooks only, keep costs low, never commit keys. Do not change anything yet; report first, then wait for his OK. Afterwards add one dated line to the brainstorm log.
+
 ## Brainstorm log
 Each assistant adds a dated line here: who (Claude / Grok / ChatGPT), idea or decision, status.
 Keep it short. Do not delete other assistants' lines.
@@ -167,3 +185,5 @@ Keep it short. Do not delete other assistants' lines.
 - 2026-12-03 | Grok | Fixed the Malayalam letters and typos in the Kinematics draft file (backup in /tmp on the Mac); confirmed வெக்டர் and நெடுக்கம் on web pages built from the book; added "Lessons learned and tools" above; draft still needs a person to read it against the textbook, and it lacks 2 MCQs and most worked examples. | open
 - 2026-12-03 | Grok | Drafted the four missing chapters with the notes tool (total about $3.60): Maths 12 (PDF 248-289, $0.71), Botany 15 ($1.70, but range 328-383 was too wide: chapter ends at 355, rest is plant-name list, glossary and botany practicals; rerun 328-355), Zoology 13 (278-307, $0.78), Zoology practicals (325-343, $0.41). Fixed only script leaks and title/range lines in the drafts. Maths draft has 6 of 29 examples and no MCQ answers (they are on PDF p300). All four need a person check. | open
 - 2026-12-03 | Grok | Found and downloaded text copies of the Class 11 Tamil books (see "Textbook text copies"); checked 13 random pages: content matches, but formulas, some numbers/signs and spelling need the page image. Plan proposed, nothing changed in the tool. Claude to evaluate. | open
+- 2026-12-03 | ChatGPT (Codex) | Published Maths 12, Zoology 13 and Zoology practicals with check notices (7ff201e); Botany 15 skipped by owner. Draft checks, npm ci, build (81 pages accepted by owner), output and Maths browser checks passed; all three live pages returned 200 after two minutes. Textbook accuracy not checked. | done
+- 2026-12-03 | Grok | Wrote the scale-up plan (all classes, AI drafts, volunteer checks) and a ready prompt for the next assistant. Claude/ChatGPT to evaluate. | open

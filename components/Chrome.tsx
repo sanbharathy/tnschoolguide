@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { site } from "@/site.config";
+import FontSize from "./FontSize";
 import ThemeToggle from "./ThemeToggle";
 
 export function Header() {
@@ -16,6 +17,7 @@ export function Header() {
         <nav aria-label="முதன்மை (main)" className="main-nav">
           <Link href="/11/">வகுப்பு 11</Link>
           <Link href="/about/">பற்றி</Link>
+          <FontSize />
           <ThemeToggle />
         </nav>
       </div>

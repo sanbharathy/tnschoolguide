@@ -1,5 +1,7 @@
 import Link from "next/link";
+import { ContinueCard, Greeting } from "@/components/Progress";
 import Search from "@/components/Search";
+import SubjectIcon from "@/components/SubjectIcon";
 import SubjectCards from "@/components/SubjectCards";
 import { allClassIds, classes, getClass } from "@/lib/catalog";
 import { searchIndex } from "@/lib/content";
@@ -9,10 +11,22 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <h1>{site.nameTa}</h1>
-        <p className="lead">{site.taglineTa}.</p>
-        <p className="lead-en" lang="en">{site.taglineEn}.</p>
+        <div className="hero-text">
+          <p className="hero-hello"><Greeting /></p>
+          <h1>
+            இன்று என்ன <span className="squiggle">படிக்கலாம்?</span>
+          </h1>
+          <p className="lead">{site.taglineTa}.</p>
+          <p className="lead-en" lang="en">{site.taglineEn}.</p>
+        </div>
+        <div className="hero-stickers" aria-hidden="true">
+          {["physics", "chemistry", "maths", "botany", "zoology"].map((id) => (
+            <span key={id} className={`sticker hue-${id}`}><SubjectIcon id={id} /></span>
+          ))}
+        </div>
       </section>
+
+      <ContinueCard />
 
       <Search items={searchIndex()} />
 

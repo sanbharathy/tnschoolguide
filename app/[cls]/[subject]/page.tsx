@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Crumbs, PdfLink } from "@/components/Chrome";
+import { DoneMark, SubjectProgress } from "@/components/Progress";
+import SubjectIcon from "@/components/SubjectIcon";
 import { bookUrl } from "@/lib/books";
 import { classes, getClass, getSubject, MEDIUM_EN, MEDIUM_TA } from "@/lib/catalog";
 import { chapterHref, getChapters } from "@/lib/content";
@@ -30,12 +32,18 @@ export default async function SubjectPage({ params }: Props) {
   return (
     <div className={`hue-${s.hue}`}>
       <Crumbs items={[{ href: "/", text: "முகப்பு" }, { href: `/${c.id}/`, text: c.ta }, { text: s.ta }]} />
-      <h1>
-        {s.ta} <span className="en" lang="en">{s.en}</span>
+      <h1 className="subject-title">
+        <span className="card-icon"><SubjectIcon id={s.id} /></span>
+        <span>
+          {s.ta} <span className="en" lang="en">{s.en}</span>
+        </span>
       </h1>
       <p className="muted">
         {c.ta} · தமிழ் வழி · {chapters.filter((x) => !x.pending).length} பாடங்களுக்குக் குறிப்புகள்
         {s.alsoCovers && <> · {s.alsoCovers} பாடநூலுக்கும் பொருந்தும்</>}
+      </p>
+      <p className="subject-progress">
+        <SubjectProgress ids={chapters.filter((x) => !x.pending).map(chapterHref)} />
       </p>
 
       {s.books.map((b) => {
@@ -64,6 +72,7 @@ export default async function SubjectPage({ params }: Props) {
                         {ch.titleTa}
                       </span>
                       <span className="chapter-en" lang="en">{ch.titleEn}</span>
+                      {!ch.pending && <DoneMark id={chapterHref(ch)} />}
                       {ch.pending && (
                         <span className="badge">விரைவில் (coming soon) · இப்போது பாடநூலில் படிக்க, PDF</span>
                       )}

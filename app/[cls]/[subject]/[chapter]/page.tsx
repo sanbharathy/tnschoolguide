@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Crumbs, PdfLink } from "@/components/Chrome";
+import Flashcards from "@/components/Flashcards";
+import NotesInteractions from "@/components/NotesInteractions";
+import { MarkDone, RememberChapter } from "@/components/Progress";
 import { classes, getClass, getSubject } from "@/lib/catalog";
 import { chapterHref, getChapters } from "@/lib/content";
-import { renderInline, renderNotes } from "@/lib/markdown";
+import { glossary, renderInline, renderNotes } from "@/lib/markdown";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -43,9 +46,13 @@ export default async function ChapterPage({ params }: Props) {
   const prev = written[at - 1];
   const next = written[at + 1];
   const { html, sections, checkCount } = renderNotes(ch.body);
+  const terms = glossary(ch.body);
 
   return (
     <div className={`hue-${s.hue}`}>
+      <div className="read-bar" aria-hidden="true" />
+      <NotesInteractions />
+      <RememberChapter href={chapterHref(ch)} title={ch.titleTa} subject={s.ta} label={ch.label} hue={s.hue} />
       <Crumbs
         items={[
           { href: "/", text: "முகப்பு" },
@@ -84,6 +91,15 @@ export default async function ChapterPage({ params }: Props) {
             )}
           </header>
           <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />
+          {terms.length >= 4 && (
+            <section className="play" id="flashcards" aria-labelledby="play-title">
+              <h2 id="play-title">
+                சொல் விளையாட்டு <span className="en" lang="en">Word cards</span>
+              </h2>
+              <Flashcards terms={terms} />
+            </section>
+          )}
+          <MarkDone id={chapterHref(ch)} nextHref={next && chapterHref(next)} nextTitle={next?.titleTa} />
           <nav className="pager" aria-label="முந்தைய / அடுத்த பாடம்">
             {prev ? (
               <Link href={chapterHref(prev)} rel="prev" className="pager-link" prefetch={false}>
@@ -106,6 +122,9 @@ export default async function ChapterPage({ params }: Props) {
               {sections.map((sec) => (
                 <li key={sec.id}><a href={`#${sec.id}`}>{sec.title}</a></li>
               ))}
+              {terms.length >= 4 && (
+                <li><a href="#flashcards">சொல் விளையாட்டு 🎴</a></li>
+              )}
             </ol>
           </nav>
         )}

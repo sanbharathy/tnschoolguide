@@ -52,6 +52,34 @@ function vectors(html: string) {
   return html.replace(/([A-Za-z\u0370-\u03FF])\u20D7/g, '<span class="vec">$1</span>');
 }
 
+// Answers to practice questions become tap-to-reveal buttons, so a student
+// can try first. Without JavaScript they simply show as normal text.
+function answers(html: string) {
+  const btn = (body: string) =>
+    `<button type="button" class="ans" aria-expanded="false"><span class="ans-label">விடை</span><span class="ans-body">${body.trim()}</span></button>`;
+  return html
+    .replace(/<strong>விடை:\s*([^<]{1,80})<\/strong>/g, (_m, b: string) => btn(b))
+    .replace(/\(விடை:\s*([^()<]{1,140})\)/g, (_m, b: string) => btn(b));
+}
+
+export type Term = { ta: string; en: string; meaning: string };
+
+/** Glossary table rows (Tamil | English | meaning) for the flashcard game. */
+export function glossary(source: string): Term[] {
+  const at = source.indexOf("## கலைச்சொற்கள்");
+  if (at < 0) return [];
+  const clean = (c: string) => c.replace(/\*\*|`/g, "").trim();
+  return source
+    .slice(at)
+    .split("\n")
+    .slice(1)
+    .filter((l) => l.startsWith("|") && !/^\|\s*:?-{2,}/.test(l))
+    .slice(1) // header row
+    .map((l) => l.split("|").slice(1, -1).map(clean))
+    .filter((c) => c.length >= 3 && c[0] && c[1])
+    .map((c) => ({ ta: c[0], en: c[1], meaning: c.slice(2).join(" | ") }));
+}
+
 export type Section = { id: string; title: string };
 
 export function renderNotes(source: string) {
@@ -66,7 +94,7 @@ export function renderNotes(source: string) {
   html = html
     .replace(/<table>/g, '<div class="table-wrap" tabindex="0" role="region" aria-label="அட்டவணை (table)"><table>')
     .replace(/<\/table>/g, "</table></div>");
-  const checks = renderChecks(vectors(html));
+  const checks = renderChecks(answers(vectors(html)));
   return { html: checks.html, sections, checkCount: checks.count };
 }
 

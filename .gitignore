@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# notes tool: page pictures and typed-out textbook text stay out of git
+/pipeline/.work/

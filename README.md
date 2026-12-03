@@ -39,3 +39,21 @@ Drop a note file into the subject folder, named `NN-slug.md`. First line
 `/11/` class, `/11/physics/` subject, `/11/physics/kinematics/` chapter.
 Tamil medium has no prefix; English medium is meant to live under `/en/...` later,
 so existing addresses never change.
+
+## Notes tool (low-cost models through OpenRouter)
+
+`pipeline/notes-tool.mjs` makes a draft of one chapter from a textbook PDF. Three models share the work
+(names in `pipeline/models.json`): a reader types out each page picture, a writer turns that into notes in the
+site's format, a checker lists where the notes disagree with the page text.
+
+1. Put the key in a file named `.env.local` in the project folder (this file is never uploaded):
+   `OPENROUTER_API_KEY=...`
+2. See the models and prices: `node pipeline/notes-tool.mjs models`
+3. Compare how well each reader handles Tamil, on a few pages:
+   `node pipeline/notes-tool.mjs compare --pdf <file> --pages 60,61,75`
+4. Make one chapter (stops by itself at 2 US dollars unless `--max-usd` says otherwise):
+   `node pipeline/notes-tool.mjs chapter --pdf <file> --from 50 --to 113 --class 11 --medium ta --subject physics --number 2 --slug kinematics`
+
+Drafts and their review lists go to `pipeline/drafts/`. Nothing reaches the site until a person has read the
+draft against the textbook and moved the file into `content/`. Needs a Mac (page pictures are made with the
+system's own PDF reader) and Node.

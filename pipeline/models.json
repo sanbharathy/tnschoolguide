@@ -1,0 +1,13 @@
+{
+  "_note": "Which OpenRouter model does which job. Change a name here and the tool uses it. First picks were made from the price list on 2026-12-03 and are NOT yet proven on Tamil: run `compare` before trusting them.",
+  "reader": "qwen/qwen3.8-flash",
+  "writer": "qwen/qwen4-max",
+  "checker": "z-ai/glm-5.4",
+  "readerCandidates": [
+    "qwen/qwen3.8-flash",
+    "z-ai/glm-5.3-flash",
+    "deepseek/deepseek-v4.1-flash",
+    "tencent/hy4-flash",
+    "qwen/qwen4-max"
+  ]
+}

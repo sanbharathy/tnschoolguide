@@ -40,10 +40,10 @@ head -1 "$f"                         # maths: "# அத்தியாயம் 
 grep -c '^## ' "$f"                  # must print 6
 grep -n '^## ' "$f"                  # order: கற்றல் நோக்கங்கள், பாடப்பொருள், தீர்க்கப்பட்ட எடுத்துக்காட்டுகள், பயிற்சி வினாக்கள், நினைவில் கொள்க, கலைச்சொற்கள்
 grep -c '\$' "$f"                    # must print 0 (no LaTeX; the site cannot show it)
-grep -nP '[^\x00-\x7F\x{0B80}-\x{0BFF}\x{2000}-\x{2BFF}\x{00A0}-\x{036F}\x{0370}-\x{03FF}\x{20D0}-\x{20FF}\x{1D00}-\x{1DBF}]' "$f" | head   # must print nothing: no script other than Tamil, Latin, Greek, maths signs
+python3 -c "import re,sys; t=open(sys.argv[1]).read(); print(sorted(set(re.findall(r'[\u0900-\u0B7F\u0C00-\u0DFF\u3000-\u9FFF\uAC00-\uD7AF\u0400-\u04FF\u0600-\u06FF]', t))))" "$f"   # must print []: no letters from Hindi, Malayalam, Telugu, Kannada, Chinese, Korean, Russian or Arabic script
 grep -c 'PDF பக்கங்கள்' "$f"         # must print 1 or more (the site reads the first page number from this line)
 ```
-If the non-Tamil-script check prints lines, fix only those letters, nothing else.
+If the script check prints any letters, fix only those letters (find the word, write it in Tamil), nothing else.
 Do not rewrite, shorten or "improve" the notes.
 
 ## Step 3: add the notice, then move

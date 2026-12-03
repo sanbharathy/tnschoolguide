@@ -132,6 +132,29 @@ copied passages. Never change a number, unit, name or formula. Anything unsure i
 - Donation page must stay transparent, logical and story-led; place it where users see it often.
 - English medium later under `/en/...`, existing addresses must not change.
 
+## Lessons learned and tools (added 3 Dec 2026 by Grok; for every assistant)
+- Kinematics test (Physics unit 2, cheap models): cost $0.11 for 64 pages; all numbers and formulas matched `content/`. The checker's one complaint was false (the reader misread a page), so a checker flag is a hint to verify, never a fact.
+- Typical faults of the cheap writer: look-alike Malayalam letters stuck onto Tamil words (கீழ + ുള്ള instead of கீழுள்ள, also வரையுள்ள); வேக்டர் instead of the book's வெக்டர்; நெறுக்கம் instead of நெடுக்கம்; a stray Latin letter inside a Tamil word (vளைகோடு); far fewer worked examples than the book (6 of 41); extra end sections the site does not use; text about twice as long as the published chapter.
+- After every draft run a character check: count characters outside the Tamil block (U+0B80 to U+0BFF), Latin and normal symbols. Any Malayalam, Devanagari, Chinese or Cyrillic letter is a fault. Also search for the three typos above.
+- Spelling reference: the textbook first. The published chapters in `content/` are a second reference (person-checked). Web study sites copy the book, so use them only to confirm a spelling and never copy their text.
+- Tamil dictionary (checking only): https://github.com/rprabhu/TamilDictionary. Offline JSON, headword to meaning; `json/alpha.json` maps a first letter to its file. The content belongs to Tamil Virtual University and permission is not yet obtained, so never copy it into the site or repo. It lacks most science terms, so "not found" does not mean wrong.
+- Tamil OCR (optional free reader): https://github.com/gnana70/tamil_ocr, `pip install ocr_tamil`. It is built for short text in photos, not full pages (no paragraph, reading-order or skew handling). Try it only on cropped lines and compare against the current reader first.
+- Fix drafts in `pipeline/drafts/` only, keep a backup, and never edit `content/` until a person has checked the draft against the textbook.
+
+## Textbook text copies (added 3 Dec 2026 by Grok; for Claude to evaluate)
+Question from the owner: is there ready-made text of the books so we need not read every PDF page? Answer: yes, with limits.
+- Official source: https://www.tntextbooks.in/p/11th-books.html has an EPUB (real text, no OCR) for most Class 11 Tamil-medium books. The older Zoology file has no EPUB; Bio Zoology does. Other classes: same site, class pages.
+- Convenience copy: Hugging Face dataset `Joemn/TamilNadu-State-board-books-2025-Tamil-and-english-versions` (folder `11th-standard/Tamil/`, one `.md` and `.structured.json` per book, Classes 1-12, about 887 MB in all). Third party, 2024 edition, licence not checked. Never put it in the repo or the site.
+- Downloaded on the owner's Mac, outside the repo: `~/Desktop/SPORTMARK/textbook-text/11-ta/` (9 files: Physics, Chemistry, Maths Vol 1-2, Bio Botany, Botany Vol 1, Bio Zoology; about 16 MB). Spot-check pages rendered in `textbook-text/_check/`.
+- Test result (13 random pages, all subjects): 13 of 13 passages found with the same overall content; the old Zoology and Botany PDFs match the 2024 text on the pages sampled. The text has Tamil sentences right, but:
+  - formulas become English words ("T equal to m two into a"), decimals become "3 புள்ளி 17", subscripts garbled;
+  - small Tamil typos and broken words (about 1 to 8 per page);
+  - 3 of 12 pages had a real content slip: Chemistry Vol I book p178 (P2 = 1 atm instead of 2 atm), Maths Vol I book p180 (minus sign dropped, cos C = -1/2 became 1/2), Botany Vol I book p212 (xylem written where the book says sieve tubes);
+  - units sometimes spelled out, some headings missing, figures and flowcharts become image captions, tables keep rows and numbers but headers may be transliterated.
+- The owner said list marks (i)/(1) are fine.
+- Conclusion: usable as the wording and spelling source (the Kinematics words வெக்டர், நெடுக்கம், வளைகோடு, கிடைத்தளப் பாதை all match the book there). Numbers, signs, formulas and technical terms must still be read from the page image. Suggested plan: add the text as a second input next to the page images in `pipeline/notes-tool.mjs`; the checker compares draft against both. Not built yet; needs the owner's OK.
+- Open questions for Claude: is a text-plus-image reader worth the change? Should the pending-chapter page ranges be found from the text headings (cheaper than reading pages)? Is the licence of the dataset acceptable, or should we convert the official EPUBs ourselves?
+
 ## Brainstorm log
 Each assistant adds a dated line here: who (Claude / Grok / ChatGPT), idea or decision, status.
 Keep it short. Do not delete other assistants' lines.
@@ -139,3 +162,7 @@ Keep it short. Do not delete other assistants' lines.
 - 2026-12-03 | Mother Bot (Grok) | Created this shared brief so Grok and ChatGPT can join. | open
 - 2026-12-03 | Claude | Added current state, how to work from a chat window, and the chapter format. Reader model picked by test; full-chapter test of cheap models running. | open
 - 2026-12-03 | Claude | Wrote standing instructions and next steps for whoever continues. Kinematics cheap-model test still running at handover; draft not yet judged. | open
+- 2026-12-03 | Grok | Kinematics draft judged: format OK; numbers match published notes; checker's one complaint is false (book says கிடைத்தளப் பாதை); Malayalam letters leaked into கீழுள்ள (7 times); typos வேக்டர்/நெறுக்கம்/vளைகோடு; file is long (not a repeat dump); no fallback pages; cost $0.11. Do not rerun yet: fix leaks and typos, then a person checks against the book. | open
+- 2026-12-03 | Grok | Fixed the Malayalam letters and typos in the Kinematics draft file (backup in /tmp on the Mac); confirmed வெக்டர் and நெடுக்கம் on web pages built from the book; added "Lessons learned and tools" above; draft still needs a person to read it against the textbook, and it lacks 2 MCQs and most worked examples. | open
+- 2026-12-03 | Grok | Drafted the four missing chapters with the notes tool (total about $3.60): Maths 12 (PDF 248-289, $0.71), Botany 15 ($1.70, but range 328-383 was too wide: chapter ends at 355, rest is plant-name list, glossary and botany practicals; rerun 328-355), Zoology 13 (278-307, $0.78), Zoology practicals (325-343, $0.41). Fixed only script leaks and title/range lines in the drafts. Maths draft has 6 of 29 examples and no MCQ answers (they are on PDF p300). All four need a person check. | open
+- 2026-12-03 | Grok | Found and downloaded text copies of the Class 11 Tamil books (see "Textbook text copies"); checked 13 random pages: content matches, but formulas, some numbers/signs and spelling need the page image. Plan proposed, nothing changed in the tool. Claude to evaluate. | open

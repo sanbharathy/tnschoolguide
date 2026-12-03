@@ -230,7 +230,10 @@ Rules:
 - Language: Tamil, in the textbook's own terms, with the English term in brackets at first use, like "உந்தம் (Momentum)".
 - Use ONLY what the textbook text says. Do not add facts from memory. Do not change any number, unit, name or formula.
 - Write in your own words; do not copy long passages. Definitions, laws and formulas may be stated as the book states them.
-- Formulas in plain text or simple LaTeX-style that reads well as raw text.
+- Formulas in plain text that reads well as it is: F = ma, v^2 = u^2 + 2as, A⃗ · B⃗ = AB cos θ, √(a² + b²). Never use $...$,
+  $$...$$, \\frac, \\vec or any other LaTeX command: the website shows them as raw symbols.
+- Be brief. These are revision notes, not a second textbook: about one third of the length of the textbook text.
+  State each idea once. A symbol table only where a formula has three or more symbols.
 - If the text is unclear or says [தெளிவில்லை], write what is certain and mark the gap as [சரிபார்க்க: what is unsure]. Never guess.
 - Output Markdown only, with no remarks before or after.`;
 
@@ -240,7 +243,7 @@ Under each: every definition, law, classification, property, process and mechani
 and unit of each symbol; derivations as numbered steps; important tables as Markdown tables; each important figure
 described in words; named scientists, dates, constants and values the book gives; comparisons as tables.
 Leave out worked examples and the end-of-chapter exercise: those are handled separately.
-Do not write a chapter title and do not use ## headings.`;
+Do not write a chapter title. Never use # or ## headings (no "continued" headings either); only ### and ####.`;
 
 // The closing sections are written by four workers at the same time, each with only the text it needs.
 const CLOSING = {
@@ -259,7 +262,7 @@ The TITLE line comes first, on one line.`,
 
 ## தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்
 3 to 8 representative worked examples from the textbook (எடுத்துக்காட்டு ...), each worked in full as the book
-works it. Cover each method the chapter teaches. End each with a line **விடை: ...**`,
+works it, in at most 12 lines each. Cover each method the chapter teaches. End each with a line **விடை: ...**`,
   exercise: `Below are the last pages of one textbook chapter, which hold its exercise. Write exactly one section:
 
 ## பயிற்சி வினாக்கள்

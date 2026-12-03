@@ -17,6 +17,7 @@ export function Header() {
         <nav aria-label="முதன்மை (main)" className="main-nav">
           <Link href="/11/">வகுப்பு 11</Link>
           <Link href="/about/">பற்றி</Link>
+          <Link href="/donate/" className="nav-give" aria-label="உதவுங்கள் (Donate)"><span>உதவுங்கள் </span>♥</Link>
           <FontSize />
           <ThemeToggle />
         </nav>
@@ -53,6 +54,7 @@ export function Footer() {
         <nav aria-label="அடிக்குறிப்பு (footer)" className="footer-nav">
           <Link href="/">முகப்பு</Link>
           <Link href="/about/">எங்களைப் பற்றி (About)</Link>
+          <Link href="/donate/">உதவுங்கள் (Donate)</Link>
           <Link href="/contact/">தொடர்பு / திருத்தங்கள் (Contact)</Link>
           <a href={site.officialTextbookPortal} target="_blank" rel="noopener noreferrer">
             அரசுப் பாடநூல் தளம் (official textbooks)

@@ -51,8 +51,26 @@ export default function Donate() {
           <li><strong>கட்டணம் இல்லை, பதிவு இல்லை.</strong> மாணவர்களிடம் ஒரு ரூபாயும் கேட்பதில்லை; இனியும் கேட்க மாட்டோம்.</li>
           <li>
             <strong>ஆனால் செலவு உண்டு.</strong> ஒவ்வொரு பாடத்தையும் அரசுப் பாடநூலிலிருந்து படித்து, குறிப்பாக எழுதி,
-            பாடநூலோடு ஒப்பிட்டுச் சரிபார்க்க வேண்டும். இதற்குக் கணினி மென்பொருள் கருவிகளும் மனித உழைப்பும் தேவை.
+            பாடநூலோடு ஒப்பிட்டுச் சரிபார்க்க வேண்டும்.
           </li>
+        </ul>
+
+        <h2>பின்னால் நடக்கும் வேலை <span className="en" lang="en">The work behind</span></h2>
+        <div className="ledger-totals">
+          <div><span>இந்தப் பணியில் உழைப்பவர்கள்</span><strong>6 பேர்</strong></div>
+          <div><span>இதுவரை வெளியான பாடங்கள்</span><strong>65</strong></div>
+        </div>
+        <ul>
+          <li>
+            <strong>மனித உழைப்பு.</strong> ஆறு பேர் கொண்ட குழு இந்தப் பணியில் உழைக்கிறது: பாடங்களைத் திட்டமிடுதல்,
+            குறிப்புகளைப் பாடநூலோடு ஒப்பிட்டுச் சரிபார்த்தல், தளத்தை நடத்துதல்.
+          </li>
+          <li>
+            <strong>செயற்கை நுண்ணறிவுக் (AI) கருவிகள்.</strong> பாடநூலைப் படித்து முதல் வரைவை எழுத Claude என்ற AI
+            கருவியைப் பயன்படுத்துகிறோம். அது இலவசம் அல்ல; படிக்கும் ஒவ்வொரு பக்கத்துக்கும், எழுதும் ஒவ்வொரு
+            பாடத்துக்கும் கட்டணம் உண்டு. வகுப்புகள் கூடக்கூட இந்தச் செலவும் கூடும்.
+          </li>
+          <li>AI தவறு செய்யலாம். அதனால் ஐயமுள்ள இடங்கள் பாடத்திலேயே குறிக்கப்படுகின்றன; பிழை தெரிந்தால் திருத்துகிறோம்.</li>
         </ul>
 
         <h2>இதுவரை செய்தது, இனி செய்ய வேண்டியது</h2>
@@ -72,7 +90,8 @@ export default function Donate() {
         <h2>உங்கள் பணம் எங்கே போகும்?</h2>
         <ul>
           <li>புதிய வகுப்புகளுக்கும் பாடங்களுக்கும் குறிப்புகள் தயாரிக்க, சரிபார்க்க.</li>
-          <li>தளத்தை நடத்தும் தொழில்நுட்பச் செலவுகளுக்கு (இணைய முகவரி, மென்பொருள் கருவிகள்).</li>
+          <li>AI கருவிக் கட்டணம், இணைய முகவரி போன்ற தொழில்நுட்பச் செலவுகளுக்கு.</li>
+          <li>இந்தப் பணியில் உழைக்கும் குழுவின் உழைப்புக்கு.</li>
           <li>விளம்பரத்துக்கோ, மாணவர் தகவல் சேகரிப்புக்கோ ஒரு ரூபாயும் செலவாகாது.</li>
         </ul>
 
@@ -115,8 +134,8 @@ export default function Donate() {
 
         <p lang="en">
           This site is free for every government school student, with no ads and no sign-up. It is run by{" "}
-          {site.trustName}, a newly started educational trust. Preparing each chapter from the official textbook and
-          checking it costs money and work, and most classes are still to be done. Every rupee received and spent is
+          {site.trustName}, a newly started educational trust. A team of six people works on it, and the AI tool (Claude) used to read the textbooks and draft the notes is
+          paid for by usage. Most classes are still to be done. Every rupee received and spent is
           published on this page. Before paying, check that your UPI app shows the payee as {donate.payeeName}.
         </p>
       </div>

@@ -89,6 +89,19 @@ export default async function ChapterPage({ params }: Props) {
                 <span lang="en">({checkCount} {checkCount === 1 ? "spot is" : "spots are"} marked to be checked against the textbook.)</span>
               </p>
             )}
+            {(() => {
+              const quick = sections.find((x) => x.title.includes("நினைவில் கொள்க"));
+              const practice = sections.find((x) => x.title.includes("பயிற்சி"));
+              if (!quick && !practice && terms.length < 4) return null;
+              return (
+                <nav className="study-ways" aria-label="படிக்கும் வழிகள் (ways to study)">
+                  <span className="study-ways-label">நேரம் குறைவா?</span>
+                  {quick && <a className="chip" href={`#${quick.id}`}>⏱ 5 நிமிட மீள்பார்வை</a>}
+                  {practice && <a className="chip" href={`#${practice.id}`}>✍️ வினாக்கள்</a>}
+                  {terms.length >= 4 && <a className="chip" href="#flashcards">🎴 சொல் அட்டைகள்</a>}
+                </nav>
+              );
+            })()}
           </header>
           <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />
           {terms.length >= 4 && (

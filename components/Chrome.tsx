@@ -40,7 +40,7 @@ export function Footer() {
         <div className="powered">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={`${process.env.BASE_PATH || ""}/aazhli-trust.png`}
+            src={`${process.env.BASE_PATH || ""}/aazhli-trust.jpg`}
             alt="Aazhli Trust Educational"
             width={150}
             height={100}

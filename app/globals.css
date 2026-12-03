@@ -144,6 +144,9 @@ img.give-qr { aspect-ratio: auto; width: 17rem; }
 @media (min-width: 48rem) { .upi-open { display: none; } }
 .give-soon { display: grid; place-content: center; text-align: center; color: #333; font-weight: 700; padding: 1rem; }
 .give-soon span { display: block; font-weight: 400; font-size: 0.8rem; }
+.study-ways { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.9rem; }
+.study-ways-label { font-weight: 700; font-size: 0.9rem; }
+.study-ways .chip { border: 2px solid var(--edge); }
 .powered { display: flex; align-items: center; gap: 0.9rem; margin: 1rem 0 0.25rem; }
 .powered img { flex: none; width: 7.5rem; height: auto; background: #fff; border: 2px solid var(--edge); border-radius: 0.8rem; box-shadow: 3px 3px 0 var(--shadow); padding: 0.25rem; }
 .powered p { margin: 0; }

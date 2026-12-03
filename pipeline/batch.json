@@ -1,0 +1,9 @@
+{
+  "_note": "Chapters to draft in one go. pdf is a path from the project folder. Chapters that already have a draft are skipped.",
+  "chapters": [
+    { "pdf": "../11th-Tamil-Medium-Textbooks/11th-Mathematics-Vol-II-Tamil-Medium.pdf", "from": 248, "to": 289, "class": 11, "medium": "ta", "subject": "maths", "number": 12, "slug": "introduction-to-probability-theory" },
+    { "pdf": "../11th-Tamil-Medium-Textbooks/11th-Botany-Tamil-Medium.pdf", "from": 328, "to": 355, "class": 11, "medium": "ta", "subject": "botany", "number": 15, "slug": "plant-growth-and-development" },
+    { "pdf": "../11th-Tamil-Medium-Textbooks/11th-Zoology-Tamil-Medium.pdf", "from": 278, "to": 307, "class": 11, "medium": "ta", "subject": "zoology", "number": 13, "slug": "trends-in-economic-zoology" },
+    { "pdf": "../11th-Tamil-Medium-Textbooks/11th-Zoology-Tamil-Medium.pdf", "from": 325, "to": 344, "class": 11, "medium": "ta", "subject": "zoology", "number": 14, "slug": "practicals" }
+  ]
+}
